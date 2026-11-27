@@ -1,0 +1,23 @@
+# El código Python vive en backend/ (los imports son "apps.xxx" y "config.xxx")
+search-path = ["backend"]
+python-interpreter-path = "backend/venv/Scripts/python.exe"
+
+# En los types.py/schema.py de Strawberry-Django, `self` es la instancia del modelo y los resolvers
+# devuelven modelos que Strawberry convierte en tipos: el analizador no lo entiende y marca falsos positivos.
+[[sub-config]]
+matches = "backend/apps/*/types.py"
+
+[sub-config.errors]
+bad-return = false
+missing-attribute = false
+invalid-annotation = false
+bad-argument-type = false
+
+[[sub-config]]
+matches = "backend/apps/*/schema.py"
+
+[sub-config.errors]
+bad-return = false
+missing-attribute = false
+invalid-annotation = false
+bad-argument-type = false

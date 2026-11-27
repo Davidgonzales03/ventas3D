@@ -1,0 +1,51 @@
+# EMSERTEC en producción. Caddy obtiene y renueva solo el certificado HTTPS de {$DOMINIO}.
+{
+	email {$CORREO_ADMIN}
+}
+
+{$DOMINIO} {
+	encode zstd gzip
+
+	# Los modelos 3D pueden pesar hasta 200 MB
+	request_body {
+		max_size 210MB
+	}
+
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=(self)"
+	}
+
+	# API, admin de Django, aviso de pagos de Libélula y healthcheck
+	@django path /graphql /graphql/* /admin /admin/* /pagos/* /salud/
+	handle @django {
+		reverse_proxy backend:8000
+	}
+
+	# Estáticos del admin de Django (collectstatic)
+	handle_path /static/* {
+		root * /datos/static
+		file_server
+	}
+
+	# Archivos subidos: fotos, modelos 3D, comprobantes
+	handle /media/* {
+		root * /datos
+		header Cache-Control "public, max-age=604800"
+		file_server
+	}
+
+	# La tienda (React): los archivos con hash se guardan un año; index.html siempre se revalida
+	handle {
+		root * /srv/app
+		@con_hash path /assets/*
+		header @con_hash Cache-Control "public, max-age=31536000, immutable"
+		@sin_hash not path /assets/*
+		header @sin_hash Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}

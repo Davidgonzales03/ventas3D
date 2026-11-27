@@ -1,0 +1,174 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/montserrat';
+@import '@fontsource-variable/inter';
+
+/* ============================================================
+   Tema EMSERTEC: negro profundo + rojo (inspirado en Redragon)
+   ============================================================ */
+@theme {
+  --font-display: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Rojo de marca */
+  --color-rojo-300: #ff6b6b;
+  --color-rojo-400: #ff3434;
+  --color-rojo-500: #e3141c;
+  --color-rojo-600: #b80f16;
+  --color-rojo-700: #8a0b10;
+  --color-rojo-900: #3a0507;
+
+  /* Negros y grises de superficie */
+  --color-negro-950: #050506;
+  --color-negro-900: #0b0b0d;
+  --color-negro-850: #111114;
+  --color-negro-800: #17171b;
+  --color-negro-700: #222228;
+  --color-negro-600: #2e2e35;
+  --color-negro-500: #44444d;
+
+  --color-texto: #f4f4f5;
+  --color-texto-suave: #a1a1aa;
+  --color-texto-tenue: #71717a;
+
+  --shadow-brillo: 0 0 24px -4px rgb(227 20 28 / 0.65);
+  --shadow-brillo-fuerte: 0 0 48px -6px rgb(227 20 28 / 0.85);
+
+  --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-pulso-rojo: pulso-rojo 2.4s ease-in-out infinite;
+  --animate-barrido: barrido 3s linear infinite;
+  --animate-flotar: flotar 6s ease-in-out infinite;
+
+  @keyframes pulso-rojo {
+    0%, 100% { box-shadow: 0 0 0 0 rgb(227 20 28 / 0.55); }
+    50% { box-shadow: 0 0 0 12px rgb(227 20 28 / 0); }
+  }
+  @keyframes barrido {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+  }
+  @keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-negro-950 font-sans text-texto antialiased;
+    min-height: 100dvh;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-extrabold tracking-tight;
+  }
+  ::selection {
+    @apply bg-rojo-500 text-white;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-rojo-400;
+  }
+  /* Barra de scroll de la marca */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-rojo-600) var(--color-negro-900);
+  }
+}
+
+@layer components {
+  /* Contenedor con gutter responsivo: 16px en móvil */
+  .contenedor {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  /* Textura sutil de cuadrícula para fondos */
+  .fondo-cuadricula {
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  /* Corte diagonal característico (esquina inferior derecha), como los paneles de Redragon */
+  .corte-diagonal {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
+  }
+}
+
+/* Mapa del checkout (Leaflet): mapa claro de OpenStreetMap llevado a tonos oscuros */
+.mapa-oscuro .leaflet-tile { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.4); }
+.mapa-oscuro .leaflet-container { background: var(--color-negro-900); font-family: var(--font-sans); }
+.mapa-oscuro .leaflet-control-attribution { background: rgb(5 5 6 / 0.7); color: var(--color-texto-tenue); }
+.mapa-oscuro .leaflet-control-attribution a { color: var(--color-texto-suave); }
+.mapa-oscuro .leaflet-bar a { background: var(--color-negro-800); color: white; border-color: var(--color-negro-600); }
+.mapa-tienda {
+  display: grid; place-items: center; height: 28px; background: var(--color-negro-950); color: white;
+  border: 2px solid var(--color-rojo-500); font: 900 10px/1 var(--font-display); letter-spacing: 0.15em;
+  box-shadow: var(--shadow-brillo);
+}
+.mapa-pin {
+  width: 36px; height: 36px; border-radius: 50% 50% 50% 0; background: var(--color-rojo-500);
+  transform: rotate(-45deg); box-shadow: var(--shadow-brillo-fuerte); animation: pin-cae 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  display: grid; place-items: center;
+}
+.mapa-pin span { width: 12px; height: 12px; border-radius: 50%; background: white; }
+.mapa-ruta { animation: ruta-avanza 1s linear infinite; }
+@keyframes pin-cae { from { transform: translateY(-40px) rotate(-45deg); opacity: 0; } }
+@keyframes ruta-avanza { to { stroke-dashoffset: -16; } }
+
+/* Lenis (scroll suave) */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================================
+   Nota de compra: al imprimir solo sale la hoja (copia montada en <body>)
+   ============================================================ */
+.nota-impresion {
+  display: none;
+}
+@media print {
+  body:has(> .nota-impresion) > :not(.nota-impresion) {
+    display: none !important;
+  }
+  body:has(> .nota-impresion) .nota-impresion {
+    display: block !important;
+  }
+  @page {
+    margin: 10mm;
+  }
+}
+
+/* ============================================================
+   Impresión de reportes del panel: fondo blanco y texto negro
+   (los navegadores no imprimen fondos, el texto blanco no se vería)
+   ============================================================ */
+@media print {
+  body {
+    background: #fff !important;
+  }
+  .imprimible,
+  .imprimible * {
+    color: #111 !important;
+    background: transparent !important;
+    border-color: #ccc !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .imprimible section {
+    break-inside: avoid;
+  }
+  .imprimible .bg-rojo-500 {
+    background: #e3141c !important;
+    print-color-adjust: exact;
+  }
+}

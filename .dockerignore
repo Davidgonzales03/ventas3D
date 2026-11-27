@@ -1,0 +1,7 @@
+# Contexto de la imagen "web" (raíz del proyecto): solo hace falta frontend/ y deploy/
+backend/
+**/node_modules/
+frontend/dist/
+.git/
+.env
+*.bmp

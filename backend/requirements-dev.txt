@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Solo para desarrollo: tipos de Django para el editor y detector de imports sin uso
+django-stubs==6.1.2
+pyflakes==4.0.3

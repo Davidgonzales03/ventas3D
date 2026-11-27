@@ -1,0 +1,3 @@
+# Los scripts que corren en Linux (Docker) deben tener saltos de línea LF
+*.sh text eol=lf
+Caddyfile text eol=lf

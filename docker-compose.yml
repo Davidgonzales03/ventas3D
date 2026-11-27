@@ -1,0 +1,69 @@
+# Producción de EMSERTEC: base de datos + API + tienda con HTTPS.
+# Uso (en el servidor): copiar .env.produccion.example a .env, completarlo y ejecutar `docker compose up -d --build`.
+name: emsertec
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-emsertec}
+      POSTGRES_USER: ${DB_USER:-emsertec}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Falta DB_PASSWORD en .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DEBUG: "False"
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME:-emsertec}
+      DB_USER: ${DB_USER:-emsertec}
+      DB_CONN_MAX_AGE: "60"
+      ALLOWED_HOSTS: ${DOMINIO:?Falta DOMINIO en .env},localhost
+      CSRF_TRUSTED_ORIGINS: https://${DOMINIO}
+      CORS_ALLOWED_ORIGINS: https://${DOMINIO}
+      FRONTEND_URL: https://${DOMINIO}
+    volumes:
+      - media:/datos/media
+      - static:/datos/static
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/web.Dockerfile
+    restart: unless-stopped
+    environment:
+      DOMINIO: ${DOMINIO}
+      CORREO_ADMIN: ${CORREO_ADMIN:-}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - media:/datos/media:ro
+      - static:/datos/static:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  media:
+  static:
+  caddy_data:
+  caddy_config:

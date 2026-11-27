@@ -1,0 +1,4151 @@
+[
+ {
+  "codigo": "RD-K673P",
+  "nombre": "Teclado mecánico Redragon Ucal Pro K673 Black",
+  "categoria": "Teclados",
+  "precio": 690,
+  "modelo": "K673",
+  "descripcion": "Un teclado 75% con teclas premium de PBT, triple conexión, amortiguación gasket, rueda de control metálica y batería de duración extra larga\n\nEL JUEGO SUTIL: El Ucal Pro es un teclado mecánico 75% con teclas premium de PBT, triple conexión, amortiguación gasket, rueda de control y batería de duración extra larga. Además, está equipado con iluminación RGB y un software renovado para la personalización total. ▶ El dragón está en los detalles.\n\nMUY SUAVE: Equipado con los switches silenciosos Redragon Red, el Ucal Pro agrega un elemento extra a la experiencia del tecleo ya que incluye una serie de capas internas de amortiguación con sistema gasket que suavizan el sonido y el tacto de las pulsaciones sin resignar por ello precisión ni respuesta.\n\nTRIPLE CONEXIÓN: Para cada necesidad, una modalidad de conexión. ▶ Bluetooth para el uso inalámbrico casual en múltiples dispositivos. ▶ RF de 2,4 GHz (con dongle USB) para el juego competitivo en modo inalámbrico. ▶ Cable USB-C con adaptador USB-A para el juego competitivo en modo cableado.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Redragon Red, lineal, fuerza de actuación 45 g"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "Sí, a través de tecla FN"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloqueo tecla windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño teclado",
+    "valor": "Compacto 75%"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cable  USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4GHz, Bluetooth 5.0/3.0"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "82 teclas 100% anti-ghosting con full key rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado, teclas de PBT"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "No"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Inglés"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "0,917 kg"
+   }
+  ],
+  "imagen": "RD-K673P.webp",
+  "galeria": [
+   "RD-K673P-1.webp",
+   "RD-K673P-2.webp",
+   "RD-K673P-3.webp",
+   "RD-K673P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/ucal-pro-black/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-K552M",
+  "nombre": "Teclado magnético Redragon Kumara K552 Magnético",
+  "categoria": "Teclados",
+  "precio": 890,
+  "modelo": "K552",
+  "descripcion": "Teclado TKL con switches magnéticos Hall Effect, polling rate de 8.000 Hz, RGB y cable USB-C desmontable. Specs y dónde comprar.\n\nPrecisión y durabilidad con Efecto Hall: El accionamiento magnético con efecto Hall permite una precisión quirúrgica en cada pulsación, ya que elimina los contactos metálicos tradicionales y, con ello, las fallas por desgaste mecánico o el molesto \"doble clic\". ▶ Además, estos switches de última generación están diseñados para ofrecer mayor consistencia, una sensación suave y una vida útil superior a los 100 millones de pulsaciones.\n\nRobustez superior: La experiencia de uso del Kumara Magnetic se ve potenciada por su chasis de ABS reforzado con una placa interna de metal, lo que le otorga mayor peso, estabilidad y firmeza. ▶ En corto: un tanquecito.\n\nPolling rate 8K: Para garantizar que cada acción se registre de forma instantánea, cuenta con una tasa de sondeo (polling rate) de 8000 Hz. Esto se traduce en un tiempo de respuesta de ultra baja latencia (hasta 0,125 ms), ofreciendo una velocidad de transmisión hasta 8 veces mayor que los teclados convencionales. ▶ Una ventaja contundente en juegos de ritmo rápido como los FPS competitivos.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Magnético"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Redragon Magnéticos (tecnología Hall Effect), lineales"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "TKL 80% (87 teclas)"
+   },
+   {
+    "nombre": "Estructura",
+    "valor": "Plástico ABS reforzado con placa interna de metal"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "A través de tecla Fn"
+   },
+   {
+    "nombre": "Bloqueo tecla Window",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí, RGB Chroma Mk. II"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cable USB-C a USB-A extraíble"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% anti-ghosting con Full N-Key Rollover"
+   },
+   {
+    "nombre": "Keycaps",
+    "valor": "ABS de doble inyección"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español Latinoamérica"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "900 g - 1.0 kg"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "35,5 x 12,4 x 3,9 cm"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Sí"
+   }
+  ],
+  "imagen": "RD-K552M.webp",
+  "galeria": [
+   "RD-K552M-1.webp",
+   "RD-K552M-2.webp",
+   "RD-K552M-3.webp",
+   "RD-K552M-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/k552rgb-m-kumara-magnetic/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-K617M",
+  "nombre": "Teclado magnético 60% Redragon Fizz K617 Magnético",
+  "categoria": "Teclados",
+  "precio": 790,
+  "modelo": "K617",
+  "descripcion": "El Fizz Magnetic redefine la velocidad en el segmento competitivo con su formato 60% compacto y tecnología magnética de vanguardia con Hall Effect, Rapid Trigger y DKS, más un polling rate súper veloz de 8000Hz, ofreciendo una respuesta instantánea y una precisión absoluta. Bienvenidos a la era Magnetic.\n\n8K Hyper-Polling Rate: Su tasa de sondeo de 8.000 Hz deriva en un tiempo de respuesta de ultra baja latencia (de hasta 0,125 ms) y asegura que las pulsaciones se registren de manera instantánea. Esto resulta sumamente beneficioso para juegos de ritmo rápido como los FPS competitivos.\n\nEfecto Hall y switches magnéticos UltraMag: El accionamiento magnético con efecto Hall permite una precisión quirúrgica en cada pulsación. Además, los switches magnéticos-lineales UltraMag de última generación con estructura flotante de doble módulo están diseñados para ofrecer mayor consistencia y reducir el balanceo de las teclas.\n\nRapid Trigger: muy rápido: Mientras que un switch tradicional tiene un punto fijo para que la tecla se reinicie, el Rapid Trigger ajusta el punto de actuación de forma dinámica: la tecla se desactiva en el instante en que el dedo comienza a retroceder y se puede volver a reactivar inmediatamente si se vuelve a presionar, sin importar en qué parte del recorrido se encuentre. En español simplificado: teclado-mucho-rápido.",
+  "especificaciones": [
+   {
+    "nombre": "- Tipo Teclado",
+    "valor": "Magnético (Hall Effect) - Formato 60%"
+   },
+   {
+    "nombre": "- Tipo Switch",
+    "valor": "\"Redragon Magnetic (Lineal). (Actuación ajustable de 0.1 mm a 4.0 mm). Son Hot-Swappable (solo compatibles con switches magnéticos).\""
+   },
+   {
+    "nombre": "- Teclas Multimedia",
+    "valor": "\"No dedicadas. (Disponibles a través de atajos con la tecla Fn).\""
+   },
+   {
+    "nombre": "- Bateria",
+    "valor": "\"No tiene. (Funciona exclusivamente con cable para soportar 8000 Hz de Polling Rate).\""
+   },
+   {
+    "nombre": "- Teclas Macro Dedicadas",
+    "valor": "No (se configuran vía software)"
+   },
+   {
+    "nombre": "- Bloqueo Tecla Windows",
+    "valor": "Sí (Game Mode)"
+   },
+   {
+    "nombre": "- Tamaño teclado",
+    "valor": "\"60% Compacto (61 Teclas). (Diseño minimalista para máximo espacio del mouse).\""
+   },
+   {
+    "nombre": "- Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "- Retroiluminado",
+    "valor": "RGB Chroma personalizable (16.8 millones de colores)"
+   },
+   {
+    "nombre": "- Conexion",
+    "valor": "\"Solo Cableada (USB-C a USB-A). (Cable desmontable en ángulo de 90° para mayor comodidad).\""
+   },
+   {
+    "nombre": "- Matriz",
+    "valor": "100% Anti-Ghosting con N-Key Rollover"
+   },
+   {
+    "nombre": "- Construcción",
+    "valor": "Plástico ABS reforzado de alta calidad. Keycaps \"Pudding\" o \"Double Shot\" (depende de la versión/lote exacto)"
+   },
+   {
+    "nombre": "- Anti salpicaduras",
+    "valor": "No certificado (debido a la PCB expuesta para los sensores Hall)"
+   },
+   {
+    "nombre": "- Distribución",
+    "valor": "Generalmente Inglés US (ANSI) para las versiones magnéticas"
+   }
+  ],
+  "imagen": "RD-K617M.webp",
+  "galeria": [
+   "RD-K617M-1.webp",
+   "RD-K617M-2.webp",
+   "RD-K617M-3.webp",
+   "RD-K617M-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/fizz-magnetic/"
+ },
+ {
+  "codigo": "RD-K686P",
+  "nombre": "Teclado mecánico Redragon Eisa Pro K686 WBG",
+  "categoria": "Teclados",
+  "precio": 990,
+  "modelo": "K686",
+  "descripcion": "Un teclado 96% con triple conexión, amortiguación gasket, switch Windows/Mac, rueda de control clicable y batería de duración extra larga\n\nVERSÁTIL, SILENCIOSO, ENCANTADOR: El Eisa es un teclado mecánico de formato 98% con triple conexión, amortiguación gasket, compatibilidad Windows/Mac, rueda de control y batería de duración extra larga. Cuenta también con iluminación RGB Chroma y un encanto retro irresistible. ▶ Bienvenidos a la renovación ;)\n\nSUAVIDAD GASKET: Equipado con los switches silenciosos Manbo Mint, el Eisa agrega un elemento extra a la experiencia del tecleo ya que incluye una serie de capas internas de amortiguación con sistema gasket que suavizan el sonido y el tacto de las pulsaciones sin resignar por ello precisión ni respuesta.\n\nCOMPATIBILIDAD AMPLIADA: Un rasgo genial del Eisa y de otros productos de la última generación Redragon es el switch Windows/Mac que permite presetear el teclado para cualquiera de los dos sistemas operativos de manera inmediata. ▶ Acá no juzgamos a la gente por sus elecciones de SO.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Teclado mecánico"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Mambo mint , lineales"
+   },
+   {
+    "nombre": "Tecla multimedia",
+    "valor": "Sí, a través de FN"
+   },
+   {
+    "nombre": "Tecla macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloque tecla window",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño teclado",
+    "valor": "96% (98 teclas)"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retriluminado",
+    "valor": "Sí, RGB chroma"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cable USB Type-C, PVC, extraíble dongle nano USB 2.4 ghz, bluetooth 5.0"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% Anti-Ghosting con Full Key Rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Diseño tipo Gasket. Placa de policarbonato, amortiguadores de silicona y espuma"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "No"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Inglés"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1.06 kg"
+   }
+  ],
+  "imagen": "RD-K686P.webp",
+  "galeria": [
+   "RD-K686P-1.webp",
+   "RD-K686P-2.webp",
+   "RD-K686P-3.webp",
+   "RD-K686P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/eisa-k686wbg/"
+ },
+ {
+  "codigo": "RD-K737P",
+  "nombre": "Teclado mecánico Redragon Uranus Pro K737",
+  "categoria": "Teclados",
+  "precio": 1090,
+  "modelo": "K737",
+  "descripcion": "Un teclado 75% de perfil bajo con triple conexión, compatibilidad Windows/Mac, cubierta de aluminio y acabado estético vintage. Incluye un layout completo de keycaps extra para customización\n\nSwitches personalizados Silky Frost: El Uranus Pro incorpora los switches exclusivos Silky Frost, interruptores lineales que vienen pre-lubricados de fábrica. Su diseño está orientado a ofrecer un recorrido suave y un sonido thocky distintivo. ▶ Además, cuenta con sockets hot-swap compatibles con switches de 3 y 5 pines, permitiendo una personalización total del hardware de manera sencilla.\n\n100% metal: La distinción principal de este teclado-tanque es su carcasa de aluminio CNC. El cuerpo entero está fabricado en este metal, lo que proporciona un tacto frío premium además de una durabilidad extrema. ▶ Esta construcción sólida previene cualquier tipo de flexión y contribuye significativamente a la calidad sonora y estabilidad del dispositivo.\n\nTriple conexión: Para una adaptación total a cualquier entorno de juego o trabajo, el Uranus Pro ofrece tres opciones de conectividad: ▶ Inalámbrica RF de 2.4 GHz. Conexión súper rápida a través de receptor USB, con gasto de batería mínimo. ▶ Inalámbrica Bluetooth 5.0 / 3.0. Ideal para cuando necesitas no ocupar puertos USB. ▶ Cableada USB-C. Para uso competitivo y carga de su batería de 4000 mAh.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico Custom de gama alta"
+   },
+   {
+    "nombre": "Tamaño teclado",
+    "valor": "TKL (87 teclas)"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Silky Frost (Lineales, pre-lubricados, Hot-Swap)"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Cuerpo de aluminio CNC y estructura Gasket Mount"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Triple modo (2.4 GHz, BT 5.0/3.0, USB-C)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "4000 mAh"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "RGB Chroma con South-Facing LEDs"
+   },
+   {
+    "nombre": "Keycaps",
+    "valor": "PBT con impresión lateral o frontal"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "2.02 kg aproximadamente"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "36.7 x 14.6 x 4.2 cm"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Plástico ABS reforzado y placa de aluminio anodizado"
+   }
+  ],
+  "imagen": "RD-K737P.webp",
+  "galeria": [
+   "RD-K737P-1.webp",
+   "RD-K737P-2.webp",
+   "RD-K737P-3.webp",
+   "RD-K737P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/k737b-rgb-pro-uranus-pro/"
+ },
+ {
+  "codigo": "RD-K724",
+  "nombre": "Teclado mecánico Redragon Ucal LCD K724 con pantalla",
+  "categoria": "Teclados",
+  "precio": 1290,
+  "modelo": "K724",
+  "descripcion": "Un teclado 75% de perfil bajo con triple conexión, compatibilidad Windows/Mac, cubierta de aluminio y acabado estético vintage. Incluye un layout completo de keycaps extra para customización\n\nConstrucción gasket mount: La estructura gasket mount real con juntas de silicona realza la experiencia del tecleo tanto en su componente táctil como sonoro. Internamente, el Ucal LCD Pro integra 5 capas de insonorización (incluyendo espumas PO, IXPE y PET) que absorben las vibraciones y eliminan ecos metálicos. ▶ Sonido thocky y sensación táctil superior directamente desde fábrica, sin necesidad de modificaciones ni intervenciones de ningún tipo.\n\nPantalla LCD interactiva: Te permite visualizar en tiempo real el estado de la batería y el modo de conexión activo. Además, mediante el software dedicado, puedes personalizarla subiendo GIFs animados, transformando el teclado en una pieza central de diseño única.\n\nRueda de control: Complementando la pantalla, la perilla multifunción metálica te permite no solo ajustar el volumen de manera intuitiva, sino también navegar por los menús de la pantalla LCD para realizar ajustes rápidos sin interrumpir el flujo de trabajo o la sesión de juego.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico inalámbrico (Gasket Mount Premium)"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Redragon Yolk Linear (Lineales, pre-lubricados, Hot-Swap)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "4000 mAh de alta capacidad"
+   },
+   {
+    "nombre": "Pantalla",
+    "valor": "LCD 1.14\" personalizable"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "Compacto 75%"
+   },
+   {
+    "nombre": "Tamaño teclado",
+    "valor": "75% Compacto (81 teclas)"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "RGB Chroma South-Facing"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Triple modo (2.4 GHz, BT 5.0/3.0, USB-C)"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Estructura Gasket con 5 capas de insonorización"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% Anti-Ghosting con N-Key Rollover"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1.2 kg aprox"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "33.5 x 14.0 x 4.3 cm"
+   }
+  ],
+  "imagen": "RD-K724.webp",
+  "galeria": [
+   "RD-K724-1.webp",
+   "RD-K724-2.webp",
+   "RD-K724-3.webp",
+   "RD-K724-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/k724rgb-pro-ucal-lcd-pro/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-K719",
+  "nombre": "Teclado mecánico Redragon Eisa LCD K719 con pantalla",
+  "categoria": "Teclados",
+  "precio": 1390,
+  "modelo": "K719",
+  "descripcion": "Un teclado 75% de perfil bajo con triple conexión, compatibilidad Windows/Mac, cubierta de aluminio y acabado estético vintage. Incluye un layout completo de keycaps extra para customización\n\nConstrucción gasket mount: La estructura gasket mount real con juntas de silicona realza la experiencia del tecleo tanto en su componente táctil como sonoro. Internamente, el Eisa LCD Pro integra 5 capas de insonorización (incluyendo espumas PO, IXPE y PET) que absorben las vibraciones y eliminan ecos metálicos. ▶ Sonido thocky y sensación táctil superior directamente desde fábrica, sin necesidad de modificaciones ni intervenciones de ningún tipo.\n\nPantalla LCD interactiva: Te permite visualizar en tiempo real el estado de la batería y el modo de conexión activo. Además, mediante el software dedicado, puedes personalizarla subiendo GIFs animados, transformando el teclado en una pieza central de diseño única.\n\nRueda de control: Complementando la pantalla, la perilla multifunción metálica te permite no solo ajustar el volumen de manera intuitiva, sino también navegar por los menús de la pantalla LCD para realizar ajustes rápidos sin interrumpir el flujo de trabajo o la sesión de juego.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico inalámbrico (Gasket Mount)"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "95% (95 teclas)"
+   },
+   {
+    "nombre": "Tipo de switch",
+    "valor": "Redragon Yolk Linear (Lineales, pre-lubricados, Hot-Swap)"
+   },
+   {
+    "nombre": "Pantalla",
+    "valor": "LCD 1.14\" personalizable (Soporta GIFs)"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Triple modo (2.4 GHz, BT 3.0/5.0, USB-C)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "4000 mAh de Litio"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "RGB Chroma (18 modos + Sincronización musical)"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% Anti-Ghosting con Full N-Key Rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Estructura Gasket con 5 capas de insonorización"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1.16 kg aprox"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "39.4 x 14.4 x 3.9 cm"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Sí (Redragon K719)"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español"
+   }
+  ],
+  "imagen": "RD-K719.webp",
+  "galeria": [
+   "RD-K719-1.webp",
+   "RD-K719-2.webp",
+   "RD-K719-3.webp",
+   "RD-K719-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/k719rgb-pro-eisa-lcd-pro/"
+ },
+ {
+  "codigo": "RD-K526P",
+  "nombre": "Teclado mecánico Redragon Volcano Pro K526",
+  "categoria": "Teclados",
+  "precio": 1190,
+  "modelo": "K526",
+  "descripcion": "Un teclado 75% de perfil bajo con triple conexión, compatibilidad Windows/Mac, cubierta de aluminio y acabado estético vintage. Incluye un layout completo de keycaps extra para customización\n\nTriple conexión: El Volcano Pro ofrece una versatilidad total de uso gracias a sus 3 opciones de conexión. ▶ Bluetooth (3.0/5.0). Para una conexión eficiente con múltiples dispositivos. ▶ RF 2.4GHz. Mediante su receptor USB, garantiza una respuesta inalámbrica súper rápida y con menor gasto de batería. ▶ USB-C cableado. Para uso directo y carga simultánea de su batería interna de 4000 mAh, una capacidad que asegura largas jornadas de autonomía.\n\nPantalla LED y perilla de control: Elementos de control avanzados poco comunes en su segmento, que sabemos que disfrutarás mucho. ▶ Pantalla LED info-island. Ubicada en la parte superior, proporciona información crucial al instante, como el estado de carga de la batería y el modo de conexión activo. ▶ Perilla multifunción dedicada. Permite gestionar el volumen y otros parámetros multimedia de forma rápida e intuitiva, complementando las funciones accesibles mediante la tecla FN.\n\nSistema anti-ghosting: Para asegurar que cada comando se registre con precisión, cuenta con una matriz de 26 teclas con sistema anti-ghosting. Esto evita conflictos durante pulsaciones simultáneas en combinaciones de teclas frecuentes, proporcionando una respuesta fiable tanto en aplicaciones de productividad como en sesiones de juego.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Membrana de alto rendimiento (Mechanical-Feel)"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "Full Size (104 teclas)"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Triple modo (Bluetooth, RF 2.4GHz, USB-C). tecla FN"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "Recargable de 4000 mAh"
+   },
+   {
+    "nombre": "Pantalla",
+    "valor": "LED \"Info-Island\" integrada"
+   },
+   {
+    "nombre": "Controles",
+    "valor": "Perilla multifunción dedicada"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "26 teclas Anti-ghosting"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "ABS reforzado con diseño anti-salpicaduras"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "Aprox. 712 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "446 x 140 x 39 mm"
+   },
+   {
+    "nombre": "Contenido de la caja",
+    "valor": "Teclado, Receptor 2.4GHz, Cable USB-C, Manual"
+   }
+  ],
+  "imagen": "RD-K526P.webp",
+  "galeria": [
+   "RD-K526P-1.webp",
+   "RD-K526P-2.webp",
+   "RD-K526P-3.webp",
+   "RD-K526P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/volcano-pro-k526/"
+ },
+ {
+  "codigo": "RD-K552",
+  "nombre": "Teclado mecánico TKL Redragon Kumara K552 Black Rainbow",
+  "categoria": "Teclados",
+  "precio": 590,
+  "modelo": "K552",
+  "descripcion": "El Kumara es un teclado tenkeyless mecánico; compacto, pero ampliamente funcional y robusto reforzado sobre una placa de acero. Encuéntralo en Redragon.\n\nUn TKL muy fuerte: Un best-seller aclamado, y con razón. El Kumara es un teclado mecánico TKL (sin pad numérico); compacto, pero ampliamente funcional. Y fuerte —muy fuerte—, gracias a que su estructura está reforzada con acero. Es virtualmente irrompible y tiene una durabilidad extraordinaria. Todos sus componentes están diseñados para soportar las exigencias del juego competitivo de alta intensidad. Está preparado para resistir, además, derrames y salpicaduras, gracias a su sistema de drenando y sus switches tipo box.\n\nTeclas de doble inyección: La doble inyección es un sistema de construcción de teclas a partir de dos bloques independientes que encastran a la perfección. Las teclas así construidas son más robustas y no se borronean ni se desgastan con el uso.\n\nFunciones multimedia a través de tecla Fn: Acceso sencillo, a través de una simple combinación de teclas, a todas las funciones multimedia y de navegación de uso cotidiano, como los comandos de reproducir/pausar un video, o volver al inicio en una página web.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico"
+   },
+   {
+    "nombre": "Tipo de switches",
+    "valor": "Redragon Blue o Red, de acuerdo disponibilidad del distribuidor"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "Sí, a través de tecla FN"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloqueo de tecla windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "Tenkeyless (sin pad numérico)"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí. Iluminación RGB Chroma para versión RGB; iluminación Rainbow"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Goma, reforzado. Soporta 12 kg y 10000 flexiones. USB enchapado en oro y filtro anti interferencias"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% anti-ghosting con full key rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado y placa de acero"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Disponible: español (Latinoamérica) | español (España)"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1,06 kg"
+   }
+  ],
+  "imagen": "RD-K552.webp",
+  "galeria": [
+   "RD-K552-1.webp",
+   "RD-K552-2.webp",
+   "RD-K552-3.webp",
+   "RD-K552-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/kumara-k552-br/"
+ },
+ {
+  "codigo": "RD-K630W",
+  "nombre": "Teclado mecánico 60% Redragon Dragonborn K630 White",
+  "categoria": "Teclados",
+  "precio": 490,
+  "modelo": "K630",
+  "descripcion": "El Dragonborn es un teclado mecánico 60%, compacto y súper transportable, con prestaciones óptimas para el juego competitivo de alto nivel: switches Redragon Brown, tecla Fn, bloqueo de tecla de Windows, cable desmontable y la mejor calidad de construcción. Más la debida iluminación RGB, por supuesto.\n\nTamaño 60% Poder 100%: El Dragonborn es un teclado mecánico 60%, compacto, robusto y súper transportable, con prestaciones óptimas para el juego competitivo de alto nivel: switches Redragon Brown, tecla Fn, bloqueo de tecla de Windows, cable desmontable y la mejor calidad de construcción.\n\nSWITCHES REDRAGON: Los interruptores mecánicos Redragon tienen una durabilidad asombrosa de 50 millones de clics, y por ser tipo box, son resistentes al polvo y las salpicaduras. Además, están preparados para el cambio rápido o “hot swap”, por lo que puedes intercambiarlos individualmente por otros interruptores Redragon. ▶ Los Blue son táctiles y clicky. Feedback máximo en cada pulsación. ▶ Los Red son lineales y silenciosos. Livianos, ágiles, stealth. ▶ Los Brown son el punto de equilibrio entre los dos anteriores: silenciosos, con respuesta táctil.\n\nCable desmontable: El cable del Dragonborn es desmontable, con lo que gana una enorme practicidad para trasladarlo libremente de un lado a otro. Su conector USB tipo C en forma de “L”, con entrada en el lateral izquierdo, agrega además un plus de seguridad al evitar desconexiones accidentales. Es perfecto para la utilización en distintos dispositivos de manera muy fácil, rápida y segura.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico"
+   },
+   {
+    "nombre": "Tipo de switches",
+    "valor": "Redragon Brown o Blue (según disponibilidad geográfica)"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "No"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloqueo de tecla windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "Compacto 60%"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "USB-C desmontable"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "61 teclas full rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Inglés"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "0,57 kg"
+   }
+  ],
+  "imagen": "RD-K630W.webp",
+  "galeria": [
+   "RD-K630W-1.webp",
+   "RD-K630W-2.webp",
+   "RD-K630W-3.webp",
+   "RD-K630W-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/dragonborn-k630-white/"
+ },
+ {
+  "codigo": "RD-K621",
+  "nombre": "Teclado low profile Redragon Horus K621 TKL",
+  "categoria": "Teclados",
+  "precio": 790,
+  "modelo": "K621",
+  "descripcion": "Dos presentaciones: Full Size y TKL. Cuentan con conectividad inalámbrica, perfil ultra bajo y retroiluminación RGB Chroma. Conocelos!\n\nInalámbrico triple conexión: La principal diferencia entre las dos versiones del Horus TKL es la conectividad. La versión estándar cuenta con cable USB-C desmontable, con ficha en L. ¡Muy cómodo! La versión Wireless, por su parte, agrega a la conexión cableada dos modalidades inalámbricas: ▶ RF de 2,4 GHz. Súper rápida, sin lag, perfecta para cuando quieres competir. ▶ Bluetooth 5.0. Muy cómoda, para alternar entre varios dispositivos sin esfuerzo. Un amplio rango de opciones que potencian tu libertad de jugador.\n\nBATERÍA LARGA DURACIÓN: El Horus TKL Wireless está equipado con una batería interna que permite hasta 36 horas de uso ininterrumpido sin cable, para que puedas llevarlo de aquí para allá y jugar en cualquier lugar con absoluta comodidad.\n\nTECLAS ESPECIALES: Ambas versiones del Horus TKL vienen equipadas con botones multimedia y de perfil, botón de grabación de macros y una rueda de aluminio moleteado para controlar volumen y brillo.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo teclado",
+    "valor": "Mecánicos / Inalámbricos (Horus K618 RGB FS y Horus K621 RGB TKL)"
+   },
+   {
+    "nombre": "Tipo interruptor",
+    "valor": "Redragon Red Ultra low profile, lineal, fuerza de actuación 45 gr | Redragon Blue Ultra low profile, táctil clicky, fuerza de actuación 55 gr"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "Si, dedicadas"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "Si"
+   },
+   {
+    "nombre": "Bloqueo tecla windows",
+    "valor": "Si"
+   },
+   {
+    "nombre": "Tamaño teclado",
+    "valor": "Full Size (FS) o TKL"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Si, RGB Chroma"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cable desmontable tipo C enchapado en oro, Bluetooth 5.0, dongle RF USB 2.4GHz"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% Anti-Ghosting con Full N-Key Rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado y placa de aluminio anodizado"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Si"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español (LA/ ES) Según región"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "K618 RGB FS 0.724 kg. / K621 RGB TKL 0.594 kg"
+   }
+  ],
+  "imagen": "RD-K621.webp",
+  "galeria": [
+   "RD-K621-1.webp",
+   "RD-K621-2.webp",
+   "RD-K621-3.webp",
+   "RD-K621-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/horus-k621-black-tkl/"
+ },
+ {
+  "codigo": "RD-EISAXL",
+  "nombre": "Teclado mecánico Redragon Eisa XL LCD Pro",
+  "categoria": "Teclados",
+  "precio": 1590,
+  "modelo": "",
+  "descripcion": "Diseñado especialmente para los fieles al formato full-size clásico de 108 teclas, el Eisa XLLCD PRO es un teclado mecánico tri-modo con pantalla LCD que combina la máximacapacidad operativa con la tecnología de insonorización más avanzada.\n\nPantalla LCD + perilla clicable: El plus visual lo aporta la pantalla LCD interactiva que permite monitorear el estado de la batería, el modo de conexión y la hora, además de personalizarse mediante GIFs e imágenes. La pantalla interactúa de manera fluida con la perilla multifunción (knob) que facilita la navegación rápida por los menús.\n\nGasket de 5 capas: Para ofrecer una experiencia acústica y táctil de grado profesional, incorpora una estructura Gasket Mount con 5 capas de insonorización interna. Esta disposición absorbe los impactos mecánicos y elimina las reverberaciones o sonidos metálicos, entregando una pulsación suave, elástica y un perfil sonoro \"thocky\" muy apreciado por los usuarios más exigentes.\n\nSwitches prelubricados + Sockets hot-swap: Viene equipado con los interruptores Yolk, switches de perfil lineal que llegan pre-lubricados de fábrica para garantizar un deslizamiento fluido, silencioso y sin fricciones desde la primera pulsación. Su comportamiento suave se combina con una excelente precisión, haciendo que cada tecleo sea tan cómodo como eficiente. Además, los sockets hot-swap de 3 y 5 pines permiten la personalización máxima del teclado con distintos tipos de switches.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de teclado",
+    "valor": "Mecánico inalámbrico (Gasket Mount)"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "Full Size (108 teclas)"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Yolk (Lineales, pre-lubricados de fábrica)"
+   },
+   {
+    "nombre": "Pantalla y controles",
+    "valor": "Pantalla LCD + Perilla multifunción"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Triple modo (2.4 GHz, Bluetooth, USB-C cableado)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "4000 mAh"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "RGB"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Gasket Mount con 5 capas de amortiguación"
+   },
+   {
+    "nombre": "Anti-salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Switch de cambio rápido Win/Mac"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1058 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "44.6 x 14.3 x 4.0 cm"
+   }
+  ],
+  "imagen": "RD-EISAXL.webp",
+  "galeria": [
+   "RD-EISAXL-1.webp",
+   "RD-EISAXL-2.webp",
+   "RD-EISAXL-3.webp",
+   "RD-EISAXL-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/eisa-xl-lcd-pro/",
+  "preventa_dias": 30
+ },
+ {
+  "codigo": "RD-M999",
+  "nombre": "Mouse inalámbrico Redragon King Ultra M999",
+  "categoria": "Mouse",
+  "precio": 890,
+  "modelo": "M999",
+  "descripcion": "Mouse gamer de 54 g con carcasa de magnesio, sensor de 45.000 DPI y triple conexión: 2.4 GHz, Bluetooth y USB-C. Con dock de carga RGB.\n\nBase de carga RGB: Uno de los valores agregados más importantes del King Ultra es su base de carga que no solo simplifica el proceso al eliminar la necesidad de cables, sino que también funciona como un puerto de exposición estética gracias a su iluminación RGB integrada. ▶ Un trono para el rey.\n\nUltra ligereza: 54 gramos: Su peso de apenas 54 g busca reducir la inercia y la fatiga durante sesiones prolongadas, permitiendo movimientos rápidos y transiciones fluidas que son críticas en entornos de alta exigencia.\n\nTriple conexión: Para garantizar versatilidad en cualquier escenario, el King Ultra cuenta con tres modalidades de conexión. ▶ Inalámbrica de 2,4 GHz. Para una respuesta de alta velocidad y bajo consumo de energía. ▶ Bluetooth 5.1. Ideal para productividad en múltiples dispositivos sin necesidad de receptores adicionales ni conexión USB. ▶ Cableada USB-C. Utiliza un cable paracord ultra-flexible que minimiza la fricción, ofreciendo una experiencia similar al modo inalámbrico mientras se recarga la batería de polímero de litio de 400 mAh.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de mouse",
+    "valor": "Óptico, inalámbrico de alta gama"
+   },
+   {
+    "nombre": "Sensor",
+    "valor": "Custom Redragon 3953"
+   },
+   {
+    "nombre": "DPI",
+    "valor": "50 a 45.000"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano (50M de clics)"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Triple modo (2.4 GHz, BT 5.1, USB-C)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "Polímero de litio de 400 mAh"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 / 250 / 500 / 1000 Hz"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "6 programables"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "54 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "121 x 64 x 38 mm"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Base de carga RGB, cable Paracord, stickers decorativos"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Sí"
+   }
+  ],
+  "imagen": "RD-M999.webp",
+  "galeria": [
+   "RD-M999-1.webp",
+   "RD-M999-2.webp",
+   "RD-M999-3.webp",
+   "RD-M999-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/m999-king-ultra/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-M997",
+  "nombre": "Mouse inalámbrico Redragon Prism Pro M997",
+  "categoria": "Mouse",
+  "precio": 590,
+  "modelo": "M997",
+  "descripcion": "Solo 55 g con estructura honeycomb de magnesio. El M997 Prism Pro combina sensor PAW3395, 1000 Hz y switches de 80M de clics. Conoce más.\n\nCompacto y súper ligero: Con un peso de apenas 55 g, el Prism Pro se posiciona como uno de los ratones más livianos del mercado. Este diseño ultra-ligero busca reducir la inercia en movimientos rápidos y minimizar la fatiga del brazo durante sesiones prolongadas. ▶ Además, sus pies de PTFE de baja fricción aseguran un deslizamiento suave y consistente sobre cualquier superficie.\n\nCable de paracord Superflex: Este cable está fabricado con materiales extremadamente flexibles que eliminan la resistencia y los tirones, ofreciendo una sensación de libertad de movimiento prácticamente idéntica a la del modo inalámbrico. ▶ Cuando se juega por los puntos, se juega cableado ;)\n\nTriple conexión: Adicionalmente, para adaptarse a cualquier configuración o dispositivo, el Prism Pro ofrece versatilidad total con su sistema de triple conexión. ▶ Inalámbrica RF de 2,4 GHz. Con una latencia de apenas 1 ms para un desempeño de grado competitivo con mínimo gasto de batería. ▶ Bluetooth 5.0. Ideal para productividad en múltiples dispositivos. ▶ Cableada. Conexión USB-C para una latencia cero y carga simultánea.",
+  "especificaciones": [
+   {
+    "nombre": "Botones Programables",
+    "valor": "8 botones"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Fingertip / Claw"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Diestro"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Paracord \"Superflex\" Usb C desmontable"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Triple modo: Inalábrica, 2.4 GHz, bluetooth 5.0 y cableada"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "Recargable"
+   },
+   {
+    "nombre": "Modelo Sensor",
+    "valor": "Pixart PAW 3395"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano Blue Shell Pink Dot"
+   },
+   {
+    "nombre": "DPI",
+    "valor": "26.000"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "1000 Hz"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "55 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "117 x 60 x 39 mm"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Carcasa de aleación de magnesio con diseño honeycomb, pies de PTFE"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Sí"
+   }
+  ],
+  "imagen": "RD-M997.webp",
+  "galeria": [
+   "RD-M997-1.webp",
+   "RD-M997-2.webp",
+   "RD-M997-3.webp",
+   "RD-M997-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/m997-pro-1k-prism-pro/",
+  "preventa_dias": 21
+ },
+ {
+  "codigo": "RD-M916-4K",
+  "nombre": "Mouse inalámbrico Redragon King Pro 4K M916",
+  "categoria": "Mouse",
+  "precio": 690,
+  "modelo": "M916",
+  "descripcion": "100% enfocado en el rendimiento, el K1ng Pro es nuestro ratón tope de gama para los jugadores más competitivos.\n\nLIVIANO Y ÁGIL: Con un peso total de tan sólo 50 gramos, un tamaño mediano-pequeño y los clásicos patines de teflón Redragon, el K1ng Pro se desliza con agilidad y precisión. Está preparado para competir al máximo nivel.\n\nTRIPLE CONEXIÓN: El K1ng Pro ofrece tres modalidades de conexión para distintas necesidades. ▶ Bluetooth para el uso casual en múltiples dispositivos. ▶ RF (con dongle USB) para el juego competitivo en modo inalámbrico. ▶ Cable de paracord USB-C (con convertidor USB-C/A) para el juego competitivo en modo cableado. ¡Todo calculado!\n\nEL BRILLO, ADENTRO: Un factor clave del poder del K1ng Pro es la alta calidad de sus componentes internos, tanto en lo que respecta al sensor como a los switches. En ambos casos, se trata de componentes tope de gama que permiten alcanzar el máximo rendimiento. ▶ Sensor óptico Pixart 3395. Lo mejor en sensores inalámbricos. ▶ Switches principales Huano Blue Shell Blue Dot, para 50 millones de clics. ¡La realeza!",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "5"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, claw, fingertip"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Simétrico"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Paracord"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Inalámbrica 2.4 GHz con dongle USB-C | Bluetooth | Cableada USB-C a USB-A"
+   },
+   {
+    "nombre": "Modelo sensor",
+    "valor": "Pixart 3395"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano Blue Shell Blue Dot"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "No"
+   },
+   {
+    "nombre": "DPI mínimo",
+    "valor": "50"
+   },
+   {
+    "nombre": "DPI máximo",
+    "valor": "26000"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 / 4000 Hz"
+   },
+   {
+    "nombre": "Sistema de pesas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "50 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "120,8 * 64,3 * 37,9 mm"
+   }
+  ],
+  "imagen": "RD-M916-4K.webp",
+  "galeria": [
+   "RD-M916-4K-1.webp",
+   "RD-M916-4K-2.webp",
+   "RD-M916-4K-3.webp",
+   "RD-M916-4K-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/king-pro-4k-m916-black/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-M917",
+  "nombre": "Mouse inalámbrico Redragon St4r Pro M917",
+  "categoria": "Mouse",
+  "precio": 490,
+  "modelo": "M917",
+  "descripcion": "Ratón competitivo con conexiones inalámbricas BT y 2.4G, más cable de paracord. Incluye sensor premium Pixart, switches Huano y batería de alto rendimiento.\n\nSUAVIDAD DE MOVIMIENTO: Con sus escasos 60 gramos de peso y los clásicos patines de teflón Redragon, el St4r Pro se desliza con suavidad máxima tanto en modo inalámbrico como en modo cableado, gracias a su cable de paracord de máxima calidad.\n\nTRIPLE CONEXIÓN: El St4r Pro ofrece tres modalidades de conexión para distintas necesidades. ▶ Bluetooth para el uso casual en múltiples dispositivos. ▶ RF (con dongle USB) para el juego competitivo en modo inalámbrico. ▶ Cable de paracord USB-C (con convertidor USB-C/A) para el juego competitivo en modo cableado. ¡Para todos los gustos!\n\nSE LUCE POR DENTRO: El St4r Pro está equipado con elementos de alta calidad tanto en lo que respecta al sensor como a los switches. En ambos casos, se trata de componentes premium que permiten alcanzar el máximo rendimiento. ▶ Sensor óptico Pixart 3395. Sencillamente, lo mejor que existe en el mercado en sensores inalámbricos. ▶ Switches principales Huano preparados para resistir hasta 20 millones de clics.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "5"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, claw, fingertip"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Derecho"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Paracord de 1,8 m"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Inalámbrica 2.4 GHz con dongle USB-C | Bluetooth | Cableada USB-C a USB-A"
+   },
+   {
+    "nombre": "Modelo sensor",
+    "valor": "Pixart 3395"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano, 20 millones de clicks"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Sólo scroll"
+   },
+   {
+    "nombre": "DPI minimo",
+    "valor": "50"
+   },
+   {
+    "nombre": "DPI maximo",
+    "valor": "26000"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 / 1000 Hz"
+   },
+   {
+    "nombre": "Sistema de pesas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "61 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "12,5 * 6,6 * 3,8 cm"
+   }
+  ],
+  "imagen": "RD-M917.webp",
+  "galeria": [
+   "RD-M917-1.webp",
+   "RD-M917-2.webp",
+   "RD-M917-3.webp",
+   "RD-M917-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/st4r-m917/"
+ },
+ {
+  "codigo": "RD-M724",
+  "nombre": "Mouse inalámbrico Redragon King M724",
+  "categoria": "Mouse",
+  "precio": 390,
+  "modelo": "M724",
+  "descripcion": "Ratón competitivo con cable de paracord y diseño minimalista. Incluye sensor Pixart y switches Huano de alta calidad para maximizar el rendimiento.\n\nFLOTA: Con apenas 50 gramos de peso, cable premium de paracord y los clásicos patines de teflón Redragon, el K1ng se desliza sobre la alfombrilla con suavidad total para otorgar al jugador la máxima precisión posible.\n\nRINDE: En lo que respecta a elementos internos clave como el sensor o los switches, el K1ng entrega: está equipado con componentes de alta calidad que permiten alcanzar un rendimiento realmente competitivo. ▶ Sensor óptico Pixart 3327. Un sensor competitivo para gaming y esports. ▶ Switches principales Huano, preparados para resistir 20 millones de clics.\n\nDISEÑO MINIMALISTA: Este ratón prescinde de ornamentos habituales como la retroiluminación RGB para concentrarse al 100% en el rendimiento. Para optimizar el agarre y evitar los clics en falso, el K1ng rechaza los típicos botones extra de la parte superior, aunque incluye un botón de DPI en la parte inferior y dos botones laterales.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "5"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, claw, fingertip"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Simétrico"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Paracord"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cableada USB-C a USB-A"
+   },
+   {
+    "nombre": "Modelo sensor",
+    "valor": "Pixart 3327"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano Blue Shell Blue Dot"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "No"
+   },
+   {
+    "nombre": "DPI mínimo",
+    "valor": "200"
+   },
+   {
+    "nombre": "DPI máximo",
+    "valor": "12400"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 / 1000 Hz"
+   },
+   {
+    "nombre": "Sistema de pesas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "42 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "120,8 * 64,3 * 37,9 mm"
+   }
+  ],
+  "imagen": "RD-M724.webp",
+  "galeria": [
+   "RD-M724-1.webp",
+   "RD-M724-2.webp",
+   "RD-M724-3.webp",
+   "RD-M724-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/k1ng-m724/"
+ },
+ {
+  "codigo": "RD-M719W",
+  "nombre": "Mouse inalámbrico Redragon Invader M719",
+  "categoria": "Mouse",
+  "precio": 290,
+  "modelo": "M719",
+  "descripcion": "El ratón gaming Invader te ayudará a ganar en juegos en donde la velocidad y precisión importan, desde shooters a los MOBA. Encuéntralo en Redragon.\n\nWIRELESS DE ALTA VELOCIDAD: El Invader Pro está equipado con conexión wireless RF de 2,4 GHz con dongle USB. Esta conexión de alta velocidad permite jugar en modo inalámbrico sin lag. ¡No le tengas miedo al wireless!\n\nCABLE PREMIUM: Adicionalmente, mientras cargas la batería, puedes continuar jugando en modo cableado con el cable premium de paracord, ultraliviano y anti enredos. ▶ ¡Listo para rushear!\n\nSensor óptico Pixart 3325: Un sensor que realmente destaca en su gama. Tanto el rango de DPI que permite manejar como su rendimiento en los distintos apartados técnicos le confieren un perfil auténticamente competitivo.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "8"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Claw, Fingertip"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Paracord de 1.8 m"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Paracord de 1.8 m"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Inalámbrica 2.4 Ghz con Dongle USB/cableado USB"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "Li-Ion 700mAh 3.7V"
+   },
+   {
+    "nombre": "Modelo sensor",
+    "valor": "Pixart 3325 óptico"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano, 20 millones de clicks"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Si, RGB Chroma"
+   },
+   {
+    "nombre": "DPI minimo",
+    "valor": "100"
+   },
+   {
+    "nombre": "DPI maximo",
+    "valor": "10000"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 Hz / 1000 Hz"
+   },
+   {
+    "nombre": "Sistema de pesas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "89.4 gr"
+   }
+  ],
+  "imagen": "RD-M719W.webp",
+  "galeria": [
+   "RD-M719W-1.webp",
+   "RD-M719W-2.webp",
+   "RD-M719W-3.webp",
+   "RD-M719W-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/invader-m719-wireless/"
+ },
+ {
+  "codigo": "RD-M808W",
+  "nombre": "Mouse inalámbrico Redragon Storm Pro M808 White",
+  "categoria": "Mouse",
+  "precio": 350,
+  "modelo": "M808",
+  "descripcion": "El M808-KS Storm Pro es el ratón inalámbrico que estabas esperando, con tecnología wireless para darle un plus de libertad a tus movimientos.\n\nTu flick será insuperable: Con conectividad dual mode, inalámbrica sin latencia y cableada de Paracord; con una batería de altísima capacidad; con un gran sensor y grandes interruptores, el Storm Pro M808-KS es el ratón que te llevará a descubrir lo que es la libertad en el juego.\n\nWireless + Paracord: lo mejor de lo mejor: El sistema inalámbrico de 2,4 GHz del Storm Pro es de tan alta velocidad que virtualmente anula la latencia y proporciona una respuesta instantánea, absolutamente fiable. Además, incluye un cable extraíble de Paracord ultra liviano, el material óptimo para el juego cableado.\n\nMáxima precisión: En el juego competitivo, el sensor importa y mucho. Por eso, el Storm Pro incorpora el Pixart PMW 3335 óptico: un sensor de una precisión superlativa, con una lectura de movimiento impecable incluso en altos niveles de aceleración.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "8"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, Claw, Fingertip"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Derecho"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Con cable mallado de 1.8 m"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Inalámbrica 2.4 Ghz con Dongle USB/ Cableado USB"
+   },
+   {
+    "nombre": "Modelo sensor",
+    "valor": "Pixart PAW 3335 óptico"
+   },
+   {
+    "nombre": "Interruptores",
+    "valor": "Huano, 20 millones de clicks"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Si, RGB Chroma"
+   },
+   {
+    "nombre": "DPI mínimo",
+    "valor": "100"
+   },
+   {
+    "nombre": "DPI máximo",
+    "valor": "16000"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 Hz / 1000 Hz"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "96.5gr"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "12.7x6.6x4 cm"
+   },
+   {
+    "nombre": "Sistema de pesas",
+    "valor": "No"
+   }
+  ],
+  "imagen": "RD-M808W.webp",
+  "galeria": [
+   "RD-M808W-1.webp",
+   "RD-M808W-2.webp",
+   "RD-M808W-3.webp",
+   "RD-M808W-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/storm-pro-m808-ks-white/"
+ },
+ {
+  "codigo": "RD-M711",
+  "nombre": "Mouse gamer Redragon Cobra FPS M711",
+  "categoria": "Mouse",
+  "precio": 220,
+  "modelo": "M711",
+  "descripcion": "Mouse gamer Cobra FPS M711: sensor Pixart P3327 de hasta 6.200 DPI, switches ópticos, 8 botones programables y RGB. Pensado para shooters.\n\nPRECISIÓN TOTAL: ¿Lo tuyo son los juegos FPS? Llegaste al lugar indicado. El Cobra FPS tiene switches ópticos y un sensor magnífico, digno de un verdadero depredador. Además cuenta con cable mallado de 1,8 m, iluminación RGB Chroma y 8 botones programables.\n\nMás clics, más rápidos: Los micro switches ópticos poseen una vida útil mucho mayor que los switches mecánicos: hasta 50 millones de clics. En términos de durabilidad, son realmente imbatibles.\n\nMicro texturas: Las líneas suaves con micro texturas similares a un panal de abejas ayudan a que el agarre sea más sensitivo y mucho más cómodo que en un ratón convencional.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "8"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, claw"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Derecho"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Mallado de 1,8 m"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cableado USB"
+   },
+   {
+    "nombre": "Modelo de sensor",
+    "valor": "Pixart P3327 óptico"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "LK ópticos MJ1.0 DIP (hasta 50 millones de clics)"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "DPI mínimo",
+    "valor": "100"
+   },
+   {
+    "nombre": "DPI máximo",
+    "valor": "6200"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 Hz / 1.000 Hz"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "105 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "12.7 x 6,6 x 4 cm"
+   },
+   {
+    "nombre": "Sistema de Pesas",
+    "valor": "No"
+   }
+  ],
+  "imagen": "RD-M711.webp",
+  "galeria": [
+   "RD-M711-1.webp",
+   "RD-M711-2.webp",
+   "RD-M711-3.webp",
+   "RD-M711-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/mouse-gamer-redragon-cobra-fps/"
+ },
+ {
+  "codigo": "RD-M908",
+  "nombre": "Mouse gamer MMO Redragon Impact M908",
+  "categoria": "Mouse",
+  "precio": 290,
+  "modelo": "M908",
+  "descripcion": "El mouse gamer Impact M908 rinde perfectamente bien en cualquier tipo de juegos, pero está optimizado y destaca para MOBA y MMORPG. Encuéntralo en Redragon.\n\nUn especialista: El Impact es un ratón gamer que rinde perfectamente bien en cualquier tipo de juegos, pero está optimizado para ser un especialista en MOBA y MMORPG. Sus doce botones laterales, por ejemplo, o su apoyo completo, con descanso para los dedos meñique y anular, le permiten destacarse y sobresalir en esos géneros. ▶ Con un excelente sensor: el P3327 óptico de Pixart. ▶ Con cable mallado súper resistente de 1,8 m de largo. ▶ Con patines de teflón para un desplazamiento suave. Y mucho más. ¡Conócelo!\n\nPeso regulable: ¿Cuál es el peso ideal de un ratón? El que tú decidas. El Impact posee 8 pesas extraíbles de 2,4 g para que puedas encontrar el peso que mejor se ajusta a tu estilo de juego.\n\nFuego rápido + indicadores led: ▶ El Impact cuenta con un botón preconfigurado para fuego rápido que acciona ráfagas en las que un solo clic vale por tres. Para esas circunstancias que sólo resuelve la fuerza bruta. ▶ Además de su retroiluminación RGB con cambio de color y efectos dinámicos, el Impact posee 4 leds en la parte superior que indican el perfil de DPI activo, y 2 botones preconfigurados para el cambio rápido o al-vuelo.",
+  "especificaciones": [
+   {
+    "nombre": "Botones programables",
+    "valor": "18"
+   },
+   {
+    "nombre": "Tipo de agarre",
+    "valor": "Palm, claw"
+   },
+   {
+    "nombre": "Orientación",
+    "valor": "Derecho"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Mallado de 1,8 m"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Cableado USB"
+   },
+   {
+    "nombre": "Modelo de sensor",
+    "valor": "Pixart 3327 óptico"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Huano/20 millones de clics"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "DPI mínimo",
+    "valor": "100"
+   },
+   {
+    "nombre": "DPI máximo",
+    "valor": "12.400"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "125 Hz / 1.000 Hz"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "135 g"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "12,2 x 9,2 x 4,2 cm"
+   },
+   {
+    "nombre": "Sistema de Pesas",
+    "valor": "Sí, 8 pesas 2,4 g"
+   }
+  ],
+  "imagen": "RD-M908.webp",
+  "galeria": [
+   "RD-M908-1.webp",
+   "RD-M908-2.webp",
+   "RD-M908-3.webp",
+   "RD-M908-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/impact-m908/"
+ },
+ {
+  "codigo": "RD-H510P",
+  "nombre": "Audífonos inalámbricos Redragon Zeus Pro H510",
+  "categoria": "Audio",
+  "precio": 890,
+  "modelo": "H510",
+  "descripcion": "Estos auris son súper completos: tienen retroiluminación RGB, micrófono desmontable, calidad de sonido excelente, sistema 7.1 virtual, conexión vía Bluetooth y construcción cómoda y robusta.\n\nAURICULARES NIVEL DIOS: Estos auris son súper completos: tienen retroiluminación RGB, micrófono desmontable, calidad de sonido excelente, sistema 7.1 virtual, conexión vía Bluetooth y construcción cómoda y robusta. El Dios de los audífonos de Redragon.\n\nMICRÓFONO DESMONTABLE: Al ser desmontable, te permite retirarlo las veces que quieras para concentrarte en escuchar la acción del juego. Como si fuera poco, el nivel de audio de este mic es increíble gracias a su filtro anti pop y unidireccionalidad: el aliado ideal para tus transmisiones en vivo o tus conversaciones en línea.\n\nCONEXIÓN BLUETOOTH: Su conexión inalámbrica Bluetooth 5.2 permite el emparejamiento rápido con múltiples dispositivos: lo que significa verdadera libertad para ti, mortal.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "7.1 Virtual"
+   },
+   {
+    "nombre": "Tipo de copa",
+    "valor": "Circumaurales: Este tipo de auriculares se coloca rodeando completamente la oreja. Almohadillas de tela con relleno de espuma suave"
+   },
+   {
+    "nombre": "Material Diadema",
+    "valor": "Metalica, Ajustable, Integrada a la estructura"
+   },
+   {
+    "nombre": "Bateria",
+    "valor": "Li-Ion 750mAh, 3,7V"
+   },
+   {
+    "nombre": "Conectores",
+    "valor": "Dongle RF, Bluetooth V5.2, Cable USB-C a USB-A"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "No"
+   },
+   {
+    "nombre": "Frecuencia de Respuesta",
+    "valor": "20 - 20k Hz"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "64 Ohm"
+   },
+   {
+    "nombre": "Diametro del diafragma",
+    "valor": "53 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "111±3 dB"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Si, retroiluminado RGB"
+   },
+   {
+    "nombre": "Tipo de cable",
+    "valor": "1,6 m mallado USB-C a USB-A"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "276 gr"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No"
+   }
+  ],
+  "imagen": "RD-H510P.webp",
+  "galeria": [
+   "RD-H510P-1.webp",
+   "RD-H510P-2.webp",
+   "RD-H510P-3.webp",
+   "RD-H510P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/zeus-pro/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-H510XW",
+  "nombre": "Audífonos gamer Redragon Zeus X H510 White",
+  "categoria": "Audio",
+  "precio": 690,
+  "modelo": "H510",
+  "descripcion": "Los Zeus X cuentan con retroiluminación RGB, lo cual indudablemente les agrega un atractivo diferencial.\n\nEscucha: esto es el todo: Potentes, hermosos, totales. Con retroiluminación RGB, un micrófono excepcional, construcción cómoda y robusta, y —lo más importante— una calidad de sonido arrolladora, los aclamados Zeus vuelven con más: ▷ Versión cableada: USB con controlador integrado. ▷ Versión wireless: dongle RF + 3,5 mm con TRRS. Conócelos y experimenta la totalidad.\n\nUn micrófono excepcional: El elogiadísimo micrófono de los Zeus clásicos se perpetúa en los Zeus X con toda su fuerza y su calidad: con filtro de espuma antipop, con cancelación de ruidos, con una fidelidad de captura extraordinaria. No sólo elevará apreciablemente la nitidez de tus conversaciones en línea, también te dará la posibilidad de transmitir en vivo con el nivel de audio que necesitas para ganarte a tu público.\n\nSutileza y estilo: La diferencia más palpable entre los Zeus clásicos y los Zeus X radica en que estos últimos cuentan con retroiluminación: RGB completo en la versión cableada; 7 colores en la versión wireless. Los Zeus X brillan, y lo hacen con una sutileza y un estilo que invita a detenerse y, simplemente, contemplar.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "7.1 Virtual"
+   },
+   {
+    "nombre": "Tipo de copas",
+    "valor": "Circumaurales (este tipo de auriculares se coloca rodeando completamente la oreja). Almohadillas de tela suave con memory foam"
+   },
+   {
+    "nombre": "Material de diadema",
+    "valor": "Metálica, ajustable, integrada a la estructura"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "No"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "50 - 20k Hz"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "64 Ohm"
+   },
+   {
+    "nombre": "Diámetro del diafragma",
+    "valor": "53 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "98 dB"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Si, retroiluminado RGB"
+   },
+   {
+    "nombre": "Tipo de cable",
+    "valor": "2 m. mallado con controles integrados"
+   },
+   {
+    "nombre": "Conectores",
+    "valor": "USB enchapado con filtro para interferencias"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "338 grs"
+   },
+   {
+    "nombre": "Software",
+    "valor": "Si"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "2.2k Ohm"
+   }
+  ],
+  "imagen": "RD-H510XW.webp",
+  "galeria": [
+   "RD-H510XW-1.webp",
+   "RD-H510XW-2.webp",
+   "RD-H510XW-3.webp",
+   "RD-H510XW-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/zeus-x-white/"
+ },
+ {
+  "codigo": "RD-H510L",
+  "nombre": "Audífonos gamer Redragon Zeus Lite H510",
+  "categoria": "Audio",
+  "precio": 490,
+  "modelo": "H510",
+  "descripcion": "Estéreo analógico, rendimiento profesional\n\nCopas suaves envolventes: El diseño circumaural cerrado de las copas está pensado para lograr un aislamiento pasivo eficiente, potenciando el efecto inmersivo. ▶ Sus almohadillas están recubiertas de tela microperforada que permite una mejor ventilación durante sesiones de uso prolongadas, evitando el exceso de calor y asegurando un calce cómodo.\n\nDiadema metálica: La integridad estructural del set está garantizada por una diadema metálica flexible y ajustable que otorga una resistencia superior ante el uso intensivo, mientras que su recubrimiento de cuerina acolchada asegura que el peso se distribuya uniformemente, manteniendo la ergonomía y el confort en todo momento.\n\nConector analógico 2 en 1: Para garantizar la máxima versatilidad entre plataformas, cuenta con un conector de 3,5 mm (TRRS) de 4 polos, que integra audio y micrófono en un solo pin. Esto lo hace compatible de forma directa con smartphones, tablets y consolas. ▶ Además, incluye un adaptador en \"Y\" para PC, permitiendo separar las señales en dos conectores de 3,5 mm independientes para aquellos sistemas que lo requieran.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "Estéreo (Analógica)"
+   },
+   {
+    "nombre": "Diámetro del diafragma",
+    "valor": "53 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "64 Ohm"
+   },
+   {
+    "nombre": "Respuesta de frecuencia",
+    "valor": "20 Hz a 20 kHz"
+   },
+   {
+    "nombre": "Micrófono",
+    "valor": "Unidireccional, flexible y desmontable"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Jack 3.5 mm (TRRS) + Adaptador en \"Y\" (incluido)"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "2 metros de goma de alta resistencia"
+   },
+   {
+    "nombre": "Materiales",
+    "valor": "Diadema metálica y almohadillas de tela"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "253 g aproximadamente"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No (Plug & Play)"
+   }
+  ],
+  "imagen": "RD-H510L.webp",
+  "galeria": [
+   "RD-H510L-1.webp",
+   "RD-H510L-2.webp",
+   "RD-H510L-3.webp",
+   "RD-H510L-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/h510-lit/"
+ },
+ {
+  "codigo": "RD-H541",
+  "nombre": "Audífonos gamer Redragon Cragblade H541",
+  "categoria": "Audio",
+  "precio": 590,
+  "modelo": "H541",
+  "descripcion": "Auriculares gamer Redragon Cragblade H541: drivers de 53 mm, micrófono desmontable, jack 3.5 mm y cable trenzado. Compatibles con PC, PS, Xbox y Switch.\n\nCopas suaves envolventes: El diseño del Cragblade prioriza la ergonomía mediante el uso de almohadillas de felpa (plush) que envuelven la oreja completamente. Estas copas suaves, junto con una diadema ajustable, están diseñadas para permitir un uso cómodo durante todo el día, reduciendo la presión y proporcionando un aislamiento pasivo efectivo contra el ruido exterior.\n\nAltavoces de 53 mm: La calidad acústica está respaldada por una unidad de diafragma de 53 mm, un tamaño superior al estándar que permite una reproducción de audio más potente y detallada. ▶ Con una potencia nominal de 10mW y una máxima de 20mW, estos altavoces ofrecen un rendimiento estéreo equilibrado, ideal para identificar con precisión efectos de sonido en juegos o disfrutar de contenido multimedia con claridad.\n\nConector analógico 2 en 1: La conexión universal analógica de 3,5 mm facilita su uso inmediato en prácticamente cualquier dispositivo sin necesidad de software adicional. ▶ Para mayor durabilidad y libertad de movimiento, cuenta con un cable trenzado (braided) de aproximadamente 2 metros de largo, que incluye un sistema de control integrado en el cable (line-in) para ajustar el audio de forma rápida y sencilla.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "Estéreo analógico"
+   },
+   {
+    "nombre": "Diámetro del diafragma",
+    "valor": "53 mm"
+   },
+   {
+    "nombre": "Potencia máxima",
+    "valor": "20mW"
+   },
+   {
+    "nombre": "Micrófono",
+    "valor": "Omnidireccional y desmontable"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Jack 3.5 mm"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Compacto 75%"
+   },
+   {
+    "nombre": "Compatibilidad",
+    "valor": "Trenzado de 2.0 metros con control integrado"
+   },
+   {
+    "nombre": "Materiales",
+    "valor": "PC, Mac, Mobile, Switch, PS, Xbox"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "Construcción en ABS y almohadillas de felpa"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "276 ± 10 g"
+   }
+  ],
+  "imagen": "RD-H541.webp",
+  "galeria": [
+   "RD-H541-1.webp",
+   "RD-H541-2.webp",
+   "RD-H541-3.webp",
+   "RD-H541-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/h541-cragblade/"
+ },
+ {
+  "codigo": "RD-H610",
+  "nombre": "Audífonos inalámbricos con ANC Redragon Vibecore H610",
+  "categoria": "Audio",
+  "precio": 690,
+  "modelo": "H610",
+  "descripcion": "Los Vibecore H610 llegan para marcar un nuevo estándar en tu experiencia gamer ya que incorporan Cancelación Activa de Ruido (ANC), una tecnología que te permite sumergirte en tus partidas o tu música y, literalmente, apagar las distracciones del mundo exterior.\n\nSistema ANC: Este sistema bloquea entre -35 y -40 dB de sonido ambiental gracias a micrófonos integrados que captan el ruido externo y generan ondas inversas para neutralizarlo. Ni los bocinazos de la calle ni los ladridos de Firulais podrán distraerte de tu música o tu tryhardeo.\n\nDiseño versátil y comodidad plegable: Con un diseño circumaural que rodea la oreja, ofrecen suavidad al tacto y excelente aislamiento pasivo. Su diadema metálica con refuerzos en ABS y almohadilla de cuero sintético asegura comodidad en sesiones prolongadas. Además, su estructura plegable y estilo urbano los convierten en el compañero ideal para llevar a cualquier parte.\n\nPotencia y fidelidad en cada frecuencia: Equipados con diafragmas de 40 mm e imanes de neodimio, entregan un audio estéreo potente y equilibrado, con respuesta de frecuencia de 20 Hz a 20 kHz. Los graves se sienten profundos y los agudos claros, garantizando una experiencia inmersiva tanto en juegos como en música.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "Stereo, ANC"
+   },
+   {
+    "nombre": "Tipo de copa",
+    "valor": "Circumaurales (rodean completamente la oreja). Tacto suave"
+   },
+   {
+    "nombre": "Material Diadema",
+    "valor": "Metálica, plástico ABS, ajustable, almohadilla de cuero sintético"
+   },
+   {
+    "nombre": "Bateria",
+    "valor": "Li-Ion 500mAh, 3,7V"
+   },
+   {
+    "nombre": "Conectores",
+    "valor": "Bluetooth V5.3, AUX 3.5mm, USB-C a USB-A para carga"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "No"
+   },
+   {
+    "nombre": "Frecuencia de Respuesta",
+    "valor": "20 - 20k Hz"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "16Ω±15% Ohm"
+   },
+   {
+    "nombre": "Diámetro del diafragma",
+    "valor": "40 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "-34±3dB"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "No"
+   },
+   {
+    "nombre": "Tipo de cable",
+    "valor": "AUX 2m engomado de alta resistencia, USB 1.8m engomado de alta resistencia"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "249 g"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No"
+   }
+  ],
+  "imagen": "RD-H610.webp",
+  "galeria": [
+   "RD-H610-1.webp",
+   "RD-H610-2.webp",
+   "RD-H610-3.webp",
+   "RD-H610-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/vibecore-h610/"
+ },
+ {
+  "codigo": "RD-H848",
+  "nombre": "Audífonos inalámbricos Redragon Ire Pro H848",
+  "categoria": "Audio",
+  "precio": 790,
+  "modelo": "H848",
+  "descripcion": "Lanzamos oficialmente los nuevos auriculares wireless Ire Pro: 3 versiones de color, 3 modos de conexión, mucho renidmiento. ¡Conócelos!\n\nSONIDO EN LIBERTAD: Los Ire Pro son auriculares estéreo súper livianos con micrófono desmontable, diseñados para incrementar la libertad en el juego. Están equipados con dos modalidades de conexión inalámbrica más conexión cableada USB y son compatibles con consolas como PS5, teléfonos y otros dispositivos Bluetooth.\n\nWIRELESS x2: Concebidos para incrementar la libertad del jugador, los Ire Pro están equipados con dos modalidades de conexión inalámbrica: Bluetooth 5.2, que permite el emparejamiento rápido con múltiples dispositivos, y RF de 2,4 GHz, una conexión súper veloz con consumo mínimo de batería. ▶ Adicionalmente, cuentan con conexión USB-A a USB-C con cable mallado y conectores enchapados.\n\nCÓMODOS Y LIVIANOS: Ideales para las extensas jornadas de juego, los Ire Pro son súper livianos y cómodos. Cuentan con almohadillas suaves que amortiguan el calce tanto la vincha como el interior de las copas. ▶ Además, son flexibles, extensibles y articulados, por lo que su calce es cómodo, sin puntos de presión que incomoden durante el juego.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "Stereo"
+   },
+   {
+    "nombre": "Tipo de copas",
+    "valor": "Circumaurales, tela microperforada con relleno de espuma suave"
+   },
+   {
+    "nombre": "Diadema",
+    "valor": "Plástica, ajustable en la copa, recubierta de tela microperforada, rellena de espuma suave"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "No"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "20 - 20 kHz"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "17 Ohm"
+   },
+   {
+    "nombre": "Diafragmas",
+    "valor": "40 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "115±3 dB"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "No"
+   },
+   {
+    "nombre": "Tipo de cable",
+    "valor": "USB-A a USB-C, 1,85 m, mallado de tela de alta resistencia, audio/carga"
+   },
+   {
+    "nombre": "Conectores",
+    "valor": "Dongle RF, Bluetooth V5.2, cable USB-A a USB-C"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "Menor a 190 g"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Tres opciones de color: negro, blanco y azul, blanco y gris"
+   }
+  ],
+  "imagen": "RD-H848.webp",
+  "galeria": [
+   "RD-H848-1.webp",
+   "RD-H848-2.webp",
+   "RD-H848-3.webp",
+   "RD-H848-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/ire-pro-h848/"
+ },
+ {
+  "codigo": "RD-H260P",
+  "nombre": "Audífonos gamer Redragon Hylas H260 Pink",
+  "categoria": "Audio",
+  "precio": 290,
+  "modelo": "H260",
+  "descripcion": "Disfruta de una gran calidad de sonido y comparte toda su belleza donde quieras, y cuando quieras.\n\nPrepárate para la inmersión total: Los Hylas son auriculares estéreo con conexión analógica de 3,5 mm y una enorme precisión sonora. Sus diafragmas de neodimio de 50 mm ofrecen una nitidez de sonido única, realzada por el impecable aislamiento pasivo que brindan las copas circumaurales. Prepárate para escuchar cada detalle: el fuego enemigo, los pasos de tus oponentes, la recarga de municiones de un intruso escondido.\n\nSólo te oirán a ti: 100% optimizado para que tu voz sea siempre la protagonista, el micrófono de los Hylas es de tipo omnidireccional, con brazo flexible y tecnología de cancelación de ruidos y eco. Adicionalmente, el adaptador TRRS incluido en la caja te permite unificar los conectores de altavoces y micrófono en una sola ficha, con lo que ganas la posibilidad, por ejemplo, de utilizar los Hylas en un dispositivo móvil sin pérdida del micrófono. ¡Hazte oír!\n\nPlacer para los ojos: Si no eres indiferente a la estética de tu escritorio, los Hylas te dan ese plus que alimenta tus deseos de belleza: están dotados de un sistema de retroiluminación RGB brillante, colorido y dinámico, alimentado por un conector USB independiente. Luz que gratifica los ojos y que la cámara, sencillamente, ama. Date el gusto, presúmelos un poco.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de salida",
+    "valor": "Stereo"
+   },
+   {
+    "nombre": "Tipo de copas",
+    "valor": "Circumaurales (este tipo de auriculares se coloca rodeando completamente la oreja). Tacto suave"
+   },
+   {
+    "nombre": "Material de diadema",
+    "valor": "Plástica, almohadilla de cuerina suave y duradera"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "No"
+   },
+   {
+    "nombre": "Frecuencia de respuesta",
+    "valor": "20 - 20k Hz"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "16 Ohm"
+   },
+   {
+    "nombre": "Diámetro del diafragma",
+    "valor": "50 mm con imanes de neodimio"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "110 dB"
+   },
+   {
+    "nombre": "Retroiluminación",
+    "valor": "Si, retroiluminado RGB"
+   },
+   {
+    "nombre": "Tipo de cable",
+    "valor": "2 m. mallado en tela de alta resistencia"
+   },
+   {
+    "nombre": "Conectores",
+    "valor": "3.5 mm. enchapados en oro para audio y micrófono + USB para alimentar retroiluminación"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "295 grs"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No"
+   },
+   {
+    "nombre": "Impedancia",
+    "valor": "2.2k Ohm"
+   }
+  ],
+  "imagen": "RD-H260P.webp",
+  "galeria": [
+   "RD-H260P-1.webp",
+   "RD-H260P-2.webp",
+   "RD-H260P-3.webp",
+   "RD-H260P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/hylas-h260-pink/"
+ },
+ {
+  "codigo": "RD-GS821",
+  "nombre": "Barra de sonido Redragon Airburst GS821",
+  "categoria": "Audio",
+  "precio": 590,
+  "modelo": "GS821",
+  "descripcion": "GS821 — Airburst\n\nConectividad avanzada y HDMI ARC: La Airburst sobresale del resto por su compatibilidad superior, permitiendo una integración sencilla con múltiples dispositivos. ▶ HDMI ARC. Permite, por ejemplo, controlar el volumen de la barra directamente con el control remoto. ▶ Bluetooth 5.3. Para una transmisión inalámbrica de alta fidelidad y baja latencia desde smartphones o tablets. ▶ Entradas ópticas (Toslink) y AUX (3,5 mm). Garantizan compatibilidad con consolas, PCs y equipos de audio tradicionales. ▶ Puerto USB. Para la reproducción directa de archivos de audio.\n\nSistema de audio Hi-Fi con radiadores pasivos: Su calidad sonora está respaldada por dos transductores de rango completo de 45 mm (10W cada uno), complementados por radiadores pasivos duales. ▶ Esta configuración técnica permite que la barra cubra un rango de frecuencia de 50Hz a 20kHz, entregando bajos más presentes y agudos claros, ideal para una experiencia auditiva inmersiva sin necesidad de un subwoofer externo voluminoso.\n\nModos de ecualización y control remoto: Para adaptar el sonido a cada situación, la Airburst incorpora 3 modos de EQ preestablecidos: Música, Cine y Diálogo. Estos perfiles se pueden gestionar cómodamente a través del control remoto IR incluido. ▶ Además, cuenta con un indicador LED tricolor/RGB que informa visualmente sobre la fuente de entrada seleccionada o el estado del dispositivo.",
+  "especificaciones": [
+   {
+    "nombre": "Canales",
+    "valor": "2.0 Hi-Fi Stereo con radiadores pasivos"
+   },
+   {
+    "nombre": "Potencia",
+    "valor": "20W RMS totales (10W x 2)"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Bluetooth 5.3, HDMI ARC, Óptica, USB, AUX"
+   },
+   {
+    "nombre": "Transductores",
+    "valor": "Duales de 45mm (4 Ohm)"
+   },
+   {
+    "nombre": "Respuesta de frecuencia",
+    "valor": "50Hz – 20kHz"
+   },
+   {
+    "nombre": "Modos de ecualización",
+    "valor": "3 (Música, Cine, Diálogo)"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "PVC, ABS y rejilla metálica"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "404 x 103 x 72 mm"
+   },
+   {
+    "nombre": "Contenido de la caja",
+    "valor": "Barra GS821, Control remoto, Adaptador de corriente, Cable AUX, Kit de montaje, Manual"
+   }
+  ],
+  "imagen": "RD-GS821.webp",
+  "galeria": [
+   "RD-GS821-1.webp",
+   "RD-GS821-2.webp",
+   "RD-GS821-3.webp",
+   "RD-GS821-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/gs821-airburst/"
+ },
+ {
+  "codigo": "RD-GS570",
+  "nombre": "Barra de sonido Redragon Darknets GS570",
+  "categoria": "Audio",
+  "precio": 450,
+  "modelo": "GS570",
+  "descripcion": "Experimenta la sensación de inundar cualquier espacio con tu música favorita gracias a la nueva barra de sonido Redragon: Darknet GS570\n\nSonido súper potente: La nueva Darknets GS570 es una barra de sonido estéreo compacta y súper potente.Y fiel al estilo Redragon cuenta con retroiluminación LED RGB para hacer un despliegue de estilo y sonido donde sea que la instales. ¡Prepárate para vibrar al ritmo del sonido!\n\nVibra con la música: La Darknets está diseñada para entregar un sonido de alta fidelidad en un amplio rango de frecuencias (150-20K Hz), de manera que podrás inundar cualquier habitación con las vibraciones de tu música favorita que como sabemos es la de los juegos.\n\nJuega en todos lados: La nueva soundbar de Redragon tiene compatibilidad multiplataforma y doble conectividad: inalámbrica Bluetooth 5.0 y analógica plug de 3,5 mm. De está manera podrás vincular cualquier dispositivo de manera súper práctica y sin perder calidad de sonido.",
+  "especificaciones": [
+   {
+    "nombre": "Sonido",
+    "valor": "Stereo"
+   },
+   {
+    "nombre": "Conexiones",
+    "valor": "Audio 3.5 mm, BT 5.0, USB amp/iluminacion"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "420 x 54 x 70 mm"
+   },
+   {
+    "nombre": "Material",
+    "valor": "Plastico, rejilla de metal"
+   },
+   {
+    "nombre": "Requerimiento energetico",
+    "valor": "5V via USB"
+   },
+   {
+    "nombre": "Parlantes",
+    "valor": "2 pulgadas"
+   },
+   {
+    "nombre": "Potencia",
+    "valor": "3W RMS"
+   },
+   {
+    "nombre": "Frecuencia",
+    "valor": "150Hz -- 20kHz"
+   },
+   {
+    "nombre": "Umbral de ruido",
+    "valor": "≥65db"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Iluminación RGB"
+   }
+  ],
+  "imagen": "RD-GS570.webp",
+  "galeria": [
+   "RD-GS570-1.webp",
+   "RD-GS570-2.webp",
+   "RD-GS570-3.webp",
+   "RD-GS570-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/darknets-gs570/"
+ },
+ {
+  "codigo": "RD-G820",
+  "nombre": "Mando inalámbrico Redragon Darkflame G820",
+  "categoria": "Mandos",
+  "precio": 490,
+  "modelo": "G820",
+  "descripcion": "G831 — Wargrip\n\nTecnología Hall Effect (Antidrift): El Darkflame está equipado con sticks analógicos y gatillos de tecnología Hall Effect. Al utilizar sensores magnéticos en lugar de piezas mecánicas de contacto, se elimina por completo el desgaste que causa el molesto \"drift\". El resultado es una precisión quirúrgica que se mantiene intacta durante años de uso intensivo.\n\nDoble conectividad + Audio: El Darkflame permite jugar de dos formas distintas: mediante Bluetooth 5.3 o con cable USB-C extraíble que además recarga la batería mientras juegas. ▶ Además, cuenta con entrada jack de 3,5 mm para que puedas conectar tus auriculares sin problema.\n\nPoder Macro y Turbo: Diseñado para el juego competitivo, el Darkflame incluye dos botones macro traseros (ML/MR) totalmente programables. Configura secuencias complejas o atajos estratégicos y ejecútalos con un solo toque. Además, cuenta con función Turbo ajustable para repeticiones de acción rápidas sin esfuerzo.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de conexión",
+    "valor": "Bi-modo (Bluetooth 5.3 y Cableado USB-C)"
+   },
+   {
+    "nombre": "Plataformas soportadas",
+    "valor": "PC (Xinput/Dinput), Nintendo Switch, PS4 (vía cable/BT), iOS y Android"
+   },
+   {
+    "nombre": "Sensores",
+    "valor": "Sticks y Triggers Hall Effect (Magnéticos)"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "16 botones + 2 sticks + 2 Botones Macro traseros"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "LED RGB individual en botones de acción"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "2 motores de vibración con ajuste de intensidad"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "Interna de Li-ion de 1000 mAh (Hasta 14 horas de autonomía)"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Función Turbo, puerto Jack 3.5mm para audio"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "156 x 107 x 60 mm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "280 g"
+   }
+  ],
+  "imagen": "RD-G820.webp",
+  "galeria": [
+   "RD-G820-1.webp",
+   "RD-G820-2.webp",
+   "RD-G820-3.webp",
+   "RD-G820-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/darkflame-g820/"
+ },
+ {
+  "codigo": "RD-G832",
+  "nombre": "Mando inalámbrico Redragon Kaiser G832",
+  "categoria": "Mandos",
+  "precio": 590,
+  "modelo": "G832",
+  "descripcion": "G831 — WargripG832 — Kaiser\n\nCompatibilidad completa con PlayStation 5: El Kaiser ofrece un soporte perfecto y estable para PS5, integrando todas las funciones críticas para la plataforma. Esto incluye el panel táctil (touchpad), un sistema de doble motor de vibración para una respuesta háptica inmersiva y botones dedicados para la ejecución de macros, permitiendo a los jugadores optimizar sus secuencias de comandos directamente desde el mando.\n\nTecnología magnética Hall: Para garantizar la máxima fiabilidad y precisión a largo plazo, incorpora joysticks 3D con tecnología de efecto Hall. Este sistema magnético elimina el contacto físico en los sensores, previniendo eficazmente el problema del drift y asegurando que el registro de movimiento sea fluido y exacto incluso tras años de uso intensivo.\n\nSensor de movimiento: Esencial para mecánicas de juego que requieren precisión mediante giroscopio, como el apuntado asistido, la conducción o la navegación gestual en los menús de la consola.",
+  "especificaciones": [
+   {
+    "nombre": "Plataforma",
+    "valor": "Compatible con PlayStation 5 y PC"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Inalámbrica (carga mediante cable USB-A a USB-C)"
+   },
+   {
+    "nombre": "Tecnología de Sticks",
+    "valor": "Efecto Hall (Anti-drift)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "1000 mAh con protección NTC y contra sobrevoltaje"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "4 de función (triple moldeado), 4 microswitches (5M clics), Macros"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "Función disponible en PS5, no así en PC"
+   },
+   {
+    "nombre": "Gatillos",
+    "valor": "Analógicos (Analog triggers). Función exclusiva para PS5. No disponible en PC"
+   },
+   {
+    "nombre": "Audio",
+    "valor": "Altavoz integrado y Jack de 3.5mm"
+   },
+   {
+    "nombre": "Sensores",
+    "valor": "Panel Táctil y Sensor de movimiento"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "160 x 115 x 60 mm"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "229.4 g"
+   }
+  ],
+  "imagen": "RD-G832.webp",
+  "galeria": [
+   "RD-G832-1.webp",
+   "RD-G832-2.webp",
+   "RD-G832-3.webp",
+   "RD-G832-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/g832-kaiser/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-G831",
+  "nombre": "Mando gamer Redragon Wargrip G831",
+  "categoria": "Mandos",
+  "precio": 390,
+  "modelo": "G831",
+  "descripcion": "G831 — Wargrip\n\nCompatibilidad completa con Play 5: El Wargrip fue desarrollado para ofrecer una integración sin fisuras con la plataforma PlayStation 5. Esto incluye el soporte para todas las funciones esenciales, como el panel táctil (touchpad) y un sistema de vibración integrado que garantiza una experiencia inmersiva acorde a los estándares de la consola.\n\nBase de carga dedicada: Para optimizar la gestión de energía, incluye una estación de carga por contacto mediante pines que le permite estar siempre listo para la acción sin depender de cables. Su batería de 1000 mAh cuenta con seguridad avanzada, incluyendo protección térmica (NTC) y protección contra sobretensiones.\n\nTecnología magnética Hall: La tecnología de efecto Hall permite incrementar la precisión, el rendimiento y la durabilidad de componentes clave. ▶ Joysticks 3D magnéticos. Diseñados para eliminar por completo el problema del drift y ofrecer una zona muerta inexistente. ▶ Triggers LT/RT. Los gatillos lineales magnéticos proporcionan un recorrido suave y una respuesta exacta en juegos que requieren graduar la presión (como simuladores de conducción).",
+  "especificaciones": [
+   {
+    "nombre": "Plataforma.",
+    "valor": "Compatible con PlayStation 5 y PC"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "Inalámbrica y carga por pines (Dock)"
+   },
+   {
+    "nombre": "Tecnología",
+    "valor": "Efecto Hall (Joysticks y Gatillos)"
+   },
+   {
+    "nombre": "Batería",
+    "valor": "1000 mAh con protección térmica NTC"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "4 de acción, Panel Táctil, Botón dedicado para Macros"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "Función disponible en PS5, no así en PC"
+   },
+   {
+    "nombre": "Gatillos",
+    "valor": "Analógicos (Analog triggers). Función exclusiva para PS5. No disponible en PC"
+   },
+   {
+    "nombre": "D-Pad",
+    "valor": "Intercambiable (3 piezas incluidas)"
+   },
+   {
+    "nombre": "Audio",
+    "valor": "Altavoz integrado y Jack 3.5 mm"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "160 x 103 x 58 mm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "260 g"
+   },
+   {
+    "nombre": "Software",
+    "valor": "No"
+   }
+  ],
+  "imagen": "RD-G831.webp",
+  "galeria": [
+   "RD-G831-1.webp",
+   "RD-G831-2.webp",
+   "RD-G831-3.webp",
+   "RD-G831-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/g831-wargrip/"
+ },
+ {
+  "codigo": "RD-G818",
+  "nombre": "Mando inalámbrico Redragon Juno G818",
+  "categoria": "Mandos",
+  "precio": 350,
+  "modelo": "G818",
+  "descripcion": "Joystick para pc Harrow Pro G808 es un mando robusto y cómodo, con gatillos sensitivos, y conexión cableada e inalámbrica. Compatible con PS3\n\nCAÍDO DEL CIELO: El Juno es un mando de PC con diseño tipo PS4 y compatibilidad multiplataforma que permite a los usuarios de PC y consolas tener una alternativa de juego accesible y de alta calidad. Conexión inalámbrica Bluetooth y cable extraíble Hasta 24 horas de autonomía Panel táctil y entrada de audio de 3,5 mm Gatillos sensitivos 2 motores de vibración Una solución caída del cielo para continuar dándole duro.\n\nBATERÍA DE LARGA DURACIÓN: El Juno está equipado con una batería interna de Li-Ion que otorga hasta 24 horas de autonomía con una sola carga. De este modo, los jugadores podrán disfrutar del mando en modo Bluetooth sin necesidad de preocuparse por la batería. Adicionalmente, cuenta con cable USB a USB-C extraíble para jugar en modo cableado y recargar la batería.\n\nVIBRACIÓN COMPLETA: Para no quedarse atrás respecto de los mejores mandos de consola, el Juno está equipado con dos motores internos de vibración que aportan ese feedback único del juego con gamepad.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de conexión",
+    "valor": "Cableada e inalámbrica Bluetooth"
+   },
+   {
+    "nombre": "Plataformas soportadas",
+    "valor": "PC (BT con app) - PS4 (cable y BT) - PS3 (cable)"
+   },
+   {
+    "nombre": "Interfaz",
+    "valor": "Bluetooth, opcional USB en PC"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "10 + 2 sticks"
+   },
+   {
+    "nombre": "Bumpers L1/R1",
+    "valor": "2 tipo botón"
+   },
+   {
+    "nombre": "Triggers LT/RT",
+    "valor": "2, sensitivos y capacitivos"
+   },
+   {
+    "nombre": "D-Pad",
+    "valor": "8 vías"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "2 motores de vibración para Force Feedback"
+   },
+   {
+    "nombre": "Fuente de alimentación",
+    "valor": "Batería interna de Li-Ion"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "160 x 105 x 55 mm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "197,8 g"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Panel táctil y conexión de audio 3,5 mm"
+   }
+  ],
+  "imagen": "RD-G818.webp",
+  "galeria": [
+   "RD-G818-1.webp",
+   "RD-G818-2.webp",
+   "RD-G818-3.webp",
+   "RD-G818-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/juno/"
+ },
+ {
+  "codigo": "RD-G808P",
+  "nombre": "Mando para PC Redragon Harrow Pro G808",
+  "categoria": "Mandos",
+  "precio": 290,
+  "modelo": "G808",
+  "descripcion": "Joystick para pc Harrow Pro G808 es un mando robusto y cómodo, con gatillos sensitivos, y conexión cableada e inalámbrica. Compatible con PS3\n\nGamepad para juegos: El Harrow Pro es un mando de PC robusto y cómodo, con gatillos sensitivos, retroiluminación y conexión cableada e inalámbrica. Su disposición y ergonomía siguen la misma línea que los mandos de Xbox One. Además de PC (XInput y DInput), es compatible con PS3. ▶ Cuenta con 13 botones y 2 sticks.\n\nSENSITIVO: Los dos gatillos del Harrow Pro (LT y RT) son sensitivos y capacitivos. ¿Eso qué implica? Que la infinita gama de matices que existe entre presionarlos suavemente y hacerlo con la furia de un sprint a segundos del final se vuelve absolutamente relevante.\n\nSÓLIDO: El Harrow Pro está construido en plástico resistente ABS, lo que le confiere una gran solidez en la estructura de los botones, la carcasa y los gatillos. Además, posee detalles de goma antideslizante en los sticks analógicos y en el grip. Sólido y fiel como el corazón de Firulais.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de conexión",
+    "valor": "Cableada / inalámbrica"
+   },
+   {
+    "nombre": "Plataformas soportadas",
+    "valor": "PC (Dinput y Xinput), PlayStation 3"
+   },
+   {
+    "nombre": "Interfaz",
+    "valor": "Cable USB-C a USB-A, dongle USB"
+   },
+   {
+    "nombre": "Botones",
+    "valor": "13 + 2 sticks"
+   },
+   {
+    "nombre": "Bumpers l1/r1",
+    "valor": "2 tipo botón"
+   },
+   {
+    "nombre": "Triggers lt/rt",
+    "valor": "2, sensitivos y capacitivos"
+   },
+   {
+    "nombre": "D-pad",
+    "valor": "8 vías"
+   },
+   {
+    "nombre": "Vibración",
+    "valor": "2 motores de vibración para Force Feedback"
+   },
+   {
+    "nombre": "Fuente de alimentación",
+    "valor": "Batería interna de Li-Ion 600 mAh"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "15,5 x 10,5 x 6,5 cm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "260 gr"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Iluminación LED"
+   }
+  ],
+  "imagen": "RD-G808P.webp",
+  "galeria": [
+   "RD-G808P-1.webp",
+   "RD-G808P-2.webp",
+   "RD-G808P-3.webp",
+   "RD-G808P-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/joystick-para-pc-harrow-pro-g808/"
+ },
+ {
+  "codigo": "RD-GW911",
+  "nombre": "Cámara web 4K Redragon Cyberlens GW911",
+  "categoria": "Streaming",
+  "precio": 690,
+  "modelo": "GW911",
+  "descripcion": "La Cyberlens GW911 está diseñada para ser una herramienta versátil y fácil de usar que les posibilite a streamers y creadores de contenido una solución rápida y de alta calidad técnica\n\nTu solución en la era del 4K: Diseñada para ser una herramienta versátil y fácil de usar que les posibilite a streamers y creadores de contenido una solución rápida y de alta calidad técnica, es igualmente útil para videoconferencias y otras necesidades profesionales en la era del home-studio y home-office.\n\n4K HDR compatible: La Cyberlens destaca por su capacidad de captura en Ultra HD 4K (3840 x 2160), proporcionando una nitidez superior gracias a sus píxeles efectivos de 8MP. ▶ La compatibilidad con HDR (High Dynamic Range) y su sistema de compensación de baja iluminación aseguran que la imagen mantenga un equilibrio cromático y un rango dinámico óptimo, incluso en condiciones de luz desafiantes o entornos con alto contraste.\n\n60/25 FPS: Esta cámara ofrece una flexibilidad técnica adaptada a tus diferentes necesidades de transmisión. ▶ Resolución 4K. Captura a 25 fps, ideal para obtener la máxima calidad de detalle en grabaciones y presentaciones. ▶ Resolución 1080p (Full HD). Permite una fluidez superior alcanzando los 60 fps, lo cual es fundamental para streamers y jugadores que requieren un movimiento suave y natural en sus directos.",
+  "especificaciones": [
+   {
+    "nombre": "Resolución",
+    "valor": "Hasta 4K (3840 x 2160) - 8 Megapíxeles"
+   },
+   {
+    "nombre": "Tasa de cuadros",
+    "valor": "4K a 25fps / 1080p a 60fps"
+   },
+   {
+    "nombre": "Sensor",
+    "valor": "1/3” con tamaño de píxel de 1.4µm"
+   },
+   {
+    "nombre": "Enfoque",
+    "valor": "Automático (10 cm a infinito)"
+   },
+   {
+    "nombre": "Ángulo de visión",
+    "valor": "77° (Diagonal)"
+   },
+   {
+    "nombre": "Audio",
+    "valor": "Micrófono dual omnidireccional con cancelación de ruido"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "Cable USB-C a USB-A (1.8m)"
+   },
+   {
+    "nombre": "Compatibilidad",
+    "valor": "Windows 8/10/11, MacOS 10.10+, Linux y Android"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Tapa de privacidad, trípode, compensación de baja luz"
+   }
+  ],
+  "imagen": "RD-GW911.webp",
+  "galeria": [
+   "RD-GW911-1.webp",
+   "RD-GW911-2.webp",
+   "RD-GW911-3.webp",
+   "RD-GW911-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/cyberlens-gw911/"
+ },
+ {
+  "codigo": "RD-VC321",
+  "nombre": "Capturadora de video Redragon VC321",
+  "categoria": "Streaming",
+  "precio": 890,
+  "modelo": "VC321",
+  "descripcion": "La VC321 es la herramienta ideal para quienes buscan transmitir o grabar con calidad profesional. Compacta, resistente y de uso sencillo, eleva la experiencia de streaming con una captura de video nítida y fluida.\n\nCAPTURA EN ALTA DEFINICIÓN PARA CREADORES EXIGENTES: La VC321 es la herramienta ideal para quienes buscan transmitir o grabar con calidad profesional. Compacta, resistente y de uso sencillo, eleva la experiencia de streaming con una captura de video nítida y fluida. Perfecta tanto para gamers como para creadores de contenido y profesionales que necesitan estabilidad y confiabilidad.\n\nIMÁGENES CLARAS Y FLUIDAS: Con soporte de entrada hasta 4K a 60 Hz y salida en 4K a 30 Hz, la VC321 garantiza una experiencia visual impecable. Su capacidad de captura a 1080p 60 fps en formato YUY2 asegura transmisiones en vivo, grabaciones y videollamadas con la mejor definición.\n\nDISEÑO SÓLIDO Y PORTÁTIL: Fabricada en aleación de aluminio, combina durabilidad con un formato ultracompacto que puedes llevar a cualquier lado. Gracias a su sistema plug & play, no requiere instalación de drivers: conéctala y úsala al instante.",
+  "especificaciones": [
+   {
+    "nombre": "Entrada HDMI",
+    "valor": "Hasta 4K 60 Hz"
+   },
+   {
+    "nombre": "Salida HDMI (passthrough)",
+    "valor": "4K 30 Hz"
+   },
+   {
+    "nombre": "Resolución de captura",
+    "valor": "1080p 60 fps"
+   },
+   {
+    "nombre": "Formato de video",
+    "valor": "YUY2, NV12"
+   },
+   {
+    "nombre": "Interfaz de conexión",
+    "valor": "USB 3.0"
+   },
+   {
+    "nombre": "Latencia",
+    "valor": "Ultrabaja"
+   },
+   {
+    "nombre": "Compatibilidad",
+    "valor": "Windows / macOS / Linux"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "66 × 28 × 13 mm"
+   },
+   {
+    "nombre": "Material",
+    "valor": "Aleación de aluminio"
+   }
+  ],
+  "imagen": "RD-VC321.webp",
+  "galeria": [
+   "RD-VC321-1.webp",
+   "RD-VC321-2.webp",
+   "RD-VC321-3.webp",
+   "RD-VC321-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/vc321/"
+ },
+ {
+  "codigo": "RD-STELLAR",
+  "nombre": "Soporte para streaming Redragon Stellar (aro de luz, cámara y micrófono)",
+  "categoria": "Streaming",
+  "precio": 990,
+  "modelo": "",
+  "descripcion": "El Stellar es un soporte todo-en-uno que concentra todo lo que necesita un creador de contenido moderno: luz, cámara, acción.\n\nTU SETUP EN ÓRBITA: El Stellar es un soporte todo-en-uno que concentra todo lo que necesita un creador de contenido moderno: luz, cámara, acción. Ideal para streamers, podcasters y youtubers con ganas de profesionalizar su espacio.\n\nLUZ A MEDIDA: Incluye aro LED con 3 modos de iluminación —fría, cálida y mixta— para que siempre tengas la luz perfecta, sin importar la hora o el clima. Tu mejor cara para tu comunidad.\n\nFLEXIBLE Y FUNCIONAL: Sus brazos articulados incorporan soportes para micrófono, cámara o celular, y laptop o monitor, con giro horizontal y vertical para encontrar siempre el mejor ángulo. Todo listo en minutos para cuando quieras comenzar a transmitir.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de producto",
+    "valor": "Soporte para streaming con pie y ruedas Redragon Stellar RDST11-2 con aro de luz y soporte para notebook"
+   },
+   {
+    "nombre": "SKU",
+    "valor": "RDST11-2"
+   },
+   {
+    "nombre": "Sección",
+    "valor": "Gaming"
+   },
+   {
+    "nombre": "Peso max soportado",
+    "valor": "Microfono: 1 kg Aro de luz: 3 kg camara: 3 kg Pantalla: 5 kg Notebook: 5 kg"
+   },
+   {
+    "nombre": "Medidas",
+    "valor": "995x578x2090mm"
+   },
+   {
+    "nombre": "Compatibilidad con Interfaces de Montaje VESA",
+    "valor": "75x75,100x100"
+   },
+   {
+    "nombre": "Ángulo de Inclinación",
+    "valor": "+90°~-30°"
+   },
+   {
+    "nombre": "Ángulo de Giro",
+    "valor": "+90°~-90°"
+   },
+   {
+    "nombre": "Rotación de Pantalla",
+    "valor": "+180°~-180°"
+   },
+   {
+    "nombre": "Extensión Completa del Brazo",
+    "valor": "-"
+   },
+   {
+    "nombre": "RGB",
+    "valor": "NO - 3000~6000K (Calida a Fria)"
+   }
+  ],
+  "imagen": "RD-STELLAR.webp",
+  "galeria": [
+   "RD-STELLAR-1.webp",
+   "RD-STELLAR-2.webp",
+   "RD-STELLAR-3.webp",
+   "RD-STELLAR-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/stellar-rdst11-2/"
+ },
+ {
+  "codigo": "RD-SS552",
+  "nombre": "Botonera para streaming Redragon Ragnaros SS552",
+  "categoria": "Streaming",
+  "precio": 790,
+  "modelo": "SS552",
+  "descripcion": "La Ragnaros SS552 eleva la experiencia del streaming con una interfaz completa que combina botones, perillas y un panel táctil intuitivo.\n\nCombinación de controles inteligentes: Equipada con 10 botones LED configurables y 4 perillas con función de botón, la SS552 ofrece una plataforma versátil para ejecutar tareas, transiciones, comandos o ajustes de volumen en tiempo real. Todo acompañado de un panel táctil integrado, también configurable, que amplía aún más las posibilidades de navegación y personalización.\n\nDiseño sólido con soporte regulable: El cuerpo robusto en plástico ABS incluye un stand fijo y regulable que permite elegir el ángulo de uso más cómodo. Pequeña y compacta, encaja perfectamente en escritorios profesionales o estaciones portátiles.\n\nConectividad extendida y funciones extra: Además de su entrada USB-C, la SS552 incorpora una salida USB-C adicional y dos puertos USB-A, lo que permite utilizarla como hub y conectar periféricos directamente desde la botonera, ampliando el setup sin ocupar más puertos de la PC",
+  "especificaciones": [
+   {
+    "nombre": "Cantidad de teclas LED",
+    "valor": "10"
+   },
+   {
+    "nombre": "Perillas y botones",
+    "valor": "4 perillas con botón"
+   },
+   {
+    "nombre": "Panel táctil",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tipo de stand",
+    "valor": "Fijo, regulable"
+   },
+   {
+    "nombre": "Puertos E/S",
+    "valor": "Entrada USB-C, salida USB-C, 2x USB-A"
+   },
+   {
+    "nombre": "Conectividad",
+    "valor": "USB-A a USB-C"
+   },
+   {
+    "nombre": "Material",
+    "valor": "Plástico ABS"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "137,7 x 124,2 x 49,2 mm (plegado)"
+   },
+   {
+    "nombre": "Sistema operativo",
+    "valor": "Windows"
+   },
+   {
+    "nombre": "Software incluido",
+    "valor": "Sí"
+   }
+  ],
+  "imagen": "RD-SS552.webp",
+  "galeria": [
+   "RD-SS552-1.webp",
+   "RD-SS552-2.webp",
+   "RD-SS552-3.webp",
+   "RD-SS552-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/ragnaros-ss552/"
+ },
+ {
+  "codigo": "RD-GM301",
+  "nombre": "Micrófono para streaming Redragon Fenris GM301",
+  "categoria": "Streaming",
+  "precio": 590,
+  "modelo": "GM301",
+  "descripcion": "El Fenris es un micrófono de condensador ideal para el live-stream. Cuenta con un diseño altamente funcional que consigue una captura y transmisión de audio de excelente calidad. El aliado perfecto para los streamers.\n\nLLEVA TU STREAMING A OTRO NIVEL: El Fenris es un micrófono de condensador ideal para el live-stream. Cuenta con un diseño altamente funcional que consigue una captura y transmisión de audio de excelente calidad. El aliado perfecto para los streamers.\n\nRGB AJUSTABLE: Porque la iluminación no es un tema menor, el Fernis incluye efectos dinámicos y efecto de color fijo. Elige el que más te guste para la cámara.\n\nLA TRANSMISIÓN PERFECTA: ▶Unidireccional cardioide: capta la voz con suma precisión y reduce casi por completo los sonidos del ambiente. ▶ Consigue que la transmisión de audio sea limpia y clara. ▶Está equipado con pantalla antipop que minimiza al máximo los sonidos fuertes de pronunciar la “p” o la “b”. ▶Cuenta con botones integrados: táctil de muteo y táctil de iluminación.",
+  "especificaciones": [
+   {
+    "nombre": "Material",
+    "valor": "Plástico ABS"
+   },
+   {
+    "nombre": "Unidad de microfono",
+    "valor": "Condensador cardioide"
+   },
+   {
+    "nombre": "Direccion",
+    "valor": "Unidireccional"
+   },
+   {
+    "nombre": "Sensibilidad",
+    "valor": "-45 ± 3dB"
+   },
+   {
+    "nombre": "Impedancia de salida",
+    "valor": "-"
+   },
+   {
+    "nombre": "Respuesta de frecuencia",
+    "valor": "50Hz-20kHz"
+   },
+   {
+    "nombre": "Conexion",
+    "valor": "USB Plug and Play"
+   },
+   {
+    "nombre": "Longitud del cable",
+    "valor": "1.8 m"
+   },
+   {
+    "nombre": "Botones integrados",
+    "valor": "Tactil de muteo, tactil de iluminacion"
+   },
+   {
+    "nombre": "Indicador Led",
+    "valor": "Indicador en el muteo"
+   }
+  ],
+  "imagen": "RD-GM301.webp",
+  "galeria": [
+   "RD-GM301-1.webp",
+   "RD-GM301-2.webp",
+   "RD-GM301-3.webp",
+   "RD-GM301-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/fenris/"
+ },
+ {
+  "codigo": "RD-GW600",
+  "nombre": "Cámara web Redragon Fobos GW600",
+  "categoria": "Streaming",
+  "precio": 250,
+  "modelo": "GW600",
+  "descripcion": "La webcam Fobos es una cámara para streaming diseñada para crear contenido audiovisual en la era de YouTube, Twitch y el streaming. Encuéntrala en Redragon.\n\nFobos GW600: Una cámara con ópticas de excelente calidad y soluciones prácticas para la transmisión en vivo.\n\nCaptura de audio estéreo: Transmisión en vivo en resolución HD de 720p, con enfoque fijo y corrección de luz.\n\nResolución 720P HD: Transmisión en vivo en resolución HD de 720p, con enfoque fijo y corrección de luz.",
+  "especificaciones": [
+   {
+    "nombre": "Control automático",
+    "valor": "Saturación, contraste, agudeza, balance de blancos, exposición"
+   },
+   {
+    "nombre": "Compatibilidad",
+    "valor": "Win XP (SP2, SP3), VISTA, Win 7,8,10, Linux o Mac OS con driver UVC"
+   },
+   {
+    "nombre": "Tamaño del lente",
+    "valor": "1/4”"
+   },
+   {
+    "nombre": "Píxeles efectivos",
+    "valor": "1296 x 732"
+   },
+   {
+    "nombre": "Formato de datos",
+    "valor": "MJPEG/YUY2"
+   },
+   {
+    "nombre": "Tamaño de pixel",
+    "valor": "3.0μm x 3.0μm"
+   },
+   {
+    "nombre": "Rango dinámico",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de visión del lente",
+    "valor": "D = 68,6°"
+   },
+   {
+    "nombre": "Longitud óptica",
+    "valor": "7,8 mm ±0.1"
+   },
+   {
+    "nombre": "Sistema de enfoque",
+    "valor": "Fixed focus"
+   },
+   {
+    "nombre": "Rango de enfoque",
+    "valor": "50 cm - infinito"
+   },
+   {
+    "nombre": "Cuadros por segundo",
+    "valor": "720P 30fps max"
+   }
+  ],
+  "imagen": "RD-GW600.webp",
+  "galeria": [
+   "RD-GW600-1.webp",
+   "RD-GW600-2.webp",
+   "RD-GW600-3.webp",
+   "RD-GW600-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/fobos-gw600/"
+ },
+ {
+  "codigo": "RD-AZUR24",
+  "nombre": "Monitor gamer Redragon Azur 24\"",
+  "categoria": "Monitores",
+  "precio": 1490,
+  "modelo": "",
+  "descripcion": "El Azur es un monitor gamer IPS de 24 pulgadas de última generación con un diseño compacto y ultra delgado. Su tasa de refresco de 200 Hz y tiempo de respuesta de 1ms\n\nIMÁGENES NÍTIDAS Y COLORES REALISTAS: Equipado con un panel IPS, el Azur ofrece ángulos de visión amplios y consistencia cromática en cualquier situación. Su cobertura de 90% DCI-P3 garantiza una gama de colores vibrante y equilibrada, mientras que el brillo de 300 nits y el contraste de 1000:1 aportan profundidad y claridad incluso en escenas de alto dinamismo. ¿Y ese camper que intenta pasar desapercibido en un rincón? Presa fácil.\n\nTECNOLOGÍA QUE POTENCIA TU JUEGO: Su tasa de refresco de 200 Hz y tiempo de respuesta de 1ms (MPRT) aseguran una experiencia de juego altamente competitiva. Gracias a la tecnología Adaptive-Sync, el monitor elimina cortes de imagen y mantiene un rendimiento estable incluso en partidas exigentes. Además, incorpora modos de imagen personalizados para diferentes géneros (FPS, RPG, RCG), así como opciones de confort como Eye Saver y E-book, pensadas para reducir la fatiga visual en sesiones prolongadas.\n\nDISEÑO ELEGANTE Y FUNCIONAL: El Azur se integra a la perfección en cualquier escritorio gamer gracias a su diseño de bordes ultradelgados, que maximizan el área de visualización. Su soporte ofrece inclinación ajustable de -5° a 15°, y es compatible con monturas VESA 75x75 mm, brindando mayor flexibilidad en configuraciones multi-monitor o setups personalizados.",
+  "especificaciones": [
+   {
+    "nombre": "Tamaño de pantalla",
+    "valor": "23.8 \" LED"
+   },
+   {
+    "nombre": "Tipo de panel",
+    "valor": "Plano IPS"
+   },
+   {
+    "nombre": "Brillo",
+    "valor": "250 cd/m2"
+   },
+   {
+    "nombre": "NTSC",
+    "valor": "NTSC 90%"
+   },
+   {
+    "nombre": "Contraste",
+    "valor": "1000 : 1"
+   },
+   {
+    "nombre": "Distancia del pixel",
+    "valor": "0.2745 x 0.2745 mm"
+   },
+   {
+    "nombre": "Resolución (H x V)",
+    "valor": "1920 * 1080"
+   },
+   {
+    "nombre": "Relación de aspecto",
+    "valor": "16:9"
+   },
+   {
+    "nombre": "Tiempo de respuesta",
+    "valor": "5ms (GTG) / 1ms (MPRT)"
+   },
+   {
+    "nombre": "Ángulo de visión LR, UD (CR> 10)",
+    "valor": "178° H/V"
+   },
+   {
+    "nombre": "Superficie del panel",
+    "valor": "Antirreflectante"
+   },
+   {
+    "nombre": "Color",
+    "valor": "16,7 millones"
+   },
+   {
+    "nombre": "Frecuencia de actualización",
+    "valor": "200 Hz"
+   },
+   {
+    "nombre": "Frecuencia máxima",
+    "valor": "1920 x 1080 a 200 Hz"
+   }
+  ],
+  "imagen": "RD-AZUR24.webp",
+  "galeria": [
+   "RD-AZUR24-1.webp",
+   "RD-AZUR24-2.webp",
+   "RD-AZUR24-3.webp",
+   "RD-AZUR24-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/azur-24/"
+ },
+ {
+  "codigo": "RD-MIRROR27",
+  "nombre": "Monitor gamer Redragon Mirror 27\"",
+  "categoria": "Monitores",
+  "precio": 2290,
+  "modelo": "",
+  "descripcion": "El Mirror es un monitor IPS Full HD de 27 pulgadas diseñado para quienes buscan precisión, velocidad y una experiencia de juego inmersiva. Con su tasa de actualización de 200Hz y tiempo de respuesta de apenas 1ms\n\nCOLORES VIBRANTES Y DETALLES REALISTAS: Gracias a su panel IPS con cobertura de color 90% DCI-P3, este monitor garantiza imágenes llenas de vida, con tonos más profundos y naturales que realzan cada escena. Además, su brillo de 300 nits y contraste dinámico hacen que tanto los ambientes oscuros como los escenarios iluminados se vean con máxima claridad. Con esta tecnología, ni el mejor camo librará a tus oponentes de tus ojos de halcón.\n\nTECNOLOGÍA PENSADA PARA GAMERS: El Mirror incorpora Adaptive-Sync, que elimina cortes e interrupciones en la imagen, y ofrece múltiples modos preconfigurados para distintos géneros de juego: FPS, RPG, RCG, además de opciones como modo Cine, Eye Saver o E-book. También incluye funciones extra como crosshair virtual y temporizador en pantalla, ideales para quienes buscan un plus en su experiencia gamer.\n\nDISEÑO ERGONÓMICO Y VERSÁTIL: Con un diseño moderno de bordes ultradelgados, este monitor no solo ofrece una estética gamer elegante, sino que también maximiza la superficie visible. Su soporte permite una inclinación de -5° a 15°, adaptándose a tu postura de juego, y es totalmente compatible con monturas VESA 75x75 mm, para que puedas integrarlo fácilmente a tu setup.",
+  "especificaciones": [
+   {
+    "nombre": "Tamaño de pantalla",
+    "valor": "27 \" LED"
+   },
+   {
+    "nombre": "Tipo de panel",
+    "valor": "Plano IPS"
+   },
+   {
+    "nombre": "Brillo",
+    "valor": "250 cd/m2"
+   },
+   {
+    "nombre": "NTSC",
+    "valor": "NTSC 90%"
+   },
+   {
+    "nombre": "Contraste",
+    "valor": "1000 : 1"
+   },
+   {
+    "nombre": "Distancia del pixel",
+    "valor": "0,3114 × 0,3114 mm"
+   },
+   {
+    "nombre": "Resolución (H x V)",
+    "valor": "1920 * 1080"
+   },
+   {
+    "nombre": "Relación de aspecto",
+    "valor": "16:9"
+   },
+   {
+    "nombre": "Tiempo de respuesta",
+    "valor": "1ms MPRT"
+   },
+   {
+    "nombre": "Ángulo de visión",
+    "valor": "178° H/V"
+   },
+   {
+    "nombre": "Superficie del panel",
+    "valor": "Antirreflectante"
+   },
+   {
+    "nombre": "Color",
+    "valor": "16,7 millones"
+   },
+   {
+    "nombre": "Frecuencia de actualización",
+    "valor": "180 Hz"
+   },
+   {
+    "nombre": "Frecuencia máxima",
+    "valor": "1920 x 1080 a 180 Hz"
+   }
+  ],
+  "imagen": "RD-MIRROR27.webp",
+  "galeria": [
+   "RD-MIRROR27-1.webp",
+   "RD-MIRROR27-2.webp",
+   "RD-MIRROR27-3.webp",
+   "RD-MIRROR27-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/mirror-27/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-SAPPHIRE",
+  "nombre": "Monitor portátil Redragon Sapphire 15,6\"",
+  "categoria": "Monitores",
+  "precio": 1290,
+  "modelo": "",
+  "descripcion": "El Sapphire es un monitor portátil de 15,6 pulgadas creado para quienes buscan alto rendimiento visual y movilidad sin limitaciones.\n\nCompatible con una amplia gama de dispositivos: El Sapphire se adapta fácilmente como monitor principal o secundario para distintos equipos. Laptops con sistemas operativos Windows y macOS. Smartphones con Android* o iOS. Consolas de videojuegos como PlayStation 4 y 5, Xbox y Nintendo Switch. Una excelente herramienta para el trabajo y el entretenimiento dondequiera que vayas. *Verifica que tu teléfono Android cuente con salida de video por USB-C.\n\nConectividad plug & play: El Sapphire incorpora dos puertos USB-C totalmente funcionales y una entrada mini HDMI, lo que permite vincularlo fácilmente con una gran variedad de dispositivos. Su sistema plug & play elimina la necesidad de controladores adicionales, ofreciendo una conexión instantánea y sin complicaciones.\n\nAutonomía de audio: El Sapphire integra altavoces estéreo y una salida de audio jack 3.5 mm, por lo que ya sea para jugar, ver series o escuchar tu podcast favorito, el sonido está siempre a tu alcance.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de pantalla",
+    "valor": "IPS"
+   },
+   {
+    "nombre": "Tamaño de pantalla",
+    "valor": "15,6 pulgadas"
+   },
+   {
+    "nombre": "Resolución",
+    "valor": "1920×1080"
+   },
+   {
+    "nombre": "Relación de aspecto",
+    "valor": "16:9"
+   },
+   {
+    "nombre": "Gama de colores",
+    "valor": "45% NTSC"
+   },
+   {
+    "nombre": "Profundidad de colores",
+    "valor": "16,78 millones de colores"
+   },
+   {
+    "nombre": "Temperatura de color",
+    "valor": "6500 K"
+   },
+   {
+    "nombre": "Brillo",
+    "valor": "300 cd/m²"
+   },
+   {
+    "nombre": "Contraste",
+    "valor": "1000:1"
+   },
+   {
+    "nombre": "Ángulo de visión",
+    "valor": "Horizontal 178°, vertical 178°"
+   },
+   {
+    "nombre": "Tasa de refresco",
+    "valor": "60 Hz"
+   },
+   {
+    "nombre": "HDR",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Freesync",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Consumo de energía",
+    "valor": "6 W"
+   }
+  ],
+  "imagen": "RD-SAPPHIRE.webp",
+  "galeria": [
+   "RD-SAPPHIRE-1.webp",
+   "RD-SAPPHIRE-2.webp",
+   "RD-SAPPHIRE-3.webp",
+   "RD-SAPPHIRE-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/sapphire/"
+ },
+ {
+  "codigo": "RD-ONYX",
+  "nombre": "Monitor portátil Redragon Onyx 16\"",
+  "categoria": "Monitores",
+  "precio": 1590,
+  "modelo": "",
+  "descripcion": "El Onyx es un monitor portátil de 16 pulgadas diseñado para quienes buscan rendimiento visual y movilidad sin compromisos.\n\nCompatible con múltiples dispositivos: El Onyx funciona a la perfección como monitor principal o secundario en todo tipo de dispositivos. Laptops con sistema operativo Windows y macOS. Teléfonos con sistema operativo Android* e iOS. Consolas de juego PlayStation 4 y 5, Xbox y Nintendo Switch. Una gran herramienta de trabajo y entretenimiento dondequiera que estés. *Verifica que tu teléfono Android posea salida de video USB-C.\n\nConectividad plug & play: El Onyx cuenta con dos puertos USB-C totalmente funcionales y una entrada mini HDMI, lo que permite conectarlo fácilmente a una amplia variedad de dispositivos. Su sistema plug & play no requiere controladores adicionales, facilitando una experiencia de conexión inmediata.\n\n144 Hz para jugar como te gusta: Gracias a su frecuencia de actualización de 144 Hz, el Onyx brinda una reproducción de movimiento excepcionalmente fluida, reduciendo el desenfoque y el ghosting en escenas de acción rápida. Si lo tuyo son los juegos FPS, ya sabes; es por aquí ;)",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de pantalla",
+    "valor": "IPS"
+   },
+   {
+    "nombre": "Tamaño de pantalla",
+    "valor": "16 pulgadas"
+   },
+   {
+    "nombre": "Resolución",
+    "valor": "1920×1200"
+   },
+   {
+    "nombre": "Relación de aspecto",
+    "valor": "16:10"
+   },
+   {
+    "nombre": "Gama de colores",
+    "valor": "100% NTSC"
+   },
+   {
+    "nombre": "Profundidad de colores",
+    "valor": "16,78 millones de colores"
+   },
+   {
+    "nombre": "Temperatura de color",
+    "valor": "6500 K"
+   },
+   {
+    "nombre": "Brillo",
+    "valor": "300 cd/m²"
+   },
+   {
+    "nombre": "Contraste",
+    "valor": "1000:1"
+   },
+   {
+    "nombre": "Ángulo de visión",
+    "valor": "Horizontal 178°, vertical 178°"
+   },
+   {
+    "nombre": "Tasa de refresco",
+    "valor": "144 Hz"
+   },
+   {
+    "nombre": "HDR",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Freesync",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Consumo de energía",
+    "valor": "6 W"
+   }
+  ],
+  "imagen": "RD-ONYX.webp",
+  "galeria": [
+   "RD-ONYX-1.webp",
+   "RD-ONYX-2.webp",
+   "RD-ONYX-3.webp",
+   "RD-ONYX-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/monitor-onyx/"
+ },
+ {
+  "codigo": "RD-S147",
+  "nombre": "Combo gamer Redragon S147 (teclado, mouse, audífonos y pad)",
+  "categoria": "Combos gamer",
+  "precio": 790,
+  "modelo": "S147",
+  "descripcion": "Todo en uno, listo para empezar a jugar. El S147 es un kit de teclado, mouse, audífonos y alfombrilla equipado con todo el rendimiento y la estética de Redragon, muy fácil de configurar y listo para entrar a la batalla en segundos.\n\nMuy completo: Cada tecla o keycap es el resultado de la combinación y encastración de dos piezas, una de color y otra transparente. El efecto práctico es una tecla muy robusta y súper duradera, que no se borronea ni se despinta. Los 6 botones macro dedicados para acción al vuelo son configurables directamente desde el teclado, sin necesidad de recurrir al software. Tanto en un juego como en un programa de edición, los macros pueden simplificarle la vida al usuario. Botones macro y multimedia dedicados. Iluminación RGB con 7 perfiles configurables. Cable mallado de alta resistencia.\n\nLiviano y ágil: Con un peso menor a los 50 gramos, un tamaño mediano-pequeño y los clásicos patines de teflón Redragon, el ratón de este combo (K1ng M724) se desliza con suavidad máxima para favorecer la precisión en la puntería. Además, cuenta con cable premium de paracord que evita enredos y minimiza la fricción. Otro aspecto importante de este ratón es la alta calidad de sus componentes internos, tanto en lo que respecta al sensor como a los switches. En ambos casos, se trata de componentes que permiten alcanzar un rendimiento de alta competencia. Sensor óptico Pixart 3327. Un sensor competitivo para gaming y esports. Switches principal Este ratón evita los ornamentos habituales como la retroiluminación RGB para concentrarse al 100% en el rendimiento.\n\nAudífonos multiplataforma súper cómodos: Un set de audífonos multiplataforma súper cómodos y livianos, con una calidad de sonido capaz de crear una atmósfera plenamente inmersiva. Los Cronus H211 cuentan con una diadema ajustable y almohadillas de espuma viscoelástica que aseguran un calce cómodo incluso durante largas sesiones de juego. Están equipados con un micrófono con cancelación de ruido y son compatibles con PC y consolas. Por cierto, esos detalles de iluminación RGB lucen realmente bien.",
+  "especificaciones": [
+   {
+    "nombre": "(Teclado) Tipo",
+    "valor": "De membrana"
+   },
+   {
+    "nombre": "(Teclado) Teclas multimedia",
+    "valor": "Sí, dedicadas"
+   },
+   {
+    "nombre": "(Teclado) Teclas macro dedicadas",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "(Teclado) Bloqueo Tecla Windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "(Teclado) Tamaño",
+    "valor": "Completo"
+   },
+   {
+    "nombre": "(Teclado) Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "(Teclado) Retroiluminado",
+    "valor": "Sí, RGB full"
+   },
+   {
+    "nombre": "(Teclado) Cable",
+    "valor": "Mallado, reforzado. Soporta 12 kg y 10000 flexiones. USB enchapado en oro"
+   },
+   {
+    "nombre": "(Teclado) Matriz",
+    "valor": "26 teclas anti-ghosting con key rollover"
+   },
+   {
+    "nombre": "(Teclado) Construcción",
+    "valor": "Plástico ABS reforzado"
+   },
+   {
+    "nombre": "(Teclado) Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "(Teclado) Distribución",
+    "valor": "Español Latinoamérica"
+   },
+   {
+    "nombre": "(Teclado) Peso",
+    "valor": "1,09 kg"
+   },
+   {
+    "nombre": "(Teclado) Dimensiones",
+    "valor": "44 * 15,3 * 3,2 cm"
+   }
+  ],
+  "imagen": "RD-S147.webp",
+  "galeria": [
+   "RD-S147-1.webp",
+   "RD-S147-2.webp",
+   "RD-S147-3.webp",
+   "RD-S147-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/s147/"
+ },
+ {
+  "codigo": "RD-S146",
+  "nombre": "Combo gamer Redragon S146",
+  "categoria": "Combos gamer",
+  "precio": 590,
+  "modelo": "S146",
+  "descripcion": "Un equipo versátil de alta calidad, el S146 es un kit de teclado completo y ratón ultraliviano diseñado para rendir al máximo tanto dentro como fuera del juego.\n\nDiseño completo con accesos directos útiles: Este teclado de tamaño completo incluye 108 teclas: 104 estándar con tecnología anti-ghosting para una respuesta precisa incluso al presionar varias teclas a la vez, y 4 teclas adicionales de acceso directo configurable. Su diseño ergonómico incorpora patas ajustables en dos niveles y cable desmontable tipo C.\n\nPulsaciones suaves y silenciosas: Cuenta con switches Redragon Red, mecánicos, lineales y ultra hot-swap, ideales para quienes buscan una escritura suave, silenciosa y sin resistencia táctil. La espuma absorbente de sonido de 3,5 mm elimina ruidos molestos, brindando una experiencia auditiva limpia y agradable. Además, puedes reemplazar fácilmente los switches por casi cualquier modelo del mercado (de 3 o 5 pines), lo que permite adaptar el teclado exactamente a cualquier estilo.\n\nRGB personalizable: La iluminación RGB ofrece hasta 19 modos preconfigurados y opciones completas de personalización. Además, el innovador modo de sincronización con música convierte el escritorio en un espectáculo de luces, reaccionando al ritmo de cualquier playlist. No solo mejora la estética del setup, sino que también aporta una experiencia inmersiva tanto para jugar como para trabajar.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo",
+    "valor": "Mecánico"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Redragon Red"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "Sí, 4 teclas extra configurables"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloqueo Tecla Windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "Completo"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% anti-ghosting con full key rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado con capa interna de amortiguación"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español Latinoamérica"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "0,88 kg"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "44 * 12"
+   }
+  ],
+  "imagen": "RD-S146.webp",
+  "galeria": [
+   "RD-S146-1.webp",
+   "RD-S146-2.webp",
+   "RD-S146-3.webp",
+   "RD-S146-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/s146/"
+ },
+ {
+  "codigo": "RD-S145",
+  "nombre": "Combo gamer Redragon S145",
+  "categoria": "Combos gamer",
+  "precio": 450,
+  "modelo": "S145",
+  "descripcion": "Competitivo hasta la médula, el S145 es un kit de teclado compacto y ratón ultraliviano diseñado para jugar esports al máximo nivel.\n\nUn TKL muy fuerte: El Kumara es un teclado mecánico TKL sobresalientemente robusto, gracias a que su estructura está reforzada con acero. Todos sus componentes están diseñados para soportar las exigencias del juego competitivo de alta intensidad. Está preparado para resistir, además, derrames y salpicaduras, gracias a su sistema de drenado y sus switches tipo box.\n\nSwitches ágiles y silenciosos: Este teclado está equipado con switches Redragon Red, lineales y silenciosos, con una fuerza de activación baja, de 45 g. Tienen una durabilidad de 50 millones de clics, son aptos para el cambio rápido (o hot swap), y su diseño encapsulado tipo box los hace a prueba de salpicaduras y polvo. Interruptores ágiles, discretos y robustos, son perfectos para el juego rápido.\n\nÑ + RGB + Doble inyección: Con layout en español de Latinoamérica, la edición del Kumara incluida en este kit es exactamente como nos gusta en esta parte del globo: con Ñ, tildes y símbolos donde deben estar. Además, incluye retroiluminación Full RGB Chroma configurable y el clásico sistema de teclas doble inyección de Redragon que resalta la luz e incrementa la durabilidad, dando keycaps brillantes e imborrables.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo",
+    "valor": "Mecánico"
+   },
+   {
+    "nombre": "Switches",
+    "valor": "Redragon Red"
+   },
+   {
+    "nombre": "Teclas multimedia",
+    "valor": "Sí, a través de tecla FN"
+   },
+   {
+    "nombre": "Teclas macro dedicadas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Bloqueo Tecla Windows",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Tamaño",
+    "valor": "Tenkeyless (sin pad numérico)"
+   },
+   {
+    "nombre": "Reposamuñecas",
+    "valor": "No"
+   },
+   {
+    "nombre": "Retroiluminado",
+    "valor": "Sí, RGB Chroma"
+   },
+   {
+    "nombre": "Cable",
+    "valor": "Goma, reforzado. Soporta 12 kg y 10000 flexiones. USB enchapado en oro y filtro anti interferencias"
+   },
+   {
+    "nombre": "Matriz",
+    "valor": "100% anti-ghosting con full key rollover"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Plástico ABS reforzado y placa de acero"
+   },
+   {
+    "nombre": "Anti salpicaduras",
+    "valor": "Sí"
+   },
+   {
+    "nombre": "Distribución",
+    "valor": "Español Latinoamérica"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "1,06 kg"
+   }
+  ],
+  "imagen": "RD-S145.webp",
+  "galeria": [
+   "RD-S145-1.webp",
+   "RD-S145-2.webp",
+   "RD-S145-3.webp",
+   "RD-S145-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/s145/"
+ },
+ {
+  "codigo": "RD-P006",
+  "nombre": "Mousepad gamer Redragon Kunlun L P006",
+  "categoria": "Mousepads",
+  "precio": 150,
+  "modelo": "P006",
+  "descripcion": "La Kunlun L, es una alfombrilla speed para teclado y ratón lo suficientemente amplia para garantizar la libertad de movimiento total. Encuéntrala en Redragon.\n\nMuévete con confianza: Los 88 x 42 cm de la Kunlun L son más que suficientes para que goces de una libertad de movimiento plena, sin preocuparte por los límites. ¡Disfruta del espacio! ¡Aprovecha la ventaja que te confiere!\n\nBordes reforzados con doble costura: Resistente. Duradera. Puedes confiar en que tu Kunlun L nunca se romperá por lo bordes y te acompañará por mucho, mucho tiempo.\n\nSuperficie tipo speed: Optimizada para todo tipo de sensores. Con toda la suavidad y la precisión de un tejido perfecto que combina los mejores materiales sintéticos con fibras de seda de altísima calidad.",
+  "especificaciones": [
+   {
+    "nombre": "Tamaño",
+    "valor": "880 x 420 mm"
+   },
+   {
+    "nombre": "Grosor",
+    "valor": "4 mm"
+   },
+   {
+    "nombre": "Tipo de deslizamiento",
+    "valor": "Speed, optimizado para todos los sensores"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Tela entrelazada con fibras de seda. Fondo de caucho antideslizante"
+   },
+   {
+    "nombre": "Generalidades",
+    "valor": "Resistente al agua y fácil de limpiar. Bordes cosidos con doble puntada"
+   }
+  ],
+  "imagen": "RD-P006.webp",
+  "galeria": [
+   "RD-P006-1.webp",
+   "RD-P006-2.webp",
+   "RD-P006-3.webp",
+   "RD-P006-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/kunlun-l-p006/"
+ },
+ {
+  "codigo": "RD-P016",
+  "nombre": "Mousepad gamer Redragon Pisces P016",
+  "categoria": "Mousepads",
+  "precio": 90,
+  "modelo": "P016",
+  "descripcion": "El Mouse pad Pisces es una alfombrilla tipo speed construida para el rigor de la competencia, con una altísima durabilidad y actitud. Encuéntrala en Redragon.\n\nPrecisión máxima: Gracias a su tejido especial de tela con fibras de seda entrelazadas, la Pisces es lo suficientemente lisa para que el desplazamiento del ratón sea siempre perfecto.\n\n¿Quieres velocidad?: Su textura facilita una lectura sin errores de cualquier tipo de sensor. ¿El resultado? La mayor precisión que podrás obtener de una alfombrilla.\n\nAGARRE 100% FIRME: La Pisces no se moverá del lugar que tu le elijas: su base de caucho texturizado es completamente antideslizante.",
+  "especificaciones": [
+   {
+    "nombre": "Tamaño",
+    "valor": "330 x 260 mm"
+   },
+   {
+    "nombre": "Grosor",
+    "valor": "3 mm"
+   },
+   {
+    "nombre": "Tipo de deslizamiento",
+    "valor": "Speed, optimizado para todos los sensores"
+   },
+   {
+    "nombre": "Construcción",
+    "valor": "Tela entrelazada con fibras de seda. Fondo de caucho antideslizante"
+   },
+   {
+    "nombre": "Generalidades",
+    "valor": "Resistente al agua y fácil de limpiar. Bordes cosidos con doble puntada"
+   }
+  ],
+  "imagen": "RD-P016.webp",
+  "galeria": [
+   "RD-P016-1.webp",
+   "RD-P016-2.webp",
+   "RD-P016-3.webp",
+   "RD-P016-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/pisces-p016/"
+ },
+ {
+  "codigo": "RD-GC606",
+  "nombre": "Gabinete gamer Redragon Wheeljack GC606 Black",
+  "categoria": "Gabinetes",
+  "precio": 890,
+  "modelo": "GC606",
+  "descripcion": "El Wheeljack es un gabinete gamer diseñado para albergar componentes de alto rendimiento, con mucho espacio, un óptimo manejo de cables y excelentes posibilidades de refrigeración\n\nESPACIO, ORDEN, REFRIGERACIÓN: El Wheeljack es un gabinete gamer diseñado para albergar componentes de alto rendimiento, con mucho espacio, un óptimo manejo de cables y excelentes posibilidades de refrigeración. ▶ Con sus fans preinstalados y su controlador RGB, transporta de inmediato el escritorio hacia esa dimensión en la que más cómodo te sientes: la del juego sin límites.\n\nVENTILACIÓN RGB: La potencia y el esplendor del Wheeljack se ven y se sienten. Incluye tres ventiladores preinstalados con anillos de LED RGB que puedes controlar de manera sencilla y rápida a través del controlador. Brillo y color a raudales, con una excelente disipación de calor. ▶ Adicionalmente, si lo deseas, puedes ampliar a gusto la cantidad de ventiladores, ya que el Wheeljack admite hasta seis: tres frontales, dos superiores y uno posterior.\n\nWATERCOOLING X2: Si quieres refrigeración máxima, la tienes. El Wheeljack es compatible con sistemas de watercooling de 240 mm en la parte frontal y 120 mm en la parte posterior. Más que suficiente para hacer rendir tu CPU hasta el límite de sus capacidades.",
+  "especificaciones": [
+   {
+    "nombre": "Materiales",
+    "valor": "Chasis de acero SPCC 0,7 mm, Plástico ABS, Vidrio templado 4 mm"
+   },
+   {
+    "nombre": "Soporta motherboards",
+    "valor": "ATX, Micro ATX y Mini-ITX"
+   },
+   {
+    "nombre": "Puertos de expansión",
+    "valor": "7"
+   },
+   {
+    "nombre": "Bahías",
+    "valor": "2 unidades de disco duro de 3,5\" + 3 unidades SSD 2,5\""
+   },
+   {
+    "nombre": "Puerto i/o frontal",
+    "valor": "USB 3.0x1, USB 2.0x2, Audio + Mic, Botón Power, Botón Reset, Botón RGB"
+   },
+   {
+    "nombre": "Coolers preinstalados",
+    "valor": "3"
+   },
+   {
+    "nombre": "Cantidad máxima para coolers",
+    "valor": "6 (3 frontales, 2 superiores, 1 posterior)"
+   },
+   {
+    "nombre": "Soporte watercooling",
+    "valor": "Sí, 240 mm frontal, 120 mm trasero"
+   },
+   {
+    "nombre": "Altura máxima cpu cooler",
+    "valor": "160 mm"
+   },
+   {
+    "nombre": "Largo máximo gpu",
+    "valor": "360 mm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "6,8 kg"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "45 cm (alto) x 43,5 cm (largo) x 20,1 cm (ancho)"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Filtros antipolvo (frontal, inferior, superior)"
+   }
+  ],
+  "imagen": "RD-GC606.webp",
+  "galeria": [
+   "RD-GC606-1.webp",
+   "RD-GC606-2.webp",
+   "RD-GC606-3.webp",
+   "RD-GC606-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/wheeljack-gc606-black/"
+ },
+ {
+  "codigo": "RD-GC606W",
+  "nombre": "Gabinete gamer Redragon Wheeljack GC606 White",
+  "categoria": "Gabinetes",
+  "precio": 920,
+  "modelo": "GC606",
+  "descripcion": "El Wheeljack es un gabinete gamer diseñado para albergar componentes de alto rendimiento, con mucho espacio, un óptimo manejo de cables y excelentes posibilidades de refrigeración\n\nESPACIO, ORDEN, REFRIGERACIÓN: El Wheeljack es un gabinete gamer diseñado para albergar componentes de alto rendimiento, con mucho espacio, un óptimo manejo de cables y excelentes posibilidades de refrigeración. ▶ Con sus fans preinstalados y su controlador RGB, transporta de inmediato el escritorio hacia esa dimensión en la que más cómodo te sientes: la del juego sin límites.\n\nVENTILACIÓN RGB: La potencia y el esplendor del Wheeljack se ven y se sienten. Incluye tres ventiladores preinstalados con anillos de LED RGB que puedes controlar de manera sencilla y rápida a través del controlador. Brillo y color a raudales, con una excelente disipación de calor. ▶ Adicionalmente, si lo deseas, puedes ampliar a gusto la cantidad de ventiladores, ya que el Wheeljack admite hasta seis: tres frontales, dos superiores y uno posterior.\n\nWATERCOOLING X2: Si quieres refrigeración máxima, la tienes. El Wheeljack es compatible con sistemas de watercooling de 240 mm en la parte frontal y 120 mm en la parte posterior. Más que suficiente para hacer rendir tu CPU hasta el límite de sus capacidades.",
+  "especificaciones": [
+   {
+    "nombre": "Materiales",
+    "valor": "Chasis de acero SPCC 0,7 mm, Plástico ABS, Vidrio templado 4 mm"
+   },
+   {
+    "nombre": "Soporta motherboards",
+    "valor": "ATX, Micro ATX y Mini-ITX"
+   },
+   {
+    "nombre": "Puertos de expansión",
+    "valor": "7"
+   },
+   {
+    "nombre": "Bahías",
+    "valor": "2 unidades de disco duro de 3,5\" + 3 unidades SSD 2,5\""
+   },
+   {
+    "nombre": "Puerto i/o frontal",
+    "valor": "USB 3.0x1, USB 2.0x2, Audio + Mic, Botón Power, Botón Reset, Botón RGB"
+   },
+   {
+    "nombre": "Coolers preinstalados",
+    "valor": "3"
+   },
+   {
+    "nombre": "Cantidad máxima para coolers",
+    "valor": "6 (3 frontales, 2 superiores, 1 posterior)"
+   },
+   {
+    "nombre": "Soporte watercooling",
+    "valor": "Sí, 240 mm frontal, 120 mm trasero"
+   },
+   {
+    "nombre": "Altura máxima cpu cooler",
+    "valor": "160 mm"
+   },
+   {
+    "nombre": "Largo máximo gpu",
+    "valor": "360 mm"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "6,8 kg"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "45 cm (alto) x 43,5 cm (largo) x 20,1 cm (ancho)"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Filtros antipolvo (frontal, inferior, superior)"
+   }
+  ],
+  "imagen": "RD-GC606W.webp",
+  "galeria": [
+   "RD-GC606W-1.webp",
+   "RD-GC606W-2.webp",
+   "RD-GC606W-3.webp",
+   "RD-GC606W-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/wheeljack-gc606-white/"
+ },
+ {
+  "codigo": "RD-PS010",
+  "nombre": "Fuente de poder Redragon GC-PS010 850 W 80 Plus Gold",
+  "categoria": "Fuentes de poder",
+  "precio": 1150,
+  "modelo": "GC-PS010",
+  "descripcion": "La fuente GC-PS010 850W tiene diseño modular y permite conseguir el máximo rendimiento con una eficiencia energética mayor al 80%. Conocela\n\nConstrucción: Con una dimensión de 160 x 150 x 86 mm la fuente GC-PS010 está pensada para acompañar el máximo rendimiento, por eso viene con una ventilador de 120 mm que favorece la óptima refrigeración e incluye tornillos, precintos, cable de alimentación, manual de uso y sticker Redragon.\n\nDiseño optimizado: La utilización de cables desmontables y flexibles permite optimizar el espacio utilizando sólo los necesarios. De esta manera es muy sencillo conseguir prolijidad interna y externa dentro del gabinete, favoreciendo la manipulación de los componentes.\n\nSilencioso y estable: Cada componente está construido con la mejor calidad para garantizar el funcionamiento eficiente aún sometido a altos niveles de exigencia. Así, sus condensadores sólidos de grado A de fabricación japonesa, son garantía de silencio, estabilidad y seguridad.",
+  "especificaciones": [
+   {
+    "nombre": "Watts",
+    "valor": "850"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "160x150x86 mm"
+   },
+   {
+    "nombre": "Color",
+    "valor": "Negro"
+   },
+   {
+    "nombre": "Tamaño del ventilador",
+    "valor": "120 mm"
+   },
+   {
+    "nombre": "Largo del cable de alimentación",
+    "valor": "500 mm"
+   },
+   {
+    "nombre": "Conectores internos",
+    "valor": "24P(20+4) x 1, Molex x 3, SATA x 6, PCI-E 8P(6+2) x 4, CPU 8P(4+4) x 2"
+   },
+   {
+    "nombre": "ATX versión",
+    "valor": "ATX 12V, EPS 12 V"
+   },
+   {
+    "nombre": "Voltaje de entrada",
+    "valor": "100-240 V"
+   },
+   {
+    "nombre": "Corriente de entrada",
+    "valor": "15A Max"
+   },
+   {
+    "nombre": "Frecuencia de entrada",
+    "valor": "47/63 Hz"
+   },
+   {
+    "nombre": "Factor de corrección (PFC)",
+    "valor": ">0.95 Activo"
+   },
+   {
+    "nombre": "Eficiencia",
+    "valor": "80Plus Gold"
+   },
+   {
+    "nombre": "Temperatura de operación",
+    "valor": "30-40 °C"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "Modular"
+   }
+  ],
+  "imagen": "RD-PS010.webp",
+  "galeria": [
+   "RD-PS010-1.webp",
+   "RD-PS010-2.webp",
+   "RD-PS010-3.webp",
+   "RD-PS010-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/gc-ps010-850w/"
+ },
+ {
+  "codigo": "RD-PS011",
+  "nombre": "Fuente de poder Redragon GC-PS011 800 W",
+  "categoria": "Fuentes de poder",
+  "precio": 890,
+  "modelo": "GC-PS011",
+  "descripcion": "La fuente GC-PS011 800W tiene diseño modular y permite conseguir el máximo rendimiento con una eficiencia energética mayor al 80%. Conocela\n\nMáxima eficiencia: Sus condensadores sólidos de grado A, de fabricación japonesa, permiten una mayor estabilidad e impecable funcionamiento en silencio, ideal para más horas de ocio Además, su factor de corrección activo facilita el aprovechamiento del máximo de la potencia.\n\nDiseño modular: La utilización de cables desmontables y flexibles facilita el mantenimiento del orden interno y externo. Asimismo, permite optimizar el espacio ya que se utiliza solo lo necesario consiguiendo orden interno y perfecta refrigeración; on su ventilador de 140 mm.\n\n80 Plus Bronze: Construída para la eficiencia, esta fuente modular consigue optimizar el consumo energético en más del 80%. De esta forma es sinónimo de mínimo consumo certificado con calidad 80 Plus Bronze. Lo que a su vez permite aprovechar al máximo la potencia.",
+  "especificaciones": [
+   {
+    "nombre": "Watts",
+    "valor": "800"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "160x150x86 mm"
+   },
+   {
+    "nombre": "Color",
+    "valor": "Negro"
+   },
+   {
+    "nombre": "Tamaño del ventilador",
+    "valor": "140 mm"
+   },
+   {
+    "nombre": "Largo del cable de alimentación",
+    "valor": "500 mm"
+   },
+   {
+    "nombre": "Conectores internos",
+    "valor": "24P(20+4) x 1, Molex x 3, SATA x 6, PCI-E 8P(6+2) x 4, CPU 8P(4+4) x 2"
+   },
+   {
+    "nombre": "ATX versión",
+    "valor": "ATX 12V 2.30"
+   },
+   {
+    "nombre": "Voltaje de entrada",
+    "valor": "100-240 V"
+   },
+   {
+    "nombre": "Frecuencia de entrada",
+    "valor": "47/63 Hz"
+   },
+   {
+    "nombre": "Factor de corrección (PFC)",
+    "valor": ">0.85 Activo"
+   },
+   {
+    "nombre": "Eficiencia",
+    "valor": "80Plus Bronce"
+   },
+   {
+    "nombre": "Temperatura de operación",
+    "valor": "30-40 °C"
+   },
+   {
+    "nombre": "Formato",
+    "valor": "Modular"
+   }
+  ],
+  "imagen": "RD-PS011.webp",
+  "galeria": [
+   "RD-PS011-1.webp",
+   "RD-PS011-2.webp",
+   "RD-PS011-3.webp",
+   "RD-PS011-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/gc-ps011-800w/"
+ },
+ {
+  "codigo": "RD-PS005",
+  "nombre": "Fuente de poder modular Redragon RGPS 700 W PS005",
+  "categoria": "Fuentes de poder",
+  "precio": 790,
+  "modelo": "PS005",
+  "descripcion": "La fuente modular RGPS 700 W PS005 brinda la estabilidad y la seguridad que requieren todos los componentes de cualquier PC gamer. Encuéntrala en Redragon.\n\nModular, eficiente, fiable: Las fuentes RGPS te facilitan significativamente el armado de tu PC, ya que son plenamente modulares. Además, la calidad de sus componentes te brindan la seguridad y la eficiencia que necesitas.\n\n80 PLUS Bronze: La certificación 80 PLUS Bronze asegura una eficiencia energética siempre superior al 80%. Puedes confiar en que siempre tendras un consumo estable y eficiente.\n\nComponentes de maxima calidad: Las RGPS están construidas, además, con condensadores sólidos de grado A, de fabricación japonesa. Toda la seguridad para funcionar bajo exigencia y tus horas de ocio.",
+  "especificaciones": [
+   {
+    "nombre": "Watts",
+    "valor": "700"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "160 x 150 x 86 mm (L x W x H)"
+   },
+   {
+    "nombre": "Color",
+    "valor": "Negro"
+   },
+   {
+    "nombre": "Tamaño del ventilador",
+    "valor": "140 mm a rodamientos fluidos"
+   },
+   {
+    "nombre": "Largo del cable de alimentación",
+    "valor": "500 mm"
+   },
+   {
+    "nombre": "Conectores modulares",
+    "valor": "24P (20+4) x1, Molex x3, SATA x6, PCI-E 8P (6+2) x4, CPU 8P (4+4) x2"
+   },
+   {
+    "nombre": "ATX versión",
+    "valor": "ATX 12V 2.30"
+   },
+   {
+    "nombre": "Voltaje de entrada",
+    "valor": "100-240 V"
+   },
+   {
+    "nombre": "Corriente de entrada",
+    "valor": "6.3A Max"
+   },
+   {
+    "nombre": "Frecuencia de entrada",
+    "valor": "47/63 Hz"
+   },
+   {
+    "nombre": "Factor de Corrección (PFC)",
+    "valor": ">0.95 Activo"
+   },
+   {
+    "nombre": "Eficiencia",
+    "valor": "80 Plus Bronce"
+   },
+   {
+    "nombre": "Capacitores principales",
+    "valor": "Japoneses 105º C sólidos"
+   },
+   {
+    "nombre": "Protecciones",
+    "valor": "Contra sobre tensión / voltaje / temperatura / carga y contra bajo voltaje y cortocircuitos"
+   }
+  ],
+  "imagen": "RD-PS005.webp",
+  "galeria": [
+   "RD-PS005-1.webp",
+   "RD-PS005-2.webp",
+   "RD-PS005-3.webp",
+   "RD-PS005-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/rgps-full-modular-700-w-ps005/"
+ },
+ {
+  "codigo": "RD-CCW1019",
+  "nombre": "Refrigeración líquida Redragon CCW-1019",
+  "categoria": "Refrigeración",
+  "precio": 790,
+  "modelo": "CCW-1019",
+  "descripcion": "El CCW-1019 es un cooler líquido de alto desempeño diseñado para equipos que requieren una refrigeración superior.\n\nRadiador de 276 mm y ventiladores ARGB: El radiador de aluminio de 276 mm se combina con dos ventiladores ARGB de 120 mm que entregan un flujo de aire de hasta 58 CFM. Gracias a su control PWM, los ventiladores alcanzan velocidades entre 600 y 1800 RPM ±10%, manteniendo una presión de aire de 1,35 mm H2O con un nivel de ruido inferior a los 36,9 dBA.\n\nBomba de alto rendimiento y bajo ruido: Con un bloque de contacto de cobre para una mejor conducción térmica, la bomba del CCW-1019 opera a 2550 RPM ±10%, con un nivel de ruido inferior a 26,9 dBA, asegurando una disipación de calor constante y silenciosa incluso en los escenarios más intensos.\n\nCompatible con múltiples plataformas: Gracias a su diseño versátil, el CCW-1019 es compatible con una gran variedad de sockets de Intel y AMD, lo que garantiza su adaptación a diversas configuraciones. Intel: LGA1700/1366/115X/2066/2011/775 AMD: AM5/AM4/AM3+/AM3/AM2+/AM2/FM2+/FM2/EM1",
+  "especificaciones": [
+   {
+    "nombre": "Socket CPU",
+    "valor": "Intel: LGA1700/1366/115X/2066/2011/775 – AMD: AM5/AM4/AM3+/AM3/AM2+/AM2/FM2+/FM2/EM1"
+   },
+   {
+    "nombre": "Dimensiones del radiador",
+    "valor": "276x120x27 mm"
+   },
+   {
+    "nombre": "Material",
+    "valor": "Aluminio"
+   },
+   {
+    "nombre": "Dimensiones del ventilador",
+    "valor": "120x120x25 mm"
+   },
+   {
+    "nombre": "Velocidad del ventilador",
+    "valor": "600-1800 RPM ±10%"
+   },
+   {
+    "nombre": "Flujo de aire",
+    "valor": "58 CFM"
+   },
+   {
+    "nombre": "Presión de aire",
+    "valor": "1,35 mm H2O"
+   },
+   {
+    "nombre": "Nivel de ruido",
+    "valor": "<36,9 dBA"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "ARGB PWM"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "PWM 4-Pin & 5V3-Pin"
+   },
+   {
+    "nombre": "TDP",
+    "valor": "250W"
+   },
+   {
+    "nombre": "Dimensiones de la bomba",
+    "valor": "65x48 mm"
+   },
+   {
+    "nombre": "Material del contacto",
+    "valor": "Cobre"
+   },
+   {
+    "nombre": "Velocidad de rotación de la bomba",
+    "valor": "2550 RPM ±10%"
+   }
+  ],
+  "imagen": "RD-CCW1019.webp",
+  "galeria": [
+   "RD-CCW1019-1.webp",
+   "RD-CCW1019-2.webp",
+   "RD-CCW1019-3.webp",
+   "RD-CCW1019-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/ccw-1019/"
+ },
+ {
+  "codigo": "RD-CC1013",
+  "nombre": "Disipador para CPU Redragon CC-1013",
+  "categoria": "Refrigeración",
+  "precio": 290,
+  "modelo": "CC-1013",
+  "descripcion": "​Cooler CC-1013 de alto rendimiento: mantiene tu CPU a baja temperatura con diseño avanzado. Ideal para gamers y profesionales exigentes.\n\nVentilador ARGB de 120 mm con Control PWM: El ventilador de 120 mm cuenta con iluminación ARGB personalizable y tecnología PWM que permite ajustar la velocidad entre 800 y 1800 RPM ±10%. Ofrece un flujo de aire de 72,6 CFM y una presión de aire de 2,12 mm H2O, manteniendo un equilibrio perfecto entre refrigeración eficiente y funcionamiento silencioso, con un nivel de ruido máximo de 32,5 dBA.​\n\nPantalla digital de temperatura: La pantalla digital integrada muestra en tiempo real la temperatura de la CPU, lo que permite monitorear y ajustar el rendimiento térmico del equipo en todo momento.\n\nEficiencia térmica superior: Equipado con cuatro tubos de cobre de 6 mm de diámetro, el CC-1013 garantiza una transferencia de calor rápida y eficiente desde la CPU hacia el disipador de aluminio, asegurando un funcionamiento estable del sistema.",
+  "especificaciones": [
+   {
+    "nombre": "Socket CPU",
+    "valor": "Intel: LGA/1700/1200/115X/1366 - AMD: AM5/AM4"
+   },
+   {
+    "nombre": "Dimensiones",
+    "valor": "152 * 75 * 133 mm"
+   },
+   {
+    "nombre": "Material",
+    "valor": "Disipador de aluminio, tubos de cobre"
+   },
+   {
+    "nombre": "Dimensiones de los tubos",
+    "valor": "4 * 6 mm"
+   },
+   {
+    "nombre": "Dimensiones del ventilador",
+    "valor": "120 * 120 * 25 mm"
+   },
+   {
+    "nombre": "Velocidad del ventilador",
+    "valor": "800-1800+10% RPM"
+   },
+   {
+    "nombre": "Flujo de aire",
+    "valor": "72,6 CFM"
+   },
+   {
+    "nombre": "Presión del aire",
+    "valor": "2,12 mm H20"
+   },
+   {
+    "nombre": "Nivel de ruido",
+    "valor": "32,5 dBA"
+   },
+   {
+    "nombre": "Iluminación",
+    "valor": "ARGB PWM"
+   },
+   {
+    "nombre": "Conexión",
+    "valor": "PWM 4-Pin&5V3-Pin"
+   },
+   {
+    "nombre": "Voltaje",
+    "valor": "12V DC"
+   },
+   {
+    "nombre": "TDP",
+    "valor": "180W"
+   }
+  ],
+  "imagen": "RD-CC1013.webp",
+  "galeria": [
+   "RD-CC1013-1.webp",
+   "RD-CC1013-2.webp",
+   "RD-CC1013-3.webp",
+   "RD-CC1013-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/cc-1013/"
+ },
+ {
+  "codigo": "RD-ORBIT",
+  "nombre": "Escritorio gamer Redragon Orbit",
+  "categoria": "Mobiliario gamer",
+  "precio": 2490,
+  "modelo": "",
+  "descripcion": "El Orbit es mucho más que un escritorio gamer: es diseño, orden y funcionalidad en una sola pieza.\n\nCON ESTILO PROPIO: El Orbit es mucho más que un escritorio gamer: es diseño, orden y funcionalidad en una sola pieza. Con patas en “Z”, borde frontal curvo y un formato compacto que se adapta a cualquier espacio.\n\nRGB INCORPORADO: Incluye una tira LED con 18 efectos de iluminación para que el ambiente esté siempre a tono con tu juego. Mejor aún, controlas todo desde el sistema integrado: simple, rápido y sin distracciones.\n\nORDEN EN EL CAMPO DE BATALLA: El Orbit incluye posavasos y gancho para auriculares porque los detalles importan y el orden también. Cada cosa en su lugar = menos accidentes durante el juego, más foco y más comodidad.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de producto",
+    "valor": "Escritorio gamer RGB Redragon Orbit RDGD02E con soportes auricular y vaso"
+   },
+   {
+    "nombre": "SKU",
+    "valor": "RDGD02E"
+   },
+   {
+    "nombre": "Sección",
+    "valor": "Gaming"
+   },
+   {
+    "nombre": "Peso max soportado",
+    "valor": "75 kg"
+   },
+   {
+    "nombre": "Medidas",
+    "valor": "1200x600x750mm"
+   },
+   {
+    "nombre": "Compatibilidad con Interfaces de Montaje VESA",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de Inclinación",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de Giro",
+    "valor": "-"
+   },
+   {
+    "nombre": "Rotación de Pantalla",
+    "valor": "-"
+   },
+   {
+    "nombre": "Extensión Completa del Brazo",
+    "valor": "-"
+   },
+   {
+    "nombre": "RGB",
+    "valor": "SI"
+   },
+   {
+    "nombre": "Peso empacado",
+    "valor": "13.64 Kg"
+   },
+   {
+    "nombre": "Materiales",
+    "valor": "Acero, Melamina y recubrimiento de goma"
+   }
+  ],
+  "imagen": "RD-ORBIT.webp",
+  "galeria": [
+   "RD-ORBIT-1.webp",
+   "RD-ORBIT-2.webp",
+   "RD-ORBIT-3.webp",
+   "RD-ORBIT-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/el-orbit-es-mucho-mas-que-un-escritorio-gamer-es-diseno-orden-y-funcionalidad-en-una-sola-pieza/"
+ },
+ {
+  "codigo": "RD-C502",
+  "nombre": "Silla gamer ergonómica Redragon Capricornus C502",
+  "categoria": "Mobiliario gamer",
+  "precio": 2190,
+  "modelo": "C502",
+  "descripcion": "Silla ergonómica gamer Redragon Capricornus C502 da un sostén cómodo atenuando el estrés en columna al estar sentado trabajando o jugando.\n\nMáxima ergonomía: Diseñada para atenuar el estrés que sufren las articulaciones desde la cadera hasta la cerviz en actividades como el gaming, la Capricornus es un sostén cómodo, saludable y, como bien puedes ver, 100% gamer.\n\nUn confort extraordinario: ▶ Gracias a su pistón ajustable clase 4, soporta fácilmente hasta 150 kg. ▶ Con una inclinación del respaldo que va desde los 90° hasta los 145°. ▶ Recubierta con cuero sintético de alta calidad, con costuras súper resistentes. ▶ Rellena con foam de alta densidad, muy suave para tus posaderas 🧡 ▶ Reposabrazos 4D, con movimientos de altura, rotación, laterales y adelante/atrás.\n\nComodidad es salud: Las prestaciones de la Capricornus ayudan a contrarrestar los efectos adversos de esas largas jornadas de juego o trabajo, aunque, recuérdalo: no sustituye el ejercicio físico.",
+  "especificaciones": [
+   {
+    "nombre": "Materiales",
+    "valor": "Cuero sintético PU, plástico PVC reforzado, metal, nylon, multilaminado plywood, relleno foam de alta densidad"
+   },
+   {
+    "nombre": "Reposabrazos",
+    "valor": "10 x 27 cm, regulable en 4 direcciones"
+   },
+   {
+    "nombre": "Respaldo (ancho x alto)",
+    "valor": "54 x 86 cm"
+   },
+   {
+    "nombre": "Asiento (ancho x profundidad)",
+    "valor": "50 x 59 cm"
+   },
+   {
+    "nombre": "Dimensiones totales (ancho x profundidad x altura)",
+    "valor": "72 x 71,5 x 127 x 137 cm"
+   },
+   {
+    "nombre": "Base",
+    "valor": "Plástico nylon reforzado, 70 cm de diámetro"
+   },
+   {
+    "nombre": "Ruedas",
+    "valor": "60 mm tipo racing"
+   },
+   {
+    "nombre": "Reclinación",
+    "valor": "90°/145°"
+   },
+   {
+    "nombre": "Peso",
+    "valor": "19,5 kg"
+   },
+   {
+    "nombre": "Peso soportado aproximado",
+    "valor": "< 150 kg"
+   },
+   {
+    "nombre": "Extras",
+    "valor": "Almohadilla para lumbar de cuero sintético"
+   }
+  ],
+  "imagen": "RD-C502.webp",
+  "galeria": [
+   "RD-C502-1.webp",
+   "RD-C502-2.webp",
+   "RD-C502-3.webp",
+   "RD-C502-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/silla-ergonomica-gamer-capricornus-c502/",
+  "destacado": true
+ },
+ {
+  "codigo": "RD-AVALANCHE",
+  "nombre": "Cockpit para simulador Redragon Avalanche",
+  "categoria": "Mobiliario gamer",
+  "precio": 4990,
+  "modelo": "",
+  "descripcion": "El Avalanche es un soporte compacto y plegable que te permite vivir una experiencia de manejo realista, incluso si no tienes una habitación dedicada al gaming.\n\nSIMRACING EN CUALQUIER LUGAR: El Avalanche es un soporte compacto y plegable que te permite vivir una experiencia de manejo realista, incluso si no tienes una habitación dedicada al gaming. Cabe entre la pantalla y la silla… y se guarda en un rincón cuando termina la carrera.\n\nCONDUCCIÓN CON CONTROL TOTAL: Incluye montura para palanca de cambios y permite ajustar la altura para lograr una posición cómoda y precisa. Cada curva, cada frenada, cada rebaje como un piloto profesional.\n\nRESISTENTE COMO UN MONOPLAZA: El Avalanche está diseñado para soportar maniobras intensas sin moverse del lugar. Soporta hasta 20 kg y te acompaña incluso en las carreras más agitadas.",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de producto",
+    "valor": "Soporte plegable para volante Redragon Avalanche RDSC10BS02 – Portátil y resistente"
+   },
+   {
+    "nombre": "SKU",
+    "valor": "RDSC10BS02"
+   },
+   {
+    "nombre": "Sección",
+    "valor": "Gaming"
+   },
+   {
+    "nombre": "Peso max soportado",
+    "valor": "20 kg"
+   },
+   {
+    "nombre": "Medidas",
+    "valor": "680x820x830mm"
+   },
+   {
+    "nombre": "Compatibilidad con Interfaces de Montaje VESA",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de Inclinación",
+    "valor": "\"Volante: -15°/0°/+15° Pedales: 7°/11°/15°\""
+   },
+   {
+    "nombre": "Ángulo de Giro",
+    "valor": "-"
+   },
+   {
+    "nombre": "Rotación de Pantalla",
+    "valor": "-"
+   },
+   {
+    "nombre": "Extensión Completa del Brazo",
+    "valor": "-"
+   },
+   {
+    "nombre": "RGB",
+    "valor": "NO"
+   },
+   {
+    "nombre": "Compatibilidades",
+    "valor": "Https://redragon.es/avalanche-compatiblidades"
+   }
+  ],
+  "imagen": "RD-AVALANCHE.webp",
+  "galeria": [
+   "RD-AVALANCHE-1.webp",
+   "RD-AVALANCHE-2.webp",
+   "RD-AVALANCHE-3.webp",
+   "RD-AVALANCHE-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/avalanche-rdsc10bs02/"
+ },
+ {
+  "codigo": "RD-VOLCANO",
+  "nombre": "Soporte RGB para CPU Redragon Volcano",
+  "categoria": "Mobiliario gamer",
+  "precio": 350,
+  "modelo": "",
+  "descripcion": "El Volcano es el lugar ideal para tu gabinete: se monta bajo el escritorio o en la pared y lo mantiene lejos del polvo y de las patadas accidentales de tryharders como tú.\n\nSOPORTE CON INTELIGENCIA: El Volcano es el lugar ideal para tu gabinete: se monta bajo el escritorio o en la pared y lo mantiene lejos del polvo y de las patadas accidentales de tryharders como tú. Más espacio libre, menos problemas.\n\nAJUSTE UNIVERSAL: Con múltiples opciones de ajuste en ancho, largo, altura y profundidad, el Volcano se adapta a gabinetes de todos los tamaños y formas. No importa si tu CPU es un tanque; hay lugar.\n\nEFECTOS DE ILUMINACIÓN: La versión RGB incluye iluminación con efectos dinámicos que se alimenta por USB y suma ese toque gamer que preferimos siempre. Rendimiento asegurado… ¡y estilo también!",
+  "especificaciones": [
+   {
+    "nombre": "Tipo de producto",
+    "valor": "Soporte para CPU para bajo escritorio o pared Redragon Volcano RDPC26R – Iluminación RGB"
+   },
+   {
+    "nombre": "SKU",
+    "valor": "RDPC26R"
+   },
+   {
+    "nombre": "Sección",
+    "valor": "Gaming"
+   },
+   {
+    "nombre": "Peso max soportado",
+    "valor": "20 kg"
+   },
+   {
+    "nombre": "Medidas",
+    "valor": "480~656mm"
+   },
+   {
+    "nombre": "Compatibilidad con Interfaces de Montaje VESA",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de Inclinación",
+    "valor": "-"
+   },
+   {
+    "nombre": "Ángulo de Giro",
+    "valor": "-"
+   },
+   {
+    "nombre": "Rotación de Pantalla",
+    "valor": "-"
+   },
+   {
+    "nombre": "Extensión Completa del Brazo",
+    "valor": "\"Ancho: 400~520mm Profundo: 196~296mm\""
+   },
+   {
+    "nombre": "RGB",
+    "valor": "SI"
+   }
+  ],
+  "imagen": "RD-VOLCANO.webp",
+  "galeria": [
+   "RD-VOLCANO-1.webp",
+   "RD-VOLCANO-2.webp",
+   "RD-VOLCANO-3.webp",
+   "RD-VOLCANO-4.webp"
+  ],
+  "fuente": "https://redragon.es/products/best-seller/volcano-rdpc26-volcano-rgb-rdpc26r-2/"
+ }
+]
