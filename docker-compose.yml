@@ -4,14 +4,14 @@ name: emsertec
 
 services:
   db:
-    image: postgres:17-alpine
+    image: postgres:18-alpine
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${DB_NAME:-emsertec}
       POSTGRES_USER: ${DB_USER:-emsertec}
       POSTGRES_PASSWORD: ${DB_PASSWORD:?Falta DB_PASSWORD en .env}
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - pgdata:/var/lib/postgresql  # PostgreSQL 18+: los datos van en /var/lib/postgresql/18/docker
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
       interval: 5s
@@ -47,7 +47,6 @@ services:
     restart: unless-stopped
     environment:
       DOMINIO: ${DOMINIO}
-      CORREO_ADMIN: ${CORREO_ADMIN:-}
     ports:
       - "80:80"
       - "443:443"
