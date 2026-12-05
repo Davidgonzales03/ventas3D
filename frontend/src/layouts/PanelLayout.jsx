@@ -13,6 +13,9 @@ import { menuPermitido, seccionDeRuta } from '@/panel/menu'
 
 const PAGOS_EN_REVISION = gql`query PagosEnRevision { cantidadPagosEnRevision }`
 const ALERTAS_STOCK = gql`query AlertasStock { cantidadAlertasStock }`
+const DEVOLUCIONES_POR_REVISAR = gql`query DevolucionesPorRevisar { cantidadDevolucionesPorRevisar }`
+const ALERTA_QR = gql`query AlertaQrCobro { alertaQrCobro }`
+const DANIADOS_PENDIENTES = gql`query ProductosDaniadosPendientes { cantidadProductosDaniadosPendientes }`
 const CLAVE_COLAPSADO = 'emsertec.panel.colapsado'
 
 function leerColapsado() {
@@ -116,13 +119,21 @@ export default function PanelLayout() {
   const verStock = tienePermiso('inventario.view_controlproducto')
   const { data: pagos } = useQuery(PAGOS_EN_REVISION, { skip: !verPagos, pollInterval: 30000 })
   const { data: stock } = useQuery(ALERTAS_STOCK, { skip: !verStock, pollInterval: 60000 })
-  const contadores = { pagos: pagos?.cantidadPagosEnRevision, stock: stock?.cantidadAlertasStock }
+  const { data: devoluciones } = useQuery(DEVOLUCIONES_POR_REVISAR, { skip: !tienePermiso('ventas.view_devolucion'), pollInterval: 60000 })
+  // Sin Libélula: falta el QR de cobro, venció o vence pronto
+  const { data: qr } = useQuery(ALERTA_QR, { skip: !tienePermiso('pagos.view_qrcobro'), pollInterval: 300000 })
+  const { data: daniados } = useQuery(DANIADOS_PENDIENTES, { skip: !tienePermiso('ventas.view_productodaniado'), pollInterval: 120000 })
+  const contadores = {
+    pagos: pagos?.cantidadPagosEnRevision, stock: stock?.cantidadAlertasStock,
+    devoluciones: devoluciones?.cantidadDevolucionesPorRevisar, qr: qr?.alertaQrCobro,
+    daniados: daniados?.cantidadProductosDaniadosPendientes,
+  }
 
   const permisoRuta = matches.at(-1)?.handle?.permiso
   const ruta = seccionDeRuta(pathname)
   // Sin permiso de reportes, /panel es la bienvenida con accesos (no el dashboard)
   const seccion = ruta && tienePermiso(ruta.permiso) ? ruta : null
-  const tituloPestana = seccion?.texto ?? 'Inicio'
+  const tituloPestana = seccion?.titulo ?? seccion?.texto ?? 'Inicio'
   useEffect(() => {
     document.title = `${tituloPestana} · Panel EMSERTEC`
   }, [tituloPestana])
@@ -179,7 +190,7 @@ export default function PanelLayout() {
           <AnimatePresence mode="wait">
             <motion.div key={seccion?.a ?? 'panel'} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} className="flex min-w-0 items-center gap-2.5">
               {seccion && <seccion.icono className="size-5 shrink-0 text-rojo-400" />}
-              <span className="truncate font-display text-sm font-bold uppercase tracking-widest">{seccion?.texto ?? 'Inicio'}</span>
+              <span className="truncate font-display text-sm font-bold uppercase tracking-widest">{tituloPestana}</span>
             </motion.div>
           </AnimatePresence>
           <div className="ml-auto flex items-center gap-1 sm:gap-2">

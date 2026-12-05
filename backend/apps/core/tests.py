@@ -3,6 +3,7 @@ import os
 from datetime import timedelta
 
 from django.core.management import CommandError, call_command
+from django.test import TestCase
 from django.utils import timezone
 
 from apps.catalogo.models import Modelo3D, Producto, ProductoImagen
@@ -100,3 +101,46 @@ class CargarRedragonTests(ApiTestCase):
         call_command('cargar_redragon', '--borrar', stdout=io.StringIO())
         self.assertFalse(redragon.exists())
         self.assertFalse(os.path.exists(rutas[0]))
+
+
+class RespaldarTests(TestCase):
+    """python manage.py respaldar: base (pg_dump) + media en una carpeta con fecha, conservando los últimos N."""
+
+    def test_respalda_y_rota(self):
+        import tempfile
+        import zipfile
+        from io import StringIO
+        from pathlib import Path
+        from unittest import mock
+
+        from django.core.management import call_command
+
+        modulo = 'apps.core.management.commands.respaldar'
+
+        def pg_dump_simulado(comando, **kwargs):
+            Path(comando[comando.index('--file') + 1]).write_bytes(b'PGDMP')
+            self.assertIn('PGPASSWORD', kwargs['env'])  # la contraseña va por el entorno, no en la línea de comandos
+            self.assertFalse(any('password' in parte.lower() for parte in comando))
+            return mock.Mock(returncode=0, stderr='')
+
+        with tempfile.TemporaryDirectory() as media, tempfile.TemporaryDirectory() as destino:
+            (Path(media) / 'productos').mkdir()
+            (Path(media) / 'productos' / 'foto.webp').write_bytes(b'imagen')
+            for dia in range(1, 4):
+                (Path(destino) / f'respaldo_2020-01-0{dia}_000000').mkdir()
+            (Path(destino) / 'otra_carpeta').mkdir()  # lo que no creó el comando no se toca
+            salida = StringIO()
+            with self.settings(MEDIA_ROOT=media):
+                with mock.patch(f'{modulo}.buscar_pg_dump', return_value='pg_dump'):
+                    with mock.patch(f'{modulo}.subprocess.run', side_effect=pg_dump_simulado):
+                        call_command('respaldar', destino=destino, conservar=2, stdout=salida)
+
+            nombres = sorted(p.name for p in Path(destino).iterdir())
+            self.assertEqual(len(nombres), 3)  # el nuevo + el viejo más reciente + otra_carpeta
+            self.assertIn('otra_carpeta', nombres)
+            self.assertIn('respaldo_2020-01-03_000000', nombres)
+            nuevo = max(Path(destino).glob('respaldo_*'))
+            self.assertEqual((nuevo / 'base.dump').read_bytes(), b'PGDMP')
+            with zipfile.ZipFile(nuevo / 'media.zip') as zip_:
+                self.assertEqual(zip_.namelist(), ['productos/foto.webp'])
+            self.assertIn('respaldos viejos borrados: 2', salida.getvalue())

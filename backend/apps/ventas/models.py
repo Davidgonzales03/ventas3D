@@ -280,6 +280,10 @@ class DetalleVenta(models.Model):
     )
     precio_unitario = models.DecimalField(max_digits=12, decimal_places=2)
     cantidad = models.PositiveIntegerField()
+    costo_unitario = models.DecimalField(
+        max_digits=12, decimal_places=2, null=True, blank=True,
+        help_text='Precio de compra del producto al venderlo (para la utilidad); vacío si no tenía costo cargado',
+    )
 
     class Meta:
         db_table = 'detalle_venta'
@@ -294,3 +298,167 @@ class DetalleVenta(models.Model):
     @property
     def subtotal(self):
         return self.precio_unitario * self.cantidad
+
+
+# ---------------------------------------------------------------- Devoluciones
+
+class Devolucion(ModeloBase):
+    """Productos de un pedido entregado que llegaron dañados: el cliente los reporta con una foto y la tienda resuelve.
+
+    Solo vuelven a la tienda los productos dañados (DetalleDevolucion); el resto del pedido se queda con el cliente.
+    Cuando llegan y se confirma el daño, se reembolsa un porcentaje de su precio (el envío no se reembolsa):
+    - Retiro en tienda o delivery en la ciudad: el cliente los trae y recibe el dinero en EFECTIVO.
+    - Envío a otro departamento: el cliente los manda por flota "por pagar" (el flete lo paga la tienda)
+      y recibe el reembolso por QR en el QR de cobro que subió al reportar.
+    Si los productos no llegan (o el cliente no informa que los envió) dentro del plazo, la devolución VENCE.
+    El producto dañado no vuelve al stock: ya se descontó al venderlo y no se vende de nuevo.
+    """
+
+    class Estado(models.TextChoices):
+        SOLICITADA = 'SOLICITADA', 'Solicitada'
+        REEMBOLSADA = 'REEMBOLSADA', 'Reembolsada'
+        RECHAZADA = 'RECHAZADA', 'Rechazada'
+        VENCIDA = 'VENCIDA', 'Vencida'
+
+    class MetodoReembolso(models.TextChoices):
+        EFECTIVO = 'EFECTIVO', 'Efectivo en tienda'
+        QR = 'QR', 'Pago por QR'
+
+    id = models.BigAutoField(primary_key=True, db_column='id_devolucion')
+    venta = models.OneToOneField(NotaVenta, on_delete=models.PROTECT, related_name='devolucion', db_column='id_venta')
+    motivo = models.CharField(max_length=500, help_text='Qué daño tiene el producto, según el cliente')
+    foto_danio = models.ImageField('foto del daño', upload_to='devoluciones/')
+    porcentaje_reembolso = models.DecimalField(max_digits=5, decimal_places=2)
+    monto_reembolso = models.DecimalField(
+        max_digits=12, decimal_places=2, help_text='Porcentaje del precio de los productos dañados (sin envío)'
+    )
+    metodo_reembolso = models.CharField(max_length=20, choices=MetodoReembolso.choices, default=MetodoReembolso.EFECTIVO)
+    qr_cobro = models.ImageField(
+        'QR de cobro del cliente', upload_to='devoluciones/qr/', null=True, blank=True,
+        help_text='Envío a otro departamento: QR donde la tienda le paga el reembolso',
+    )
+    fecha_limite = models.DateTimeField(
+        'fecha límite', help_text='Hasta cuándo deben llegar los productos a la tienda (o el cliente informar que los envió)'
+    )
+    guia_envio = models.CharField(
+        'guía del envío de vuelta', max_length=120, blank=True, help_text='Flota y número de encomienda con que el cliente lo mandó'
+    )
+    fecha_envio_cliente = models.DateTimeField('fecha en que el cliente lo envió', null=True, blank=True)
+    costo_flete = models.DecimalField(
+        max_digits=12, decimal_places=2, null=True, blank=True, help_text='Flete del envío de vuelta que pagó la tienda'
+    )
+    comprobante_reembolso = models.FileField(
+        upload_to='devoluciones/comprobantes/', null=True, blank=True, help_text='Comprobante del pago QR al cliente'
+    )
+    estado = models.CharField(max_length=20, choices=Estado.choices, default=Estado.SOLICITADA)
+    respuesta = models.CharField(
+        max_length=255, blank=True, help_text='Estado en que llegó el producto, o motivo del rechazo'
+    )
+    fecha_resolucion = models.DateTimeField('fecha de resolución', null=True, blank=True)
+    usuario = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.PROTECT,
+        null=True,
+        blank=True,
+        related_name='devoluciones_gestionadas',
+        db_column='id_usuario',
+        help_text='Personal que resolvió la devolución',
+    )
+
+    class Meta:
+        db_table = 'devolucion'
+        verbose_name = 'devolución'
+        verbose_name_plural = 'devoluciones'
+        ordering = ['-creado_en']
+        permissions = [('resolver_devolucion', 'Reembolsar o rechazar devoluciones')]
+        constraints = [
+            models.CheckConstraint(condition=Q(monto_reembolso__gte=0), name='ck_devolucion_monto'),
+            models.CheckConstraint(
+                condition=Q(porcentaje_reembolso__gte=0, porcentaje_reembolso__lte=100), name='ck_devolucion_porcentaje'
+            ),
+            models.CheckConstraint(
+                condition=Q(costo_flete__isnull=True) | Q(costo_flete__gte=0), name='ck_devolucion_flete'
+            ),
+        ]
+
+    def __str__(self):
+        return f'Devolución de {self.venta}'
+
+
+class DetalleDevolucion(models.Model):
+    """Producto (y cuántas unidades) de la venta que llegó dañado y vuelve a la tienda."""
+
+    id = models.BigAutoField(primary_key=True, db_column='id_detalle_devolucion')
+    devolucion = models.ForeignKey(Devolucion, on_delete=models.CASCADE, related_name='detalles', db_column='id_devolucion')
+    detalle_venta = models.ForeignKey(
+        DetalleVenta, on_delete=models.PROTECT, related_name='devoluciones', db_column='id_detalle_venta'
+    )
+    cantidad = models.PositiveIntegerField()
+    precio_unitario = models.DecimalField(max_digits=12, decimal_places=2, help_text='El que pagó el cliente')
+
+    class Meta:
+        db_table = 'detalle_devolucion'
+        verbose_name = 'producto devuelto'
+        verbose_name_plural = 'productos devueltos'
+        constraints = [
+            models.UniqueConstraint(fields=['devolucion', 'detalle_venta'], name='uq_detalle_devolucion'),
+            models.CheckConstraint(condition=Q(cantidad__gt=0), name='ck_detalle_devolucion_cantidad'),
+        ]
+
+    @property
+    def subtotal(self):
+        return self.precio_unitario * self.cantidad
+
+
+class ProductoDaniado(ModeloBase):
+    """Producto dañado que volvió a la tienda por una devolución reembolsada: qué se hace con él.
+
+    No suma al stock vendible (ya se descontó al venderlo). Desde aquí se decide su destino:
+    reclamarlo al proveedor por garantía, repararlo (vuelve al stock con un ingreso registrado) o desecharlo.
+    """
+
+    class Estado(models.TextChoices):
+        PENDIENTE = 'PENDIENTE', 'Pendiente'
+        EN_GARANTIA = 'EN_GARANTIA', 'Reclamado al proveedor'
+        REPARADO = 'REPARADO', 'Reparado (volvió al stock)'
+        DESECHADO = 'DESECHADO', 'Desechado'
+
+    id = models.BigAutoField(primary_key=True, db_column='id_producto_daniado')
+    detalle_devolucion = models.OneToOneField(
+        DetalleDevolucion, on_delete=models.PROTECT, related_name='producto_daniado', db_column='id_detalle_devolucion'
+    )
+    producto = models.ForeignKey(Producto, on_delete=models.PROTECT, related_name='daniados', db_column='id_producto')
+    cantidad = models.PositiveIntegerField()
+    costo_unitario = models.DecimalField(
+        max_digits=12, decimal_places=2, null=True, blank=True,
+        help_text='Precio de compra al recibirlo: lo que se pierde si se desecha',
+    )
+    estado = models.CharField(max_length=20, choices=Estado.choices, default=Estado.PENDIENTE)
+    proveedor = models.ForeignKey(
+        'compras.Proveedor', on_delete=models.PROTECT, null=True, blank=True, related_name='garantias',
+        db_column='id_proveedor', help_text='A quién se le reclamó la garantía',
+    )
+    ingreso = models.OneToOneField(
+        'inventario.Ingreso', on_delete=models.PROTECT, null=True, blank=True, related_name='producto_reparado',
+        db_column='id_ingreso', help_text='Ingreso con que volvió al stock al repararse',
+    )
+    observacion = models.CharField('observación', max_length=255, blank=True)
+    fecha_resolucion = models.DateTimeField('fecha de resolución', null=True, blank=True)
+    usuario = models.ForeignKey(
+        settings.AUTH_USER_MODEL, on_delete=models.PROTECT, null=True, blank=True,
+        related_name='productos_daniados_gestionados', db_column='id_usuario', help_text='Quién hizo el último cambio',
+    )
+
+    class Meta:
+        db_table = 'producto_daniado'
+        verbose_name = 'producto dañado'
+        verbose_name_plural = 'productos dañados'
+        ordering = ['-creado_en']
+        constraints = [models.CheckConstraint(condition=Q(cantidad__gt=0), name='ck_producto_daniado_cantidad')]
+
+    def __str__(self):
+        return f'{self.cantidad} × {self.producto} ({self.get_estado_display()})'
+
+    @property
+    def valor(self):
+        return (self.costo_unitario or 0) * self.cantidad

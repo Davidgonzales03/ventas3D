@@ -162,3 +162,35 @@ class DeudaLibelula(ModeloBase):
 
     def __str__(self):
         return f'Libélula {self.identificador} ({self.get_estado_display()})'
+
+
+class QrCobro(ModeloBase):
+    """QR de la tienda para cobrar sin Libélula: el cliente paga con la app de su banco y sube el comprobante.
+
+    Hay uno solo: se reemplaza desde el panel (por ejemplo, cuando vence). Si vence, deja de mostrarse al cliente
+    para que nadie pague a un QR que ya no sirve.
+    """
+
+    id = models.BigAutoField(primary_key=True, db_column='id_qr_cobro')
+    imagen = models.ImageField(upload_to='pagos/qr_tienda/')
+    titular = models.CharField(max_length=120, help_text='A nombre de quién está la cuenta (se muestra al cliente)')
+    entidad = models.CharField('banco o billetera', max_length=60, blank=True, help_text='Por ejemplo: Yape, BNB, BCP')
+    valido_hasta = models.DateField('válido hasta', null=True, blank=True, help_text='Vacío si el QR no vence')
+    usuario = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name='+',
+        db_column='id_usuario',
+        help_text='Quién lo cargó por última vez',
+    )
+
+    class Meta:
+        db_table = 'qr_cobro'
+        verbose_name = 'QR de cobro'
+        verbose_name_plural = 'QR de cobro'
+        default_permissions = ('view', 'change')
+
+    def __str__(self):
+        return f'QR de cobro ({self.entidad or "banco"} - {self.titular})'

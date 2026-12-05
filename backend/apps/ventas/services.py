@@ -379,7 +379,7 @@ def revisar_carrito(lineas):
 
 # ---------------------------------------------------------------- Pedido (venta online)
 
-def _cliente_de(usuario):
+def cliente_de(usuario):
     try:
         return usuario.cliente
     except Cliente.DoesNotExist:
@@ -410,7 +410,7 @@ def _precios_fijos(precios, costo_envio):
 def _crear_pedido(usuario, datos, precios=None, costo_envio=None):
     """`precios` y `costo_envio` fijan lo ya cobrado (compra pagada en línea antes de crear el pedido)."""
     precio_de, costo_fijo = _precios_fijos(precios, costo_envio)
-    cliente = _cliente_de(usuario)
+    cliente = cliente_de(usuario)
     envio = datos.get('envio') or {}
     metodo = datos.get('metodo_pago')
     cotizacion = _cotizar(envio)
@@ -443,7 +443,10 @@ def _crear_pedido(usuario, datos, precios=None, costo_envio=None):
     for producto_id, cantidad in lineas:  # ordenadas por producto_id: orden de bloqueo estable
         producto = productos[producto_id]
         for control, parte in descontar_de_almacenes(producto, cantidad):
-            DetalleVenta.objects.create(venta=venta, control=control, precio_unitario=precio_de(producto), cantidad=parte)
+            DetalleVenta.objects.create(
+                venta=venta, control=control, precio_unitario=precio_de(producto), cantidad=parte,
+                costo_unitario=producto.precio_compra,
+            )
         subtotal += precio_de(producto) * cantidad
 
     venta.monto_subtotal = subtotal
@@ -468,7 +471,7 @@ class ResumenCompra:
 
 def preparar_compra(usuario, datos, es_preventa=False):
     """Valida datos de envío, productos y stock de una compra que se pagará antes de registrarse (QR en línea)."""
-    cliente = _cliente_de(usuario)
+    cliente = cliente_de(usuario)
     envio = datos.get('envio') or {}
     metodo = datos.get('metodo_pago')
     if metodo != MetodoPago.QR:
@@ -533,7 +536,7 @@ def _cancelar_venta(venta, usuario, motivo):
     return venta
 
 
-def _venta_bloqueada(venta_id, **filtros):
+def venta_bloqueada(venta_id, **filtros):
     venta = NotaVenta.objects.select_for_update().filter(pk=venta_id, **filtros).first()
     if venta is None:
         raise ErrorNegocio('El pedido no existe.')
@@ -542,7 +545,7 @@ def _venta_bloqueada(venta_id, **filtros):
 
 @transaction.atomic
 def cancelar_mi_pedido(usuario, venta_id, motivo=''):
-    venta = _venta_bloqueada(venta_id, cliente=_cliente_de(usuario))
+    venta = venta_bloqueada(venta_id, cliente=cliente_de(usuario))
     if venta.estado not in (NotaVenta.Estado.PENDIENTE, NotaVenta.Estado.CONFIRMADA):
         raise ErrorNegocio('Tu pedido ya está en preparación o fue enviado. Comunícate con la tienda.')
     if venta.estado_pago == NotaVenta.EstadoPago.PAGADO:
@@ -554,7 +557,7 @@ def cancelar_mi_pedido(usuario, venta_id, motivo=''):
 
 @transaction.atomic
 def anular_venta(usuario, venta_id, motivo):
-    venta = _venta_bloqueada(venta_id)
+    venta = venta_bloqueada(venta_id)
     if venta.estado in (NotaVenta.Estado.ENTREGADA, NotaVenta.Estado.CANCELADA):
         raise ErrorNegocio(f'No se puede anular una venta {venta.get_estado_display().lower()}.')
     if not (motivo or '').strip():
@@ -572,7 +575,7 @@ TRANSICIONES_VENTA = {
 
 @transaction.atomic
 def cambiar_estado_venta(usuario, venta_id, nuevo):
-    venta = _venta_bloqueada(venta_id)
+    venta = venta_bloqueada(venta_id)
     actual = NotaVenta.Estado(venta.estado)
     nuevo = NotaVenta.Estado(nuevo)
     if nuevo not in TRANSICIONES_VENTA.get(actual, set()):
@@ -617,7 +620,7 @@ def crear_preventa(usuario, datos):
 @transaction.atomic
 def _crear_preventa(usuario, datos, precios=None, costo_envio=None):
     precio_de, costo_fijo = _precios_fijos(precios, costo_envio)
-    cliente = _cliente_de(usuario)
+    cliente = cliente_de(usuario)
     envio = datos.get('envio') or {}
     metodo = datos.get('metodo_pago')
     cotizacion = _cotizar(envio)
@@ -673,7 +676,7 @@ def _cerrar_preventa(preventa, estado, usuario, motivo):
 
 @transaction.atomic
 def cancelar_mi_preventa(usuario, preventa_id, motivo=''):
-    preventa = _preventa_bloqueada(preventa_id, cliente=_cliente_de(usuario))
+    preventa = _preventa_bloqueada(preventa_id, cliente=cliente_de(usuario))
     if preventa.estado == Preventa.Estado.CONFIRMADA:
         raise ErrorNegocio('Tu preventa ya está pagada. Comunícate con la tienda para cancelarla y gestionar el reembolso.')
     if preventa.estado != Preventa.Estado.PENDIENTE_PAGO:
@@ -716,7 +719,10 @@ def convertir_preventa(usuario, preventa_id):
     for detalle in preventa.detalles.select_related('producto').order_by('producto_id'):
         for control, parte in descontar_de_almacenes(detalle.producto, detalle.cantidad):
             # Se respeta el precio que el cliente pagó al reservar
-            DetalleVenta.objects.create(venta=venta, control=control, precio_unitario=detalle.precio_unitario, cantidad=parte)
+            DetalleVenta.objects.create(
+                venta=venta, control=control, precio_unitario=detalle.precio_unitario, cantidad=parte,
+                costo_unitario=detalle.producto.precio_compra,
+            )
 
     Entrega.objects.create(
         venta=venta,

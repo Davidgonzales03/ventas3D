@@ -6,10 +6,15 @@ function celda(valor) {
   return /[";\n]/.test(texto) ? `"${texto.replace(/"/g, '""')}"` : texto
 }
 
-/** columnas: [{ titulo, csv: (fila) => valor }] */
-export function descargarCSV(nombreArchivo, columnas, filas) {
+/** Texto del CSV, sin el BOM. columnas: [{ titulo, csv: (fila) => valor }] */
+export function textoCSV(columnas, filas) {
   const lineas = [columnas.map((c) => celda(c.titulo)).join(';'), ...filas.map((f) => columnas.map((c) => celda(c.csv(f))).join(';'))]
-  const blob = new Blob([`﻿${lineas.join('\r\n')}`], { type: 'text/csv;charset=utf-8' })
+  return lineas.join('\r\n')
+}
+
+/** Descarga el CSV en el navegador. */
+export function descargarCSV(nombreArchivo, columnas, filas) {
+  const blob = new Blob([`﻿${textoCSV(columnas, filas)}`], { type: 'text/csv;charset=utf-8' })
   const enlace = document.createElement('a')
   enlace.href = URL.createObjectURL(blob)
   enlace.download = `${nombreArchivo}.csv`

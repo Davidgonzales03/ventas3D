@@ -7,8 +7,9 @@ venv/
 # Entorno y secretos
 .env
 
-# Archivos subidos
+# Archivos subidos y respaldos locales (python manage.py respaldar)
 backend/media/
+backend/respaldos/
 
 # Node / Vite
 node_modules/

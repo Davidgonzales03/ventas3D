@@ -185,6 +185,13 @@ VENTAS = {
     'FACTOR_DISTANCIA_RUTA': config('FACTOR_DISTANCIA_RUTA', default='1.3'),
     # Ciudad donde aplica el envío a domicilio por distancia (en otras ciudades, tarifa departamental)
     'CIUDAD_TIENDA': config('CIUDAD_TIENDA', default='Santa Cruz de la Sierra'),
+    # Producto que llega dañado: el cliente lo reporta dentro de este plazo desde la entrega y, si la tienda
+    # lo aprueba, devuelve solo los productos dañados y recibe este porcentaje de su precio (sin el envío)
+    'HORAS_PARA_REPORTAR_DANIO': config('HORAS_PARA_REPORTAR_DANIO', default=48, cast=int),
+    'PORCENTAJE_REEMBOLSO_DANIO': config('PORCENTAJE_REEMBOLSO_DANIO', default=60, cast=int),
+    # Días desde el reporte para traer los productos a la tienda (o, desde otro departamento, informar que se
+    # enviaron por flota); pasado el plazo, la devolución vence sola
+    'DIAS_PARA_DEVOLVER': config('DIAS_PARA_DEVOLVER', default=7, cast=int),
 }
 
 

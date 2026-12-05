@@ -373,3 +373,67 @@ class CompraConPagoPrevioTests(LibelulaTestCase):
         self.pagar_en_libelula(DeudaLibelula.objects.get())
         self.assertEqual(libelula.verificar_compras_pendientes(), 1)
         self.assertEqual(IntentoCompra.objects.get(pk=compra['id']).estado, 'COMPLETADO')
+
+
+QR_TIENDA = '{ qrCobroTienda{ titular entidad validoHasta imagenUrl } }'
+QR_PANEL = '{ qrCobro{ titular vigente diasParaVencer gestionadoPor{ nombreCompleto } } alertaQrCobro }'
+GUARDAR_QR = ('mutation($t:String!,$e:String!,$v:Date,$img:Upload){ guardarQrCobro(titular:$t, entidad:$e, validoHasta:$v, imagen:$img)'
+              '{ titular entidad validoHasta vigente diasParaVencer imagenUrl } }')
+
+
+class QrCobroTests(ApiTestCase):
+    """QR de la tienda para pagar sin Libélula: se carga en el panel y el cliente lo ve solo si está vigente."""
+
+    def setUp(self):
+        _, self.admin = self.crear_admin()
+        _, self.vendedor = self.crear_personal('vera', 'Vendedor')
+
+    def guardar(self, titular='Tienda Emsertec', entidad='Yape', valido_hasta=None, imagen=True, token=None):
+        variables = {'t': titular, 'e': entidad, 'v': valido_hasta.isoformat() if valido_hasta else None}
+        return self.gql(GUARDAR_QR, variables, token or self.admin, archivos={'img': png('qr.png')} if imagen else None)
+
+    def test_cargar_y_mostrar_al_cliente(self):
+        # Sin QR: el cliente no ve nada y el panel avisa
+        self.assertIsNone(self.ok(self.gql(QR_TIENDA), 'qrCobroTienda'))
+        self.assertEqual(self.ok(self.gql(QR_PANEL, token=self.admin), 'alertaQrCobro'), 1)
+        self.assertIn('imagen del QR', self.error(self.guardar(imagen=False)))
+        self.assertIn('a nombre de quién', self.error(self.guardar(titular=' ')))
+        self.assertIn('ya pasó', self.error(self.guardar(valido_hasta=timezone.localdate() - timedelta(days=1))))
+
+        vence = timezone.localdate() + timedelta(days=60)
+        qr = self.ok(self.guardar(valido_hasta=vence), 'guardarQrCobro')
+        self.assertEqual((qr['entidad'], qr['validoHasta'], qr['vigente'], qr['diasParaVencer']), ('Yape', vence.isoformat(), True, 60))
+        publico = self.ok(self.gql(QR_TIENDA), 'qrCobroTienda')  # sin iniciar sesión
+        self.assertEqual(publico['titular'], 'Tienda Emsertec')
+        self.assertTrue(publico['imagenUrl'].startswith('http'))
+        panel = self.ok(self.gql(QR_PANEL, token=self.admin), 'qrCobro')
+        self.assertEqual(panel['gestionadoPor']['nombreCompleto'], 'Admin Prueba')
+        self.assertEqual(self.ok(self.gql(QR_PANEL, token=self.admin), 'alertaQrCobro'), 0)
+
+        # Cambiar solo los datos conserva la imagen; una imagen nueva reemplaza a la anterior
+        anterior = self.ok(self.gql(QR_TIENDA), 'qrCobroTienda')['imagenUrl']
+        self.assertEqual(self.ok(self.guardar(titular='Otra cuenta', imagen=False), 'guardarQrCobro')['imagenUrl'], anterior)
+        self.assertNotEqual(self.ok(self.guardar(), 'guardarQrCobro')['imagenUrl'], anterior)
+
+    def test_aviso_y_vencimiento(self):
+        from apps.pagos.models import QrCobro
+
+        self.ok(self.guardar(valido_hasta=timezone.localdate() + timedelta(days=5)), 'guardarQrCobro')
+        self.assertEqual(self.ok(self.gql(QR_PANEL, token=self.admin), 'alertaQrCobro'), 1)  # vence pronto
+        self.assertIsNotNone(self.ok(self.gql(QR_TIENDA), 'qrCobroTienda'))
+        # Vencido: el cliente ya no lo ve, el panel sí (para reemplazarlo)
+        QrCobro.objects.update(valido_hasta=timezone.localdate() - timedelta(days=1))
+        self.assertIsNone(self.ok(self.gql(QR_TIENDA), 'qrCobroTienda'))
+        panel = self.ok(self.gql(QR_PANEL, token=self.admin), 'qrCobro')
+        self.assertEqual((panel['vigente'], panel['diasParaVencer']), (False, -1))
+        # Un QR sin vencimiento no avisa
+        self.ok(self.guardar(imagen=False), 'guardarQrCobro')
+        self.assertEqual(self.ok(self.gql(QR_PANEL, token=self.admin), 'alertaQrCobro'), 0)
+
+    def test_con_libelula_no_hace_falta(self):
+        with override_settings(LIBELULA={'APP_KEY': 'clave', 'API_URL': 'https://api.libelula.bo/rest/deuda/registrar', 'CALLBACK_URL': ''}):
+            self.assertEqual(self.ok(self.gql(QR_PANEL, token=self.admin), 'alertaQrCobro'), 0)
+
+    def test_permisos(self):
+        self.assertSinPermiso(self.guardar(token=self.vendedor))
+        self.assertSinPermiso(self.gql(QR_PANEL, token=self.vendedor))

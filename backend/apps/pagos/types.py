@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 
 import strawberry
@@ -10,7 +10,8 @@ from apps.core.enums import MetodoPagoEnum
 from apps.core.types import UsuarioResumen, resumen_usuario
 from apps.usuarios.types import ClienteType
 
-from .models import DeudaLibelula, IntentoCompra, Pago
+from . import qr_cobro
+from .models import DeudaLibelula, IntentoCompra, Pago, QrCobro
 
 EstadoPagoEnum = strawberry.enum(Pago.Estado, name='EstadoPago')
 EstadoDeudaLibelulaEnum = strawberry.enum(DeudaLibelula.Estado, name='EstadoDeudaLibelula')
@@ -95,3 +96,27 @@ class IntentoCompraType:
     @strawberry_django.field(description='Cobro en Libélula con el QR (el más reciente)')
     def deuda(self) -> DeudaLibelulaType | None:
         return self.deudas_libelula.order_by('-creado_en').first()
+
+
+@strawberry_django.type(QrCobro, name='QrCobro')
+class QrCobroType:
+    titular: auto = strawberry_django.field(description='A nombre de quién está la cuenta')
+    entidad: auto = strawberry_django.field(description='Banco o billetera (Yape, BNB...)')
+    valido_hasta: date | None = strawberry_django.field(description='Vencimiento del QR (null si no vence)')
+    actualizado_en: datetime
+
+    @strawberry_django.field(only=['imagen'])
+    def imagen_url(self, info: strawberry.Info) -> str:
+        return url_absoluta(info, self.imagen)
+
+    @strawberry_django.field(only=['valido_hasta'], description='Se muestra al cliente solo si está vigente')
+    def vigente(self) -> bool:
+        return qr_cobro.vigente(self)
+
+    @strawberry_django.field(only=['valido_hasta'], description='0 = vence hoy, negativo = vencido, null = no vence')
+    def dias_para_vencer(self) -> int | None:
+        return qr_cobro.dias_para_vencer(self)
+
+    @strawberry_django.field(select_related=['usuario'])
+    def gestionado_por(self) -> UsuarioResumen | None:
+        return resumen_usuario(self.usuario)

@@ -10,6 +10,7 @@ import { mensajeError } from '@/utilidades/errores'
 import { formatoBs } from '@/utilidades/formato'
 
 const DISPONIBLE = gql`query LibelulaDisponible { libelulaDisponible }`
+const QR_TIENDA = gql`query QrCobroTienda { qrCobroTienda { titular entidad validoHasta imagenUrl } }`
 const CAMPOS_DEUDA = `id estado monto urlQr urlPasarela formaPago`
 const INICIAR = gql`mutation IniciarPagoLibelula($ventaId: ID, $preventaId: ID) { iniciarPagoLibelula(ventaId: $ventaId, preventaId: $preventaId) { ${CAMPOS_DEUDA} } }`
 const VERIFICAR = gql`mutation VerificarPagoLibelula($ventaId: ID, $preventaId: ID) { verificarPagoLibelula(ventaId: $ventaId, preventaId: $preventaId) { ${CAMPOS_DEUDA} } }`
@@ -247,6 +248,43 @@ function QRLibelula({ codigo, monto, limite, ventaId, preventaId, alEnviar }) {
   )
 }
 
+/** Sin Libélula: el QR de cobro de la tienda (se paga el monto exacto y luego se sube el comprobante). */
+function QRTienda({ monto, limite, esPedido }) {
+  const { data, loading } = useQuery(QR_TIENDA, { fetchPolicy: 'cache-and-network' })
+  const qr = data?.qrCobroTienda
+  if (loading && !data) return <div className="h-56 animate-pulse bg-white/5" />
+
+  const pasos = (
+    <div className="space-y-3">
+      <p className="font-display text-3xl font-black">{formatoBs(monto)}</p>
+      {limite && <Plazo limite={limite} />}
+      {qr ? (
+        <ol className="space-y-2 text-sm text-texto-suave">
+          <li className="flex gap-2"><Smartphone className="mt-0.5 size-4 shrink-0 text-rojo-400" /> Escanea el QR con la app de tu banco o billetera.</li>
+          <li className="flex gap-2"><CreditCard className="mt-0.5 size-4 shrink-0 text-rojo-400" /> Paga exactamente <b className="text-white">{formatoBs(monto)}</b>.</li>
+          <li className="flex gap-2"><Upload className="mt-0.5 size-4 shrink-0 text-rojo-400" /> Sube abajo el comprobante: lo verificamos y confirmamos tu {esPedido ? 'pedido' : 'reserva'}.</li>
+        </ol>
+      ) : (
+        <p className="text-sm text-texto-suave">Transfiere el monto exacto y sube aquí el comprobante: lo verificamos y confirmamos tu {esPedido ? 'pedido' : 'reserva'}.</p>
+      )}
+    </div>
+  )
+  if (!qr) return pasos
+
+  return (
+    <div className="grid items-center gap-6 sm:grid-cols-[auto_1fr]">
+      <div className="space-y-2">
+        <motion.a href={qr.imagenUrl} target="_blank" rel="noreferrer" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} className="block bg-white p-2">
+          <img src={qr.imagenUrl} alt="QR para pagar" className="mx-auto size-56 object-contain sm:size-64" />
+        </motion.a>
+        <p className="text-center text-xs text-texto-suave">A nombre de <b className="text-white">{qr.titular}</b>{qr.entidad && ` · ${qr.entidad}`}</p>
+        <a href={qr.imagenUrl} target="_blank" rel="noreferrer" className="flex items-center justify-center gap-1.5 text-xs text-texto-tenue hover:text-white"><ExternalLink className="size-3.5" /> Ver QR en grande</a>
+      </div>
+      {pasos}
+    </div>
+  )
+}
+
 /**
  * Pago por QR de un pedido o una preventa. Con Libélula configurada muestra el QR real del banco y detecta
  * el pago sola; sin ella (o si el cliente pagó por otro medio) se sube el comprobante para que la tienda lo revise.
@@ -269,11 +307,7 @@ export default function PagoQR({ codigo, monto, limite, ventaId, preventaId, alE
         ) : conLibelula ? (
           <QRLibelula codigo={codigo} monto={monto} limite={limite} ventaId={ventaId} preventaId={preventaId} alEnviar={alEnviar} />
         ) : (
-          <div className="space-y-2">
-            <p className="font-display text-3xl font-black">{formatoBs(monto)}</p>
-            {limite && <Plazo limite={limite} />}
-            <p className="text-sm text-texto-suave">Transfiere el monto exacto y sube aquí el comprobante: lo verificamos y confirmamos tu {ventaId ? 'pedido' : 'reserva'}.</p>
-          </div>
+          <QRTienda monto={monto} limite={limite} esPedido={Boolean(ventaId)} />
         )}
       </div>
 

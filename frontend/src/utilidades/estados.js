@@ -33,6 +33,23 @@ export const ESTADO_PAGO = {
   REEMBOLSADO: { texto: 'Reembolsado', color: COLOR.gris },
 }
 
+export const ESTADO_DEVOLUCION = {
+  SOLICITADA: { texto: 'En revisión', color: COLOR.ambar },
+  REEMBOLSADA: { texto: 'Reembolsada', color: COLOR.verde },
+  RECHAZADA: { texto: 'Rechazada', color: COLOR.gris },
+  VENCIDA: { texto: 'Vencida', color: COLOR.gris },
+}
+
+export const ESTADO_PRODUCTO_DANIADO = {
+  PENDIENTE: { texto: 'Por decidir', color: COLOR.ambar },
+  EN_GARANTIA: { texto: 'En garantía', color: COLOR.azul },
+  REPARADO: { texto: 'Reparado', color: COLOR.verde },
+  DESECHADO: { texto: 'Desechado', color: COLOR.gris },
+}
+
+// Cómo recibe el cliente el reembolso: en la ciudad, efectivo en tienda; desde otro departamento, por QR
+export const METODO_REEMBOLSO = { EFECTIVO: 'Efectivo en tienda', QR: 'Pago por QR' }
+
 export const METODO_PAGO = { QR: 'Pago con QR', EFECTIVO: 'Efectivo' }
 
 export const TIPO_ENTREGA = {

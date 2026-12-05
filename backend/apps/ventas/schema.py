@@ -3,8 +3,10 @@ from decimal import Decimal
 
 import strawberry
 import strawberry_django
+from django.conf import settings
 from django.core.exceptions import PermissionDenied
 from django.db.models import Q
+from strawberry.file_uploads import Upload
 from strawberry_django.pagination import OffsetPaginated
 
 from apps.core.enums import DepartamentoEnum, HorarioEntregaEnum, MetodoPagoEnum, TipoEntregaEnum
@@ -13,10 +15,23 @@ from apps.core.graphql import MENSAJE_SIN_PERMISO, autenticado, con_permiso, dat
 from apps.inventario.models import Almacen
 from apps.usuarios.models import Cliente
 
-from . import services
-from .models import Flota, NotaVenta, Preventa, TarifaDepartamento, TarifaDistancia, TerminalBuses
+from . import devoluciones, productos_daniados, services
+from .models import (
+    Devolucion,
+    Flota,
+    NotaVenta,
+    Preventa,
+    ProductoDaniado,
+    TarifaDepartamento,
+    TarifaDistancia,
+    TerminalBuses,
+)
 from .types import (
     CotizacionEnvio,
+    DevolucionType,
+    ProductoDaniadoType,
+    EstadoDevolucionEnum,
+    EstadoProductoDaniadoEnum,
     EstadoPagoVentaEnum,
     EstadoPreventaEnum,
     EstadoVentaEnum,
@@ -43,6 +58,12 @@ def _cliente(info):
 class LineaCarritoInput:
     producto_id: strawberry.ID
     cantidad: int
+
+
+@strawberry.input
+class LineaDevolucionInput:
+    detalle_id: strawberry.ID = strawberry.field(description='Id del DetalleVenta (producto del pedido)')
+    cantidad: int = strawberry.field(description='Unidades dañadas')
 
 
 @strawberry.input
@@ -176,6 +197,26 @@ def _filtro_cliente(busqueda):
 # ---------------------------------------------------------------- Queries
 
 @strawberry.type
+class ResumenProductosDaniados:
+    pendientes: int
+    en_garantia: int
+    reparados: int
+    desechados: int
+    valor_en_espera: Decimal = strawberry.field(description='Costo de los pendientes y en garantía')
+    valor_perdido: Decimal = strawberry.field(description='Costo de los desechados (pérdida por daños)')
+
+
+@strawberry.type
+class CondicionesDevolucion:
+    horas_para_reportar: int
+    porcentaje_reembolso: Decimal = strawberry.field(description='Del precio de los productos dañados (sin el envío)')
+    dias_para_devolver: int = strawberry.field(
+        description='Días desde el reporte para traer los productos (o, desde otro departamento, informar su envío)'
+    )
+    ciudad_tienda: str
+
+
+@strawberry.type
 class Query:
     # Tienda (público)
     @strawberry.field(description='Ubicación de la tienda principal (para el mapa del checkout)')
@@ -246,6 +287,7 @@ class Query:
 
     @strawberry_django.field(extensions=autenticado())
     def mi_pedido(self, info: strawberry.Info, id: strawberry.ID) -> NotaVentaType | None:
+        devoluciones.expirar_vencidas()
         return NotaVenta.objects.filter(pk=id, cliente=_cliente(info)).first()
 
     @strawberry_django.offset_paginated(OffsetPaginated[PreventaType], extensions=autenticado())
@@ -279,6 +321,7 @@ class Query:
 
     @strawberry_django.field(extensions=con_permiso('ventas.view_notaventa'))
     def venta(self, id: strawberry.ID) -> NotaVentaType | None:
+        devoluciones.expirar_vencidas()
         return NotaVenta.objects.filter(pk=id).first()
 
     @strawberry_django.offset_paginated(OffsetPaginated[PreventaType], extensions=con_permiso('ventas.view_preventa'))
@@ -300,6 +343,53 @@ class Query:
     @strawberry_django.field(extensions=con_permiso('ventas.view_preventa'))
     def preventa(self, id: strawberry.ID) -> PreventaType | None:
         return Preventa.objects.filter(pk=id).first()
+
+    # Panel: devoluciones por producto dañado
+    @strawberry_django.offset_paginated(
+        OffsetPaginated[DevolucionType],
+        extensions=con_permiso('ventas.view_devolucion'),
+        description='Devoluciones; las más antiguas primero dentro de cada estado',
+    )
+    def devoluciones(self, estado: EstadoDevolucionEnum | None = None):
+        devoluciones.expirar_vencidas()
+        qs = Devolucion.objects.all()
+        if estado:
+            qs = qs.filter(estado=estado.value)
+        return qs.order_by('creado_en', 'id')
+
+    @strawberry.field(extensions=con_permiso('ventas.view_devolucion'), description='Devoluciones que esperan revisión')
+    def cantidad_devoluciones_por_revisar(self) -> int:
+        devoluciones.expirar_vencidas()
+        return Devolucion.objects.filter(estado=Devolucion.Estado.SOLICITADA).count()
+
+    # Panel: productos dañados devueltos
+    @strawberry_django.offset_paginated(
+        OffsetPaginated[ProductoDaniadoType],
+        extensions=con_permiso('ventas.view_productodaniado'),
+        description='Productos dañados devueltos; los más antiguos primero dentro de cada estado',
+    )
+    def productos_daniados(self, estado: EstadoProductoDaniadoEnum | None = None):
+        qs = ProductoDaniado.objects.all()
+        if estado:
+            qs = qs.filter(estado=estado.value)
+        return qs.order_by('creado_en', 'id')
+
+    @strawberry.field(extensions=con_permiso('ventas.view_productodaniado'))
+    def resumen_productos_daniados(self) -> ResumenProductosDaniados:
+        return ResumenProductosDaniados(**productos_daniados.resumen())
+
+    @strawberry.field(extensions=con_permiso('ventas.view_productodaniado'), description='Esperando que se decida su destino')
+    def cantidad_productos_daniados_pendientes(self) -> int:
+        return ProductoDaniado.objects.filter(estado=ProductoDaniado.Estado.PENDIENTE).count()
+
+    @strawberry.field(description='Reglas vigentes de la devolución por daño (se muestran al cliente)')
+    def condiciones_devolucion(self) -> CondicionesDevolucion:
+        return CondicionesDevolucion(
+            horas_para_reportar=devoluciones.horas_para_reportar(),
+            porcentaje_reembolso=devoluciones.porcentaje_reembolso(),
+            dias_para_devolver=devoluciones.dias_para_devolver(),
+            ciudad_tienda=settings.VENTAS['CIUDAD_TIENDA'],
+        )
 
 
 # ---------------------------------------------------------------- Mutations
@@ -404,3 +494,57 @@ class Mutation:
     def eliminar_flota(self, id: strawberry.ID) -> bool:
         services.eliminar_flota(id)
         return True
+
+    # Devoluciones por producto dañado
+    @strawberry_django.mutation(
+        extensions=autenticado(),
+        description='El cliente reporta qué productos llegaron dañados (con foto). Desde otro departamento, '
+        'sube también el QR donde quiere recibir el reembolso.',
+    )
+    def solicitar_devolucion(
+        self, info: strawberry.Info, venta_id: strawberry.ID, motivo: str, foto: Upload,
+        lineas: list[LineaDevolucionInput], qr_cobro: Upload | None = None,
+    ) -> DevolucionType:
+        filas = [{'detalle_id': linea.detalle_id, 'cantidad': linea.cantidad} for linea in lineas]
+        return devoluciones.solicitar(usuario_actual(info), venta_id, motivo, foto, filas, qr_cobro)
+
+    @strawberry_django.mutation(
+        extensions=autenticado(),
+        description='Desde otro departamento: el cliente informa con qué flota y encomienda mandó los productos',
+    )
+    def informar_envio_devolucion(self, info: strawberry.Info, id: strawberry.ID, guia: str) -> DevolucionType:
+        return devoluciones.informar_envio(usuario_actual(info), id, guia)
+
+    @strawberry_django.mutation(
+        extensions=con_permiso('ventas.resolver_devolucion'),
+        description='Los productos dañados llegaron con el daño confirmado: se reembolsa (efectivo, o QR con comprobante)',
+    )
+    def reembolsar_devolucion(
+        self, info: strawberry.Info, id: strawberry.ID, observacion: str,
+        comprobante: Upload | None = None, costo_flete: Decimal | None = None,
+    ) -> DevolucionType:
+        return devoluciones.reembolsar(usuario_actual(info), id, observacion, comprobante, costo_flete)
+
+    @strawberry_django.mutation(extensions=con_permiso('ventas.resolver_devolucion'), description='El cliente verá el motivo')
+    def rechazar_devolucion(self, info: strawberry.Info, id: strawberry.ID, motivo: str) -> DevolucionType:
+        return devoluciones.rechazar(usuario_actual(info), id, motivo)
+
+    # Productos dañados: destino
+    @strawberry_django.mutation(extensions=con_permiso('ventas.change_productodaniado'), description='Se reclama al proveedor')
+    def enviar_producto_daniado_a_garantia(
+        self, info: strawberry.Info, id: strawberry.ID, proveedor_id: strawberry.ID, observacion: str = '',
+    ) -> ProductoDaniadoType:
+        return productos_daniados.enviar_a_garantia(usuario_actual(info), id, proveedor_id, observacion)
+
+    @strawberry_django.mutation(
+        extensions=con_permiso('ventas.change_productodaniado'),
+        description='Vuelve al stock vendible del almacén elegido (con un ingreso de inventario)',
+    )
+    def marcar_producto_daniado_reparado(
+        self, info: strawberry.Info, id: strawberry.ID, almacen_id: strawberry.ID, observacion: str = '',
+    ) -> ProductoDaniadoType:
+        return productos_daniados.marcar_reparado(usuario_actual(info), id, almacen_id, observacion)
+
+    @strawberry_django.mutation(extensions=con_permiso('ventas.change_productodaniado'), description='Se da de baja (pérdida)')
+    def desechar_producto_daniado(self, info: strawberry.Info, id: strawberry.ID, motivo: str) -> ProductoDaniadoType:
+        return productos_daniados.desechar(usuario_actual(info), id, motivo)

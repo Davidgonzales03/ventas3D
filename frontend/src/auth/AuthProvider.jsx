@@ -84,7 +84,8 @@ export function AuthProvider({ children }) {
       registrarse,
       restablecerPassword,
       cerrarSesion,
-      tienePermiso: (permiso) => Boolean(usuario?.esAdministrador || usuario?.permisos?.includes(permiso)),
+      // `permiso` puede ser una lista: alcanza con tener cualquiera de ellos
+      tienePermiso: (permiso) => Boolean(usuario?.esAdministrador || [].concat(permiso).some((p) => usuario?.permisos?.includes(p))),
     }),
     [usuario, conSesion, loading, iniciarSesion, registrarse, restablecerPassword, cerrarSesion],
   )

@@ -20,9 +20,9 @@ const GraficoVentas = lazy(() => import('@/components/panel/GraficoVentas'))
 
 const REPORTES = gql`
   query Reportes($desde: Date, $hasta: Date, $agrupacion: Agrupacion!) {
-    resumenDashboard(desde: $desde, hasta: $hasta) { totalVentas cantidadVentas ticketPromedio variacionTotal variacionCantidad }
+    resumenDashboard(desde: $desde, hasta: $hasta) { totalVentas ventasBrutas reembolsado cantidadReembolsos cantidadVentas ticketPromedio variacionTotal variacionCantidad }
     ventasPorPeriodo(desde: $desde, hasta: $hasta, agrupacion: $agrupacion) { periodo total cantidad }
-    productosMasVendidos(desde: $desde, hasta: $hasta, limite: 10) { cantidad total producto { id codigo nombre } }
+    productosMasVendidos(desde: $desde, hasta: $hasta, limite: 10) { cantidad total utilidad producto { id codigo nombre } }
     ventasPorCategoria(desde: $desde, hasta: $hasta) { nombre cantidad total }
     ingresosPorMetodoPago(desde: $desde, hasta: $hasta) { metodo cantidad total }
     ventasPorTipoEntrega(desde: $desde, hasta: $hasta) { tipoEntrega cantidad total }
@@ -82,6 +82,11 @@ export default function Reportes() {
     { titulo: 'Producto', celda: (f) => <span><b>{f.producto.nombre}</b> <span className="text-xs text-texto-tenue">{f.producto.codigo}</span></span>, csv: (f) => f.producto.nombre },
     { titulo: 'Unidades', derecha: true, celda: (f) => f.cantidad, csv: (f) => f.cantidad },
     { titulo: 'Total', derecha: true, celda: (f) => formatoBs(f.total), ...TOTAL_CSV },
+    {
+      titulo: 'Utilidad', derecha: true,
+      celda: (f) => (f.utilidad === null ? <span className="text-texto-tenue" title="Sin precio de compra cargado">—</span> : formatoBs(f.utilidad)),
+      csv: (f) => (f.utilidad === null ? '' : Number(f.utilidad)),
+    },
   ]
   const columnasNombre = (etiqueta, unidad) => [
     { titulo: etiqueta, csv: (f) => f.nombre },
@@ -105,7 +110,16 @@ export default function Reportes() {
       ) : (
         <div className={`space-y-6 transition-opacity ${loading && !data ? 'opacity-50' : ''}`}>
           <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-3">
-            <TarjetaMetrica indice={0} titulo="Total vendido" valor={datos.resumenDashboard.totalVentas} formato={formatoBs} variacion={datos.resumenDashboard.variacionTotal} pie={datos.resumenDashboard.variacionTotal === null ? 'sin período anterior' : 'vs. período anterior'} />
+            <TarjetaMetrica
+              indice={0}
+              titulo="Total vendido (neto)"
+              valor={datos.resumenDashboard.totalVentas}
+              formato={formatoBs}
+              variacion={datos.resumenDashboard.variacionTotal}
+              pie={Number(datos.resumenDashboard.reembolsado)
+                ? `${formatoBs(datos.resumenDashboard.ventasBrutas)} − ${formatoBs(datos.resumenDashboard.reembolsado)} en ${datos.resumenDashboard.cantidadReembolsos} ${datos.resumenDashboard.cantidadReembolsos === 1 ? 'devolución' : 'devoluciones'}`
+                : datos.resumenDashboard.variacionTotal === null ? 'sin período anterior' : 'vs. período anterior'}
+            />
             <TarjetaMetrica indice={1} titulo="Pedidos" valor={datos.resumenDashboard.cantidadVentas} variacion={datos.resumenDashboard.variacionCantidad} pie={datos.resumenDashboard.variacionCantidad === null ? 'sin período anterior' : 'vs. período anterior'} />
             <TarjetaMetrica indice={2} titulo="Ticket promedio" valor={datos.resumenDashboard.ticketPromedio} formato={formatoBs} pie="por pedido" />
           </div>

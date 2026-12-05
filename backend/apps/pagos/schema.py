@@ -9,9 +9,9 @@ from apps.core.enums import MetodoPagoEnum
 from apps.core.graphql import autenticado, con_permiso, datos_de_input, usuario_actual
 from apps.ventas.schema import PedidoInput
 
-from . import libelula, services
+from . import libelula, qr_cobro, services
 from .models import IntentoCompra, Pago
-from .types import DeudaLibelulaType, EstadoPagoEnum, IntentoCompraType, PagoType
+from .types import DeudaLibelulaType, EstadoPagoEnum, IntentoCompraType, PagoType, QrCobroType
 
 
 @strawberry.input
@@ -67,6 +67,21 @@ class Query:
     @strawberry.field(description='Si el cobro en línea con Libélula (QR del banco) está disponible')
     def libelula_disponible(self) -> bool:
         return libelula.configurada()
+
+    @strawberry.field(description='QR de la tienda para pagar sin Libélula (null si no hay uno vigente)')
+    def qr_cobro_tienda(self) -> QrCobroType | None:
+        return qr_cobro.para_cliente()
+
+    @strawberry.field(extensions=con_permiso('pagos.view_qrcobro'), description='QR de cobro cargado (aunque esté vencido)')
+    def qr_cobro(self) -> QrCobroType | None:
+        return qr_cobro.actual()
+
+    @strawberry.field(
+        extensions=con_permiso('pagos.view_qrcobro'),
+        description='1 si el QR de cobro necesita atención (sin Libélula: falta, venció o vence pronto); si no, 0',
+    )
+    def alerta_qr_cobro(self) -> int:
+        return int(qr_cobro.necesita_atencion())
 
     @strawberry_django.field(extensions=con_permiso('pagos.view_pago'), description='Comprobantes esperando revisión')
     def cantidad_pagos_en_revision(self) -> int:
@@ -144,3 +159,13 @@ class Mutation:
         observacion: str = '',
     ) -> PagoType:
         return services.registrar_pago_efectivo(usuario_actual(info), venta_id, preventa_id, observacion)
+
+    @strawberry_django.mutation(
+        extensions=con_permiso('pagos.change_qrcobro'),
+        description='Carga o reemplaza el QR de cobro de la tienda (la imagen es obligatoria la primera vez)',
+    )
+    def guardar_qr_cobro(
+        self, info: strawberry.Info, titular: str, entidad: str = '', valido_hasta: date | None = None,
+        imagen: Upload | None = None,
+    ) -> QrCobroType:
+        return qr_cobro.guardar(usuario_actual(info), titular, entidad, valido_hasta, imagen)

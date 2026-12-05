@@ -22,9 +22,11 @@ ROLES = {
             'ventas.view_notaventa', 'ventas.change_notaventa', 'ventas.view_detalleventa',
             'ventas.view_preventa', 'ventas.change_preventa', 'ventas.view_detallepreventa',
             'ventas.convertir_preventa', 'ventas.view_tarifadepartamento', 'ventas.view_tarifadistancia',
+            'ventas.view_devolucion', 'ventas.resolver_devolucion', 'ventas.view_productodaniado',
             'ventas.view_terminalbuses', 'ventas.view_flota',
             'pagos.view_pago', 'pagos.add_pago', 'pagos.change_pago', 'pagos.verificar_pago',
             'entregas.view_entrega', 'entregas.change_entrega', 'entregas.asignar_repartidor',
+            'reportes.ver_dashboard_ventas', 'reportes.ver_dashboard_clientes',
         ],
     },
     'Almacenero': {
@@ -36,6 +38,8 @@ ROLES = {
               for m in ('almacen', 'controlproducto', 'ingreso', 'detalleingreso', 'egreso', 'detalleegreso')],
             *[f'compras.{a}_{m}' for a in ('view', 'add', 'change')
               for m in ('proveedor', 'notacompra', 'detallecompra')],
+            'ventas.view_productodaniado', 'ventas.change_productodaniado',
+            'reportes.ver_dashboard_inventario',
         ],
     },
     'Repartidor': {
@@ -44,6 +48,7 @@ ROLES = {
             'entregas.view_entrega', 'entregas.change_entrega', 'entregas.despachar_entrega',
             'ventas.view_notaventa', 'ventas.view_detalleventa',
             'pagos.view_pago', 'pagos.add_pago',
+            'reportes.ver_dashboard_entregas',
         ],
     },
 }
