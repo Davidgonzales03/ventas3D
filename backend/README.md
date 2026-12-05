@@ -48,8 +48,22 @@ y `core` (base común: JWT, errores, archivos, utilidades de GraphQL y pruebas).
 ## Tareas programables
 
 ```bash
-venv\Scripts\python manage.py expirar_pedidos   # cancela pedidos QR impagos fuera de plazo (también corre en cada pedido)
+venv\Scripts\python manage.py expirar_pedidos   # cancela pedidos QR impagos fuera de plazo y vence devoluciones no devueltas a tiempo
+venv\Scripts\python manage.py respaldar         # respaldo de la base (pg_dump) y de media/ en respaldos/, conserva los últimos 7
 ```
+
+`respaldar` busca `pg_dump` en el PATH o en `C:/Program Files/PostgreSQL/*/bin` (o en la variable `PG_DUMP`).
+Las dos tareas se pueden programar con el Programador de tareas de Windows (o `cron` en Linux).
+
+## Reglas configurables
+
+En `config/settings.py` → `VENTAS` (todas se pueden cambiar desde el `.env`):
+
+| Variable | Por defecto | Para qué |
+|---|---|---|
+| `HORAS_PARA_REPORTAR_DANIO` | 48 | Plazo desde la entrega para reportar un producto dañado |
+| `PORCENTAJE_REEMBOLSO_DANIO` | 60 | % del precio de los productos dañados que se reembolsa (el envío no) |
+| `DIAS_PARA_DEVOLVER` | 7 | Días desde el reporte para traer o enviar el producto; después la devolución vence |
 
 ## Datos de demostración
 
