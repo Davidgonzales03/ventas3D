@@ -1,5 +1,5 @@
 import threading
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from decimal import Decimal
 
 from django.db import connection
@@ -7,12 +7,12 @@ from django.test.utils import CaptureQueriesContext
 from django.utils import timezone
 
 from apps.core.errors import ErrorNegocio
-from apps.core.testing import TIENDA_LAT, TIENDA_LNG, ApiTestCase, ConcurrenciaTestCase, envio_departamental
+from apps.core.testing import TIENDA_LAT, TIENDA_LNG, ApiTestCase, ConcurrenciaTestCase, envio_departamental, pdf, png
 from apps.entregas.models import Entrega
 from apps.inventario.models import Almacen
 from apps.usuarios.models import Cliente, Usuario
-from apps.ventas import services
-from apps.ventas.models import DetalleVenta, NotaVenta, Preventa
+from apps.ventas import devoluciones, services
+from apps.ventas.models import DetalleVenta, Devolucion, NotaVenta, Preventa
 
 COTIZAR = 'query($e:EnvioInput!){ cotizarEnvio(envio:$e){ tipoEntrega costo distanciaKm diasEstimados } }'
 CARRITO = ('query($l:[LineaCarritoInput!]!){ revisarCarrito(lineas:$l){ valido subtotal '
@@ -330,3 +330,207 @@ class ConcurrenciaVentasTests(ConcurrenciaTestCase):
             hilo.join()
         self.assertEqual(sorted(resultados), ['ok', 'rechazado'])
         self.assertEqual(self.stock(producto), 0)
+
+
+SOLICITAR = ('mutation($v:ID!,$m:String!,$foto:Upload!,$l:[LineaDevolucionInput!]!,$qr:Upload){ '
+             'solicitarDevolucion(ventaId:$v, motivo:$m, foto:$foto, lineas:$l, qrCobro:$qr){ '
+             'id estado porcentajeReembolso montoReembolso montoPagado codigoVenta fotoUrl qrCobroUrl metodoReembolso fechaLimite '
+             'detalles{ cantidad precioUnitario subtotal producto{ nombre } } } }')
+MI_DEVOLUCION = ('query($id:ID!){ miPedido(id:$id){ puedeReportarDanio plazoReporteDanio '
+                 'devolucion{ estado respuesta fechaResolucion guiaEnvio fechaEnvioCliente } } }')
+INFORMAR_ENVIO = 'mutation($id:ID!,$g:String!){ informarEnvioDevolucion(id:$id, guia:$g){ estado guiaEnvio fechaEnvioCliente } }'
+REEMBOLSAR_QR = ('mutation($id:ID!,$o:String!,$c:Upload,$f:Decimal){ reembolsarDevolucion(id:$id, observacion:$o, '
+                 'comprobante:$c, costoFlete:$f){ estado costoFlete comprobanteUrl } }')
+MOTIVO = 'La pantalla llegó rajada en la esquina'
+
+
+class DevolucionTests(ApiTestCase):
+    """Productos que llegan dañados: el cliente devuelve solo esos y recibe el 60 % de su precio (sin el envío)."""
+
+    def setUp(self):
+        self.ana = self.registrar_cliente('ana@c.bo')
+        _, self.vendedor = self.crear_personal('vera', 'Vendedor', 'Vera Vendedora')
+        self.mouse = self.crear_producto('V-MOU', 'Mouse', 150)
+        self.teclado = self.crear_producto('V-TEC', 'Teclado', 200)
+        self.dar_stock(self.mouse, 10)
+        self.dar_stock(self.teclado, 10)
+
+    def pedido_entregado(self, horas_atras=1, envio=CERCA):
+        """2 mouse (300) + 1 teclado (200) + envío, pagado y entregado hace `horas_atras` horas."""
+        r = self.gql(PEDIDO, {'d': {'lineas': lineas((self.mouse, 2), (self.teclado, 1)), 'envio': envio, 'metodoPago': 'QR'}}, self.ana)
+        pedido_id = self.ok(r, 'crearPedido')['id']
+        NotaVenta.objects.filter(pk=pedido_id).update(estado='ENTREGADA', estado_pago='PAGADO')
+        Entrega.objects.filter(venta_id=pedido_id).update(
+            estado=Entrega.Estado.ENTREGADO, fecha_entrega=timezone.now() - timedelta(hours=horas_atras)
+        )
+        return pedido_id
+
+    def detalle(self, pedido_id, producto):
+        return str(DetalleVenta.objects.get(venta_id=pedido_id, control__producto=producto).pk)
+
+    def solicitar(self, pedido_id, motivo=MOTIVO, token=None, lineas_=None, qr=False):
+        if lineas_ is None:
+            lineas_ = [{'detalleId': self.detalle(pedido_id, self.mouse), 'cantidad': 1}]
+        archivos = {'foto': png()}
+        if qr:
+            archivos['qr'] = png('qr.png')
+        return self.gql(SOLICITAR, {'v': pedido_id, 'm': motivo, 'l': lineas_}, token or self.ana, archivos=archivos)
+
+    def resumen(self):
+        r = self.gql('{ resumenDashboard{ devolucionesPorRevisar ventasBrutas reembolsado totalVentas } }', token=self.vendedor)
+        return tuple(self.ok(r, 'resumenDashboard').values())
+
+    def resolver(self, mutacion, devolucion_id, token=None, **extra):
+        argumentos = ''.join(f', {k}:"{v}"' for k, v in extra.items())
+        return self.gql(f'mutation($id:ID!){{ {mutacion}(id:$id{argumentos}){{ estado respuesta fechaResolucion }} }}',
+                        {'id': devolucion_id}, token or self.vendedor)
+
+    def test_flujo_completo_en_la_ciudad(self):
+        pedido = self.pedido_entregado()
+        antes = self.ok(self.gql(MI_DEVOLUCION, {'id': pedido}, self.ana), 'miPedido')
+        self.assertTrue(antes['puedeReportarDanio'])
+        self.assertIsNotNone(antes['plazoReporteDanio'])
+
+        # Solo 1 de los 2 mouse llegó dañado: se reembolsa el 60 % de 150 (el teclado y el envío no entran)
+        devolucion = self.ok(self.solicitar(pedido), 'solicitarDevolucion')
+        self.assertEqual(
+            (devolucion['estado'], devolucion['metodoReembolso'], devolucion['porcentajeReembolso'],
+             devolucion['montoPagado'], devolucion['montoReembolso']),
+            ('SOLICITADA', 'EFECTIVO', '60.00', '510.00', '90.00'),
+        )
+        self.assertEqual(
+            devolucion['detalles'],
+            [{'cantidad': 1, 'precioUnitario': '150.00', 'subtotal': '150.00', 'producto': {'nombre': 'Mouse'}}],
+        )
+        self.assertTrue(devolucion['fotoUrl'].startswith('http'))
+        self.assertIsNone(devolucion['qrCobroUrl'])
+        self.assertIn('Ya reportaste', self.error(self.solicitar(pedido)))
+        self.assertFalse(self.ok(self.gql(MI_DEVOLUCION, {'id': pedido}, self.ana), 'miPedido')['puedeReportarDanio'])
+        # En la ciudad no se informa un envío: el cliente trae el producto
+        self.assertIn('Trae los productos', self.error(self.gql(INFORMAR_ENVIO, {'id': devolucion['id'], 'g': 'Flota X 123'}, self.ana)))
+
+        lista = self.ok(self.gql('{ devoluciones(estado:SOLICITADA){ totalCount results{ codigoVenta cliente{ nombre } } } '
+                                 'cantidadDevolucionesPorRevisar }', token=self.vendedor), 'devoluciones')
+        self.assertEqual((lista['totalCount'], lista['results'][0]['cliente']['nombre']), (1, 'Ana'))
+        # Mientras está en revisión, la venta cuenta completa
+        self.assertEqual(self.resumen(), (1, '510.00', '0.00', '510.00'))
+
+        # El producto llega a la tienda: se anota en qué estado llegó y se entrega el efectivo en un solo paso
+        self.assertIn('en qué estado llegó', self.error(self.resolver('reembolsarDevolucion', devolucion['id'], observacion=' ')))
+        self.assertIn('efectivo', self.error(self.gql(REEMBOLSAR_QR, {'id': devolucion['id'], 'o': 'Roto', 'f': '20'}, self.vendedor)))
+        reembolsada = self.ok(
+            self.resolver('reembolsarDevolucion', devolucion['id'], observacion='Mouse con la carcasa rota'), 'reembolsarDevolucion'
+        )
+        self.assertEqual((reembolsada['estado'], reembolsada['respuesta']), ('REEMBOLSADA', 'Mouse con la carcasa rota'))
+        self.assertIn('reembolsada', self.error(self.resolver('rechazarDevolucion', devolucion['id'], motivo='Tarde')))
+        self.assertIn('reembolsada', self.error(self.resolver('reembolsarDevolucion', devolucion['id'], observacion='Otra vez')))
+
+        final = self.ok(self.gql(MI_DEVOLUCION, {'id': pedido}, self.ana), 'miPedido')['devolucion']
+        self.assertEqual(final['estado'], 'REEMBOLSADA')
+        self.assertIsNotNone(final['fechaResolucion'])
+        # Ventas netas: 510 vendidos - 90 devueltos en efectivo = 420
+        self.assertEqual(self.resumen(), (0, '510.00', '90.00', '420.00'))
+        # El producto dañado no vuelve al stock: siguen las unidades que quedaron tras la venta
+        self.assertEqual((self.stock(self.mouse), self.stock(self.teclado)), (8, 9))
+
+    def test_productos_elegidos(self):
+        pedido = self.pedido_entregado()
+        mouse, teclado = self.detalle(pedido, self.mouse), self.detalle(pedido, self.teclado)
+        self.assertIn('Elige qué productos', self.error(self.solicitar(pedido, lineas_=[])))
+        self.assertIn('entre 1 y 2', self.error(self.solicitar(pedido, lineas_=[{'detalleId': mouse, 'cantidad': 3}])))
+        self.assertIn('entre 1 y 2', self.error(self.solicitar(pedido, lineas_=[{'detalleId': mouse, 'cantidad': 0}])))
+        self.assertIn('dos veces', self.error(self.solicitar(pedido, lineas_=[{'detalleId': mouse, 'cantidad': 1}] * 2)))
+        # Un producto de otro pedido no se puede incluir
+        ajeno = self.detalle(self.pedido_entregado(), self.mouse)
+        self.assertIn('no es de este pedido', self.error(self.solicitar(pedido, lineas_=[{'detalleId': ajeno, 'cantidad': 1}])))
+        # Los 2 mouse y el teclado: 60 % de 500 = 300 (el envío no se reembolsa)
+        todo = [{'detalleId': mouse, 'cantidad': 2}, {'detalleId': teclado, 'cantidad': 1}]
+        devolucion = self.ok(self.solicitar(pedido, lineas_=todo), 'solicitarDevolucion')
+        self.assertEqual((devolucion['montoReembolso'], len(devolucion['detalles'])), ('300.00', 2))
+
+    def test_envio_a_otro_departamento_se_reembolsa_por_qr(self):
+        pedido = self.pedido_entregado(envio=envio_departamental('La Paz'))
+        self.assertIn('QR de tu cuenta', self.error(self.solicitar(pedido)))
+        devolucion = self.ok(self.solicitar(pedido, qr=True), 'solicitarDevolucion')
+        self.assertEqual((devolucion['metodoReembolso'], devolucion['montoReembolso']), ('QR', '90.00'))
+        self.assertTrue(devolucion['qrCobroUrl'].startswith('http'))
+
+        # El cliente informa con qué flota lo mandó (otro cliente no puede)
+        luis = self.registrar_cliente('luis@c.bo', nombre='Luis')
+        self.assertIn('no existe', self.error(self.gql(INFORMAR_ENVIO, {'id': devolucion['id'], 'g': 'Bolívar 123'}, luis)))
+        self.assertIn('flota y el número', self.error(self.gql(INFORMAR_ENVIO, {'id': devolucion['id'], 'g': ' '}, self.ana)))
+        enviada = self.ok(
+            self.gql(INFORMAR_ENVIO, {'id': devolucion['id'], 'g': 'Trans Copacabana, encomienda 4521'}, self.ana),
+            'informarEnvioDevolucion',
+        )
+        self.assertEqual((enviada['estado'], enviada['guiaEnvio']), ('SOLICITADA', 'Trans Copacabana, encomienda 4521'))
+        self.assertIsNotNone(enviada['fechaEnvioCliente'])
+
+        # Al llegar: se paga por QR con comprobante y se anota el flete que pagó la tienda
+        variables = {'id': devolucion['id'], 'o': 'Mouse rajado, confirmado', 'f': '25.50'}
+        self.assertIn('comprobante', self.error(self.gql(REEMBOLSAR_QR, variables, self.vendedor)))
+        self.assertIn('negativo', self.error(self.gql(REEMBOLSAR_QR, {**variables, 'f': '-1'}, self.vendedor, archivos={'c': png()})))
+        reembolsada = self.ok(self.gql(REEMBOLSAR_QR, variables, self.vendedor, archivos={'c': pdf()}), 'reembolsarDevolucion')
+        self.assertEqual((reembolsada['estado'], reembolsada['costoFlete']), ('REEMBOLSADA', '25.50'))
+        self.assertTrue(reembolsada['comprobanteUrl'].startswith('http'))
+        # El flete es un gasto de la tienda: no cambia lo reembolsado
+        self.assertEqual(self.resumen()[2], '90.00')
+
+    def test_vence_si_no_llega_a_tiempo(self):
+        en_ciudad = self.ok(self.solicitar(self.pedido_entregado()), 'solicitarDevolucion')
+        enviada = self.ok(self.solicitar(self.pedido_entregado(envio=envio_departamental('La Paz')), qr=True), 'solicitarDevolucion')
+        sin_avisar = self.ok(self.solicitar(self.pedido_entregado(envio=envio_departamental('La Paz')), qr=True), 'solicitarDevolucion')
+        self.ok(self.gql(INFORMAR_ENVIO, {'id': enviada['id'], 'g': 'Trans Copacabana 77'}, self.ana), 'informarEnvioDevolucion')
+        # Pasan los 7 días
+        Devolucion.objects.update(fecha_limite=timezone.now() - timedelta(minutes=1))
+
+        # Aunque todavía no corrió el barrido, ya no se puede resolver ni informar el envío
+        self.assertIn('venció el plazo', self.error(self.resolver('reembolsarDevolucion', en_ciudad['id'], observacion='Llegó tarde')))
+        self.assertIn('venció el plazo', self.error(self.gql(INFORMAR_ENVIO, {'id': sin_avisar['id'], 'g': 'Flota 1'}, self.ana)))
+
+        self.assertEqual(devoluciones.expirar_vencidas(), 2)
+        estados = dict(Devolucion.objects.values_list('pk', 'estado'))
+        self.assertEqual(
+            (estados[int(en_ciudad['id'])], estados[int(sin_avisar['id'])], estados[int(enviada['id'])]),
+            ('VENCIDA', 'VENCIDA', 'SOLICITADA'),  # la que ya viene en camino no vence
+        )
+        self.assertIn('vencida', self.error(self.resolver('rechazarDevolucion', en_ciudad['id'], motivo='No vino')))
+        venta_id = Devolucion.objects.get(pk=en_ciudad['id']).venta_id
+        vista = self.ok(self.gql(MI_DEVOLUCION, {'id': venta_id}, self.ana), 'miPedido')['devolucion']
+        self.assertEqual((vista['estado'], vista['respuesta']), ('VENCIDA', devoluciones.MOTIVO_VENCIMIENTO))
+        # La que se envió a tiempo se resuelve cuando llega
+        self.ok(self.gql(REEMBOLSAR_QR, {'id': enviada['id'], 'o': 'Llegó con el daño'}, self.vendedor, archivos={'c': png()}),
+                'reembolsarDevolucion')
+
+    def test_vence_al_consultar(self):
+        devolucion = self.ok(self.solicitar(self.pedido_entregado()), 'solicitarDevolucion')
+        Devolucion.objects.filter(pk=devolucion['id']).update(fecha_limite=timezone.now() - timedelta(minutes=1))
+        r = self.gql('{ devoluciones(estado:SOLICITADA){ totalCount } cantidadDevolucionesPorRevisar }', token=self.vendedor)
+        self.assertEqual((self.ok(r, 'devoluciones')['totalCount'], r['data']['cantidadDevolucionesPorRevisar']), (0, 0))
+
+    def test_plazo_y_requisitos(self):
+        sin_entregar = self.ok(self.gql(PEDIDO, {'d': {'lineas': lineas((self.mouse, 1)), 'envio': RETIRO, 'metodoPago': 'QR'}}, self.ana), 'crearPedido')['id']
+        self.assertIn('ya recibiste', self.error(self.solicitar(sin_entregar, lineas_=[{'detalleId': '1', 'cantidad': 1}])))
+        vencido = self.pedido_entregado(horas_atras=49)
+        self.assertFalse(self.ok(self.gql(MI_DEVOLUCION, {'id': vencido}, self.ana), 'miPedido')['puedeReportarDanio'])
+        self.assertIn('48 horas', self.error(self.solicitar(vencido)))
+        a_tiempo = self.pedido_entregado(horas_atras=47)
+        self.assertIn('10 caracteres', self.error(self.solicitar(a_tiempo, motivo='roto')))
+        # Otro cliente no puede reportar un pedido ajeno
+        luis = self.registrar_cliente('luis@c.bo', nombre='Luis')
+        self.assertIn('no existe', self.error(self.solicitar(a_tiempo, token=luis)))
+        devolucion = self.ok(self.solicitar(a_tiempo), 'solicitarDevolucion')
+        # Plazo para traer el producto: 7 días desde el reporte
+        limite = datetime.fromisoformat(devolucion['fechaLimite'])
+        self.assertAlmostEqual((limite - timezone.now()).total_seconds(), timedelta(days=7).total_seconds(), delta=60)
+
+    def test_rechazo_y_permisos(self):
+        devolucion = self.ok(self.solicitar(self.pedido_entregado()), 'solicitarDevolucion')
+        _, repartidor = self.crear_personal('rafa', 'Repartidor')
+        self.assertSinPermiso(self.gql('{ devoluciones{ totalCount } }', token=repartidor))
+        self.assertSinPermiso(self.resolver('reembolsarDevolucion', devolucion['id'], token=self.ana, observacion='Llegó roto'))
+        self.assertIn('motivo', self.error(self.resolver('rechazarDevolucion', devolucion['id'], motivo=' ')))
+        rechazada = self.ok(
+            self.resolver('rechazarDevolucion', devolucion['id'], motivo='La foto no muestra ningún daño'), 'rechazarDevolucion'
+        )
+        self.assertEqual((rechazada['estado'], rechazada['respuesta']), ('RECHAZADA', 'La foto no muestra ningún daño'))

@@ -48,7 +48,7 @@ y `core` (base común: JWT, errores, archivos, utilidades de GraphQL y pruebas).
 ## Tareas programables
 
 ```bash
-venv\Scripts\python manage.py expirar_pedidos   # cancela pedidos QR impagos fuera de plazo (también corre en cada pedido)
+venv\Scripts\python manage.py expirar_pedidos   # cancela pedidos QR impagos fuera de plazo y vence devoluciones no devueltas a tiempo
 ```
 
 ## Datos de demostración

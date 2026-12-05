@@ -6,7 +6,7 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { toast } from 'sonner'
 
 import { useAuth } from '@/auth/contexto'
-import CampoArchivo from '@/components/panel/CampoArchivo'
+import CampoArchivo from '@/components/ui/CampoArchivo'
 import FormularioCampos from '@/components/panel/FormularioCampos'
 import Seccion from '@/components/panel/Seccion'
 import Boton from '@/components/ui/Boton'

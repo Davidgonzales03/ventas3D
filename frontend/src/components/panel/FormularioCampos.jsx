@@ -1,4 +1,4 @@
-import CampoArchivo from '@/components/panel/CampoArchivo'
+import CampoArchivo from '@/components/ui/CampoArchivo'
 import Interruptor from '@/components/panel/Interruptor'
 import Campo from '@/components/ui/Campo'
 

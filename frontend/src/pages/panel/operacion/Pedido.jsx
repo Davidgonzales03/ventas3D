@@ -1,7 +1,7 @@
 import { gql } from '@apollo/client'
 import { useMutation, useQuery } from '@apollo/client/react'
 import { motion } from 'motion/react'
-import { ArrowLeft, Ban, Banknote, ChefHat, Mail, Phone, Receipt } from 'lucide-react'
+import { ArrowLeft, Ban, Banknote, ChefHat, Mail, PackageX, Phone, Receipt } from 'lucide-react'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { toast } from 'sonner'
@@ -18,7 +18,7 @@ import Dialogo from '@/components/ui/Dialogo'
 import Insignia from '@/components/ui/Insignia'
 import { CAMPOS_ENTREGA, CAMPOS_PAGO } from '@/panel/campos'
 import { mensajeError } from '@/utilidades/errores'
-import { ESTADO_PAGO_VENTA, ESTADO_VENTA, fechaHora, METODO_PAGO } from '@/utilidades/estados'
+import { ESTADO_DEVOLUCION, ESTADO_PAGO_VENTA, ESTADO_VENTA, fechaHora, METODO_PAGO, METODO_REEMBOLSO } from '@/utilidades/estados'
 import { formatoBs } from '@/utilidades/formato'
 
 const VENTA = gql`
@@ -32,6 +32,10 @@ const VENTA = gql`
       detalles { id cantidad precioUnitario subtotal producto { id slug nombre imagenUrl } }
       pagos { ${CAMPOS_PAGO} }
       entrega { ${CAMPOS_ENTREGA} }
+      devolucion {
+        id estado motivo montoReembolso porcentajeReembolso metodoReembolso respuesta fechaResolucion creadoEn
+        detalles { id cantidad producto { id nombre } }
+      }
     }
   }
 `
@@ -156,6 +160,24 @@ export default function Pedido() {
           <Seccion titulo="Pagos" retraso={0.1} acciones={enRevision && <Link to="/panel/pagos" className="flex items-center gap-1 text-xs font-semibold text-rojo-300 hover:underline"><Receipt className="size-3.5" /> Revisar comprobante</Link>}>
             <HistorialPagos pagos={venta.pagos} />
           </Seccion>
+          {venta.devolucion && (
+            <Seccion
+              titulo="Devolución por producto dañado"
+              retraso={0.15}
+              acciones={<Link to={`/panel/devoluciones?estado=${venta.devolucion.estado}`} className="flex items-center gap-1 text-xs font-semibold text-rojo-300 hover:underline"><PackageX className="size-3.5" /> Ver devolución</Link>}
+            >
+              <div className="space-y-2 text-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <Insignia estado={ESTADO_DEVOLUCION[venta.devolucion.estado]} pulso={venta.devolucion.estado === 'SOLICITADA'} />
+                  <span className="font-semibold tabular-nums">{formatoBs(venta.devolucion.montoReembolso)} ({Number(venta.devolucion.porcentajeReembolso)} %) · {METODO_REEMBOLSO[venta.devolucion.metodoReembolso]}</span>
+                </div>
+                <p className="text-texto-suave">Vuelve a la tienda: {venta.devolucion.detalles.map((d) => `${d.cantidad} × ${d.producto.nombre}`).join(', ')}</p>
+                <p className="text-texto-suave">{venta.devolucion.motivo}</p>
+                <p className="text-xs text-texto-tenue">Reportado el {fechaHora(venta.devolucion.creadoEn)}{venta.devolucion.fechaResolucion && ` · Resuelto el ${fechaHora(venta.devolucion.fechaResolucion)}`}</p>
+                {venta.devolucion.respuesta && <p className="text-xs text-texto-suave">Tienda: {venta.devolucion.respuesta}</p>}
+              </div>
+            </Seccion>
+          )}
         </div>
         <div className="space-y-6">
           <Seccion titulo="Cliente" retraso={0.05}>

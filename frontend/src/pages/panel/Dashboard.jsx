@@ -1,28 +1,34 @@
 import { gql } from '@apollo/client'
-import { useQuery } from '@apollo/client/react'
 import { motion } from 'motion/react'
-import { AlertTriangle, ArrowUpRight, CalendarClock, ClipboardCheck, Coins, PackageSearch, Receipt, ShoppingCart, Truck, Wallet } from 'lucide-react'
-import { lazy, Suspense, useState } from 'react'
+import { AlertTriangle, ArrowUpRight, CalendarClock, ClipboardCheck, Coins, PackageSearch, PackageX, Receipt, ShoppingCart, Truck, Wallet } from 'lucide-react'
+import { lazy, Suspense } from 'react'
 import { Link } from 'react-router'
 
 import { useAuth } from '@/auth/contexto'
 import BarrasHorizontales from '@/components/panel/BarrasHorizontales'
 import EncabezadoPanel from '@/components/panel/EncabezadoPanel'
 import FiltroPeriodo from '@/components/panel/FiltroPeriodo'
-import NumeroAnimado from '@/components/panel/NumeroAnimado'
+import Pendientes from '@/components/panel/Pendientes'
 import TarjetaMetrica from '@/components/panel/TarjetaMetrica'
+import { useDashboard } from '@/hooks/useDashboard'
 import { menuPermitido } from '@/panel/menu'
-import { calcularPeriodo } from '@/panel/periodos'
 import { METODO_PAGO, TIPO_ENTREGA } from '@/utilidades/estados'
 import { formatoBs } from '@/utilidades/formato'
 
 const GraficoVentas = lazy(() => import('@/components/panel/GraficoVentas'))
+
+/** Pie de la tarjeta de ventas: aclara cuánto se restó por reembolsos de productos dañados. */
+function pieVentas(resumen) {
+  if (Number(resumen.reembolsado)) return `neto · −${formatoBs(resumen.reembolsado)} en devoluciones`
+  return resumen.variacionTotal === null ? 'sin período anterior' : 'vs. período anterior'
+}
 
 const DASHBOARD = gql`
   query Dashboard($desde: Date, $hasta: Date, $agrupacion: Agrupacion!) {
     resumenDashboard(desde: $desde, hasta: $hasta) {
       totalVentas cantidadVentas ticketPromedio variacionTotal variacionCantidad
       pedidosPorPagar pedidosPorPreparar comprobantesEnRevision entregasSinRepartidor preventasPorConvertir productosStockBajo
+      devolucionesPorRevisar reembolsado
     }
     ventasPorPeriodo(desde: $desde, hasta: $hasta, agrupacion: $agrupacion) { periodo total cantidad }
     productosMasVendidos(desde: $desde, hasta: $hasta, limite: 5) { cantidad total producto { id nombre } }
@@ -39,6 +45,7 @@ const PENDIENTES = [
   { clave: 'entregasSinRepartidor', texto: 'Entregas sin repartidor', a: '/panel/entregas?sinRepartidor=1', icono: Truck, permiso: 'entregas.view_entrega' },
   { clave: 'preventasPorConvertir', texto: 'Preventas por convertir', a: '/panel/preventas?estado=CONFIRMADA', icono: CalendarClock, permiso: 'ventas.view_preventa' },
   { clave: 'productosStockBajo', texto: 'Productos con stock bajo', a: '/panel/stock?alerta=1', icono: AlertTriangle, permiso: 'inventario.view_controlproducto' },
+  { clave: 'devolucionesPorRevisar', texto: 'Productos dañados por revisar', a: '/panel/devoluciones?estado=SOLICITADA', icono: PackageX, permiso: 'ventas.view_devolucion' },
 ]
 
 function Tarjeta({ titulo, children, className = '', retraso = 0 }) {
@@ -50,29 +57,6 @@ function Tarjeta({ titulo, children, className = '', retraso = 0 }) {
   )
 }
 
-function Pendiente({ item, valor, indice }) {
-  const { tienePermiso } = useAuth()
-  const Icono = item.icono
-  const urgente = valor > 0
-  const contenido = (
-    <>
-      <span className={`grid size-10 shrink-0 place-items-center ${urgente ? 'bg-rojo-500 text-white shadow-brillo' : 'bg-white/5 text-texto-tenue'}`}>
-        <Icono className="size-5" />
-      </span>
-      <span className="min-w-0 flex-1">
-        <span className={`block font-display text-2xl font-black leading-none ${urgente ? '' : 'text-texto-tenue'}`}><NumeroAnimado valor={valor} /></span>
-        <span className="mt-1 block truncate text-xs text-texto-suave">{item.texto}</span>
-      </span>
-      {tienePermiso(item.permiso) && <ArrowUpRight className="size-4 shrink-0 text-texto-tenue transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-rojo-400" />}
-    </>
-  )
-  const clases = `group flex items-center gap-3 border p-3 transition-colors ${urgente ? 'border-rojo-500/30 bg-rojo-500/5 hover:border-rojo-500/70' : 'border-white/5 bg-negro-850 hover:border-white/15'}`
-  return (
-    <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.2 + indice * 0.05 }}>
-      {tienePermiso(item.permiso) ? <Link to={item.a} className={clases}>{contenido}</Link> : <div className={clases}>{contenido}</div>}
-    </motion.div>
-  )
-}
 
 /** Inicio del panel para roles sin reportes (p. ej. repartidor o almacenero): accesos a sus secciones. */
 function Bienvenida() {
@@ -82,11 +66,11 @@ function Bienvenida() {
     <>
       <EncabezadoPanel titulo={`Hola, ${usuario.nombreCompleto.split(' ')[0]}`} texto="Estas son las secciones de tu rol." />
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-        {secciones.map(({ a, texto, icono: Icono }, i) => (
+        {secciones.map(({ a, texto, titulo, icono: Icono }, i) => (
           <motion.div key={a} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.05 }}>
             <Link to={a} className="group corte-diagonal flex items-center gap-4 border border-white/5 bg-negro-850 p-5 transition-all hover:-translate-y-1 hover:border-rojo-500/50">
               <span className="grid size-12 place-items-center bg-rojo-500/10 text-rojo-400 transition-all group-hover:bg-rojo-500 group-hover:text-white group-hover:shadow-brillo"><Icono className="size-6" /></span>
-              <span className="font-display font-bold uppercase">{texto}</span>
+              <span className="font-display font-bold uppercase">{titulo ?? texto}</span>
               <ArrowUpRight className="ml-auto size-5 text-texto-tenue transition-transform group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-rojo-400" />
             </Link>
           </motion.div>
@@ -97,39 +81,27 @@ function Bienvenida() {
 }
 
 function Indicadores() {
-  const [periodo, setPeriodo] = useState(() => calcularPeriodo('30'))
-  const { data, previousData, loading } = useQuery(DASHBOARD, {
-    variables: { desde: periodo.desde, hasta: periodo.hasta, agrupacion: periodo.agrupacion },
-    fetchPolicy: 'cache-and-network',
-    pollInterval: 60000,
-  })
-  // Al cambiar de período se mantiene lo anterior atenuado (sin saltos) hasta que llegan los datos nuevos
-  const datos = data ?? previousData
+  const { periodo, cambiarPeriodo, datos, actualizando } = useDashboard(DASHBOARD, { agrupar: true })
   const resumen = datos?.resumenDashboard
 
   return (
     <>
-      <EncabezadoPanel titulo="Dashboard" texto="Cómo van las ventas y qué necesita atención hoy.">
-        <FiltroPeriodo valor={periodo.clave} alCambiar={(clave) => setPeriodo(calcularPeriodo(clave))} />
+      <EncabezadoPanel titulo="Dashboard de ventas" texto="Cómo van las ventas y qué necesita atención hoy.">
+        <FiltroPeriodo valor={periodo.clave} alCambiar={cambiarPeriodo} />
       </EncabezadoPanel>
 
       {!resumen ? (
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">{[0, 1, 2, 3].map((i) => <div key={i} className="h-36 animate-pulse bg-negro-850" />)}</div>
       ) : (
-        <div className={`space-y-6 transition-opacity ${loading && !data ? 'opacity-50' : ''}`}>
+        <div className={`space-y-6 transition-opacity ${actualizando ? 'opacity-50' : ''}`}>
           <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
-            <TarjetaMetrica indice={0} titulo="Ventas" icono={Coins} valor={resumen.totalVentas} formato={formatoBs} variacion={resumen.variacionTotal} pie={resumen.variacionTotal === null ? 'sin período anterior' : 'vs. período anterior'} />
+            <TarjetaMetrica indice={0} titulo="Ventas" icono={Coins} valor={resumen.totalVentas} formato={formatoBs} variacion={resumen.variacionTotal} pie={pieVentas(resumen)} />
             <TarjetaMetrica indice={1} titulo="Pedidos" icono={ShoppingCart} valor={resumen.cantidadVentas} variacion={resumen.variacionCantidad} pie={resumen.variacionCantidad === null ? 'sin período anterior' : 'vs. período anterior'} />
             <TarjetaMetrica indice={2} titulo="Ticket promedio" icono={Receipt} valor={resumen.ticketPromedio} formato={formatoBs} pie="por pedido" />
             <TarjetaMetrica indice={3} titulo="Stock bajo" icono={PackageSearch} valor={resumen.productosStockBajo} pie="productos en o bajo el mínimo" />
           </div>
 
-          <div>
-            <h2 className="mb-3 font-display text-xs font-bold uppercase tracking-[0.2em] text-texto-suave">Necesita atención</h2>
-            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {PENDIENTES.map((item, i) => <Pendiente key={item.clave} item={item} valor={resumen[item.clave]} indice={i} />)}
-            </div>
-          </div>
+          <Pendientes items={PENDIENTES} datos={resumen} />
 
           <div className="grid gap-6 xl:grid-cols-3">
             <Tarjeta titulo="Ventas en Bs" className="xl:col-span-2" retraso={0.3}>
@@ -161,5 +133,6 @@ function Indicadores() {
 
 export default function Dashboard() {
   const { tienePermiso } = useAuth()
-  return tienePermiso('reportes.ver_reportes') ? <Indicadores /> : <Bienvenida />
+  const veVentas = tienePermiso('reportes.ver_dashboard_ventas') || tienePermiso('reportes.ver_reportes')
+  return veVentas ? <Indicadores /> : <Bienvenida />
 }

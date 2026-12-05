@@ -22,6 +22,7 @@ const PAGINAS_PANEL = {
   '/panel/pedidos': { lista: () => import('@/pages/panel/operacion/Pedidos'), detalle: () => import('@/pages/panel/operacion/Pedido') },
   '/panel/preventas': { lista: () => import('@/pages/panel/operacion/Preventas'), detalle: () => import('@/pages/panel/operacion/PreventaDetalle') },
   '/panel/entregas': { lista: () => import('@/pages/panel/operacion/Entregas'), detalle: () => import('@/pages/panel/operacion/Entrega') },
+  '/panel/devoluciones': { lista: () => import('@/pages/panel/operacion/Devoluciones') },
   '/panel/productos': { lista: () => import('@/pages/panel/catalogo/Productos'), detalle: () => import('@/pages/panel/catalogo/ProductoEditor') },
   '/panel/categorias': { lista: () => import('@/pages/panel/catalogo/Categorias') },
   '/panel/marcas': { lista: () => import('@/pages/panel/catalogo/Marcas') },
@@ -38,6 +39,10 @@ const PAGINAS_PANEL = {
   '/panel/tarifas': { lista: () => import('@/pages/panel/admin/Tarifas') },
   '/panel/terminales': { lista: () => import('@/pages/panel/admin/Terminales') },
   '/panel/reportes': { lista: () => import('@/pages/panel/admin/Reportes') },
+  '/panel/dashboard/inventario': { lista: () => import('@/pages/panel/dashboards/Inventario') },
+  '/panel/dashboard/entregas': { lista: () => import('@/pages/panel/dashboards/Entregas') },
+  '/panel/dashboard/compras': { lista: () => import('@/pages/panel/dashboards/Compras') },
+  '/panel/dashboard/clientes': { lista: () => import('@/pages/panel/dashboards/Clientes') },
 }
 const rutasPanel = MENU_PANEL.flatMap((g) => g.items)
   .filter((item) => item.a !== '/panel')

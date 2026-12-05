@@ -11,6 +11,7 @@ import DatosEntrega from '@/components/pedido/DatosEntrega'
 import EstadoDelPago from '@/components/pedido/EstadoDelPago'
 import { BotonNota } from '@/components/pedido/NotaCompra'
 import HistorialPagos from '@/components/pedido/HistorialPagos'
+import ReporteDanio from '@/components/pedido/ReporteDanio'
 import Seguimiento from '@/components/pedido/Seguimiento'
 import Boton from '@/components/ui/Boton'
 import Dialogo from '@/components/ui/Dialogo'
@@ -32,6 +33,12 @@ const MI_PEDIDO = gql`
         seguimiento { clave titulo completado fecha }
       }
       pagos { id estado metodo monto fechaPago observacion comprobanteUrl }
+      puedeReportarDanio plazoReporteDanio
+      devolucion {
+        id estado porcentajeReembolso montoReembolso metodoReembolso respuesta fechaResolucion creadoEn
+        fechaLimite guiaEnvio fechaEnvioCliente comprobanteUrl
+        detalles { id cantidad subtotal producto { id nombre } }
+      }
     }
   }
 `
@@ -154,6 +161,9 @@ export default function DetallePedido() {
                 {entrega.numeroGuia && <li className="border-t border-white/10 pt-3 font-bold">Guía de encomienda: {entrega.numeroGuia}</li>}
               </DatosEntrega>
             </Tarjeta>
+          )}
+          {(pedido.devolucion || pedido.puedeReportarDanio) && (
+            <Tarjeta titulo={pedido.devolucion ? 'Devolución' : '¿Llegó dañado?'}><ReporteDanio pedido={pedido} alEnviar={() => refetch()} /></Tarjeta>
           )}
           {pedido.estadoPago === 'PAGADO' && <BotonNota ventaId={pedido.id} className="w-full" />}
           {cancelable && (

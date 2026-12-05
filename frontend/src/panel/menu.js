@@ -1,15 +1,21 @@
 import {
   BadgeDollarSign, BarChart3, Boxes, Building2, Bus, CalendarClock, ClipboardList, FolderTree, LayoutDashboard,
-  PackageMinus, PackagePlus, Route, Ruler, ShieldCheck, ShoppingBag, Tags, Truck, UserRound, Users, Warehouse, Wallet,
+  PackageMinus, PackagePlus, PackageSearch, PackageX, ReceiptText, Route, Ruler, ShieldCheck, ShoppingBag, Tags, Timer, Truck, UserRound,
+  Users, UsersRound, Warehouse, Wallet,
 } from 'lucide-react'
 
 // Secciones del panel. Cada una aparece solo si el usuario tiene su permiso (el Administrador ve todo).
 // `contador` enlaza la sección con un número en vivo del PanelLayout (pagos en revisión, alertas de stock).
+// `titulo` (opcional) reemplaza a `texto` en la barra superior y la pestaña, cuando el texto corto del menú se repite.
 export const MENU_PANEL = [
   {
-    grupo: 'General',
+    grupo: 'Dashboards',
     items: [
-      { a: '/panel', texto: 'Dashboard', icono: LayoutDashboard, permiso: 'reportes.ver_reportes', exacto: true },
+      { a: '/panel', texto: 'Ventas', titulo: 'Dashboard de ventas', icono: LayoutDashboard, permiso: 'reportes.ver_dashboard_ventas', exacto: true },
+      { a: '/panel/dashboard/inventario', texto: 'Inventario', titulo: 'Dashboard de inventario', icono: PackageSearch, permiso: 'reportes.ver_dashboard_inventario' },
+      { a: '/panel/dashboard/entregas', texto: 'Entregas', titulo: 'Dashboard de entregas', icono: Timer, permiso: 'reportes.ver_dashboard_entregas' },
+      { a: '/panel/dashboard/compras', texto: 'Compras', titulo: 'Dashboard de compras', icono: ReceiptText, permiso: 'reportes.ver_dashboard_compras' },
+      { a: '/panel/dashboard/clientes', texto: 'Clientes y pagos', titulo: 'Dashboard de clientes', icono: UsersRound, permiso: 'reportes.ver_dashboard_clientes' },
       { a: '/panel/reportes', texto: 'Reportes', icono: BarChart3, permiso: 'reportes.ver_reportes' },
     ],
   },
@@ -20,6 +26,7 @@ export const MENU_PANEL = [
       { a: '/panel/pedidos', texto: 'Pedidos', icono: ShoppingBag, permiso: 'ventas.view_notaventa' },
       { a: '/panel/preventas', texto: 'Preventas', icono: CalendarClock, permiso: 'ventas.view_preventa' },
       { a: '/panel/entregas', texto: 'Entregas', icono: Truck, permiso: 'entregas.view_entrega' },
+      { a: '/panel/devoluciones', texto: 'Devoluciones', icono: PackageX, permiso: 'ventas.view_devolucion', contador: 'devoluciones' },
     ],
   },
   {

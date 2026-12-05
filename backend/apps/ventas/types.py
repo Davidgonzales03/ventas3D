@@ -6,6 +6,7 @@ import strawberry_django
 from strawberry import auto
 
 from apps.catalogo.types import ProductoType
+from apps.core.archivos import url_absoluta
 from apps.core.enums import DepartamentoEnum, HorarioEntregaEnum, MetodoPagoEnum, TipoEntregaEnum
 from apps.core.types import UsuarioResumen, resumen_usuario
 from apps.entregas.models import Entrega
@@ -14,13 +15,24 @@ from apps.inventario.types import AlmacenType
 from apps.pagos.types import PagoType
 from apps.usuarios.types import ClienteType
 
-from . import services
-from .models import DetallePreventa, DetalleVenta, NotaVenta, Preventa, TarifaDepartamento, TarifaDistancia
+from . import devoluciones, services
+from .models import (
+    DetalleDevolucion,
+    DetallePreventa,
+    DetalleVenta,
+    Devolucion,
+    NotaVenta,
+    Preventa,
+    TarifaDepartamento,
+    TarifaDistancia,
+)
 from .tipos_envio import FlotaType, TerminalBusesType
 
 EstadoVentaEnum = strawberry.enum(NotaVenta.Estado, name='EstadoVenta')
 EstadoPagoVentaEnum = strawberry.enum(NotaVenta.EstadoPago, name='EstadoPagoVenta')
 EstadoPreventaEnum = strawberry.enum(Preventa.Estado, name='EstadoPreventa')
+EstadoDevolucionEnum = strawberry.enum(Devolucion.Estado, name='EstadoDevolucion')
+MetodoReembolsoEnum = strawberry.enum(Devolucion.MetodoReembolso, name='MetodoReembolso')
 
 
 # ---------------------------------------------------------------- Tarifas y cotización
@@ -91,6 +103,77 @@ class DetalleVentaType:
         return self.subtotal
 
 
+@strawberry_django.type(DetalleDevolucion, name='DetalleDevolucion')
+class DetalleDevolucionType:
+    id: auto
+    cantidad: auto = strawberry_django.field(description='Unidades dañadas que vuelven a la tienda')
+    precio_unitario: Decimal
+
+    @strawberry_django.field(select_related=['detalle_venta__control__producto'])
+    def producto(self) -> ProductoType:
+        return self.detalle_venta.control.producto
+
+    @strawberry_django.field(select_related=['detalle_venta'])
+    def detalle_venta_id(self) -> strawberry.ID:
+        return strawberry.ID(str(self.detalle_venta_id))
+
+    @strawberry_django.field(only=['cantidad', 'precio_unitario'])
+    def subtotal(self) -> Decimal:
+        return self.subtotal
+
+
+@strawberry_django.type(Devolucion, name='Devolucion')
+class DevolucionType:
+    id: auto
+    estado: EstadoDevolucionEnum
+    motivo: auto
+    porcentaje_reembolso: Decimal
+    monto_reembolso: Decimal = strawberry_django.field(description='Porcentaje del precio de los productos dañados (sin envío)')
+    metodo_reembolso: MetodoReembolsoEnum
+    fecha_limite: datetime = strawberry_django.field(
+        description='Hasta cuándo deben llegar los productos (o, desde otro departamento, informarse su envío)'
+    )
+    guia_envio: auto = strawberry_django.field(description='Flota y encomienda con que el cliente mandó los productos')
+    fecha_envio_cliente: datetime | None
+    costo_flete: Decimal | None = strawberry_django.field(description='Flete del envío de vuelta que pagó la tienda')
+    respuesta: auto = strawberry_django.field(description='Estado en que llegó el producto, o motivo del rechazo')
+    fecha_resolucion: datetime | None = strawberry_django.field(description='Cuándo se reembolsó, se rechazó o venció')
+    creado_en: datetime
+    detalles: list[DetalleDevolucionType] = strawberry_django.field(description='Productos dañados que vuelven a la tienda')
+
+    @strawberry_django.field(only=['foto_danio'])
+    def foto_url(self, info: strawberry.Info) -> str:
+        return url_absoluta(info, self.foto_danio)
+
+    @strawberry_django.field(only=['qr_cobro'], description='Envío a otro departamento: QR donde se le paga al cliente')
+    def qr_cobro_url(self, info: strawberry.Info) -> str | None:
+        return url_absoluta(info, self.qr_cobro)
+
+    @strawberry_django.field(only=['comprobante_reembolso'], description='Comprobante del pago QR al cliente')
+    def comprobante_url(self, info: strawberry.Info) -> str | None:
+        return url_absoluta(info, self.comprobante_reembolso)
+
+    @strawberry_django.field(select_related=['venta'])
+    def venta_id(self) -> strawberry.ID:
+        return strawberry.ID(str(self.venta_id))
+
+    @strawberry_django.field(select_related=['venta'], description='Código del pedido, p. ej. V-000123')
+    def codigo_venta(self) -> str:
+        return self.venta.codigo
+
+    @strawberry_django.field(select_related=['venta'], description='Total que pagó el cliente (envío incluido)')
+    def monto_pagado(self) -> Decimal:
+        return self.venta.monto_total
+
+    @strawberry_django.field(select_related=['venta__cliente'])
+    def cliente(self) -> ClienteType:
+        return self.venta.cliente
+
+    @strawberry_django.field(select_related=['usuario'])
+    def gestionado_por(self) -> UsuarioResumen | None:
+        return resumen_usuario(self.usuario)
+
+
 @strawberry_django.type(NotaVenta, name='NotaVenta')
 class NotaVentaType:
     id: auto
@@ -137,6 +220,24 @@ class NotaVentaType:
     )
     def fecha_limite_pago(self) -> datetime | None:
         return services.fecha_limite_pago(self)
+
+    @strawberry_django.field(select_related=['devolucion'], description='Devolución por producto dañado, si se pidió')
+    def devolucion(self) -> DevolucionType | None:
+        try:
+            return self.devolucion
+        except Devolucion.DoesNotExist:
+            return None
+
+    @strawberry_django.field(
+        select_related=['entrega'], only=['estado', 'entrega__fecha_entrega'],
+        description='Pedido entregado: hasta cuándo el cliente puede reportar un producto dañado',
+    )
+    def plazo_reporte_danio(self) -> datetime | None:
+        return devoluciones.plazo_para_reportar(self)
+
+    @strawberry_django.field(select_related=['entrega'], description='El cliente todavía puede reportar un producto dañado')
+    def puede_reportar_danio(self) -> bool:
+        return devoluciones.puede_reportar(self)
 
 
 # ---------------------------------------------------------------- Preventa
